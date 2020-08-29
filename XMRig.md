@@ -33,9 +33,9 @@ Let's configure XMRig using our customized `config.json` file:
 "url": "COIN.pool.gntl.co.uk:100nn",
 "user": "WALLET_ADDRESS",
 "pass": "WORKER_ID:EMAIL_ADDRESS or just WORKER_ID",
-```
+
 e.g:
-      1. ```
+
 "url": "xmr.pool.gntl.co.uk:10009",
 "user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
 "pass": "Desktop01:support@gntl.co.uk",
