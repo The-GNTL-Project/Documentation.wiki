@@ -10,7 +10,7 @@ These are all required before you proceed:
 1. Download link to WalletCLI.
 1. Port used by remote node.
 ## Download and Extract
-You need to download and extract the WalletCLI Software, from the official sources:
+Let's now download and extract the required software:
 1. Download the WalletCLI zip file from the coin's download link, or github repository.
 1. Extract the WalletCLI to a suitable location, e.g. `C:\Data\WalletCLI\`.
 1. You can now safely delete all files in the extracted location, apart from the `COIN-wallet-cli.exe`, as you will be using a remote daemon (unless you would like to run your own Daemon).
