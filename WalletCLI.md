@@ -37,3 +37,20 @@ START "COIN Wallet" C:\Data\WalletCLI\COIN-wallet-cli --trusted-daemon --daemon-
 ```
 2. You can now launch your wallet using the batch file, as and when you need to.
 3. Type `exit` to save and close the wallet each time, do not just close the Command Prompt, else the wallet will not save.
+## Wallet Recovery
+Let's look at how you can recover/restore your wallet, if it has become corrupted, deleted, or you have just forgotten your password:
+1. Launch a Command Prompt.
+   1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
+   1. Restore your wallet by running `COIN-wallet-cli.exe --daemon-address daemon.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COINnew -restore-from-seed`.
+      1. Follow the on screen instructions, which will restore your wallet from the Seed Phrase (which you would have saved when creating the wallet).
+      1. For `Specify Electrum seed`, type/paste in your Seed Phrase (the 25 or so words).
+      1. For `Enter seed offset passphrase`, you normally leave blank, unless you have one.
+      1. Assign it a strong password.
+      1. You should now see your the Wallet Address you are restoring, and it should match your Wallet Address.
+      1. For `Restore from specific blockchain height`, only type in the height a few blocks before your 1st transaction, or a date.  If in doubt, leave it blank.
+      1. For the `daemon is not set up to background mine` option, choose `No`.
+      1. The wallet will sync with the remote node, it will take a few minutes, depending on various factors, such as Internet traffic, the number of transactions to sync, height specified.
+      1. For `Enter password (output received)`, just type in your new password.
+      1. Once the sync is complete, you should see your balance.
+      1. Type in `exit` and press enter, to exit the wallet.
+   1. You should now be back at the Command Prompt, which you can now close.
