@@ -1,7 +1,36 @@
 # Description
 WalletCLI is available with almost all coins, and is much more stable than using a GUI Wallet, and is a low footprint on your PC, and it does not even have to be installed, as it's portable.
+The paths used in these instructions are examples, so feel free to substitute them.
+Where you see `PORT`, substitute this to the coin's port.
+Where you see `COIN`, substitute this to the coin's Ticker, e.g. `xmr`
 
 # Installation
+## Pre-requisites
+These are all required before you proceed:
+1. Download link to WalletCLI.
+1. Port used by remote node.
 ## Download and Extract
-1. Download the WalletCLI zip file from the coin's download link, or github.
-2. Extract the WalletCLI to a suitable location, i.e. C:\Data\WalletCLI\.
+You need to download and extract the WalletCLI Software, from the official sources:
+1. Download the WalletCLI zip file from the coin's download link, or github repository.
+1. Extract the WalletCLI to a suitable location, e.g. `C:\Data\WalletCLI\`.
+1. You can now safely delete all files in the extracted location, apart from the `COIN-wallet-cli.exe`, as you will be using a remote daemon (unless you would like to run your own Daemon).
+## Create your Wallet
+Let's create the wallet and perform an initial sync with GNTL's remote node:
+1. Launch a Command Prompt.
+   1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
+   1. Create a new wallet by running `COIN-wallet-cli.exe --daemon-address daemon.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN`.
+      1. Follow the on screen instructions, to create a wallet, with a password.  Note down your seed phrase in a secure location (as this is used to restore your wallet in the future).
+      1. You'll also see your new wallet address shown, note than down too.
+      1. The wallet will sync with the remote node, and should be quick, as it's brand new.
+      1. Choose no to the `background mine` option.
+      1. Type in `exit` and press enter, to exit the wallet.
+   1. You should now be back at the Command Prompt, which you can now close.
+## Wallet Launcher
+Let's now create a batch file, which you to launch, sync and use your wallet:
+1. Create the file `C:\Data\WalletCLI\COIN-Wallet.cmd` using `Notepad`, with the following content (changing the variables):
+```
+@echo off
+START "COIN Wallet" C:\Data\WalletCLI\COIN-wallet-cli --trusted-daemon --daemon-address daemon.pool.gntl.co.uk:PORT --wallet-file=C:\Data\Wallets\COIN
+```
+2. You can now launch your wallet using the batch file, as and when you need to.
+3. Type `exit` to save and close the wallet each time, do not just close the Command Prompt, else the wallet will not save.
