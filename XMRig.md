@@ -40,7 +40,7 @@ e.g:
 "user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
 "pass": "Desktop01:support@gntl.co.uk",
 ```
-   1. Save file and close `Notepad`.
+1. 1. Save file and close `Notepad`.
 
 ## Launch the Miner
 Let's now launch XMRig, and start mining:
