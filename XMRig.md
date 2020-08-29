@@ -28,7 +28,7 @@ Let's configure XMRig using our customized `config.json` file:
       1. `"enabled": true,`
    1. If you want to enable NVIDIA GPU mining, set it in the `cuda` section:
       1. `"enabled": true,`
-   1. Change the following section, with the details of the coin you are mining:
+   1. Change the following section, with the details of the `COIN` you are mining, and then Save and Close `Notepad`:
 ```
 "url": "COIN.pool.gntl.co.uk:100nn",
 "user": "WALLET_ADDRESS",
@@ -40,8 +40,6 @@ e.g:
 "user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
 "pass": "Desktop01:support@gntl.co.uk",
 ```
-1. 1. Save file and close `Notepad`.
-
 ## Launch the Miner
 Let's now launch XMRig, and start mining:
 1. Run `xmrig.exe` (as Administrator)
