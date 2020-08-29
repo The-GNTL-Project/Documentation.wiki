@@ -22,20 +22,17 @@ XMRig-n.n.n-NVIDIA-DLLs-Only.7z - This is the NVIDIA (cuda) DLLs.  Only required
 ## Configure XMRig
 Let's configure XMRig using our customized `config.json` file:
 1. Open `config.json` in `Notepad`.
-   1. If you want to disable CPU mining, set it here:
-      1. `    "cpu": {
-        "enabled": false,`
-   1. If you want to enable AMD GPU mining, set it here:
-      1. `    "opencl": {
-        "enabled": true,`
-   1. If you want to enable NVIDIA GPU mining, set it here::
-      1. `    "cuda": {
-        "enabled": true,`
+   1. If you want to disable CPU mining, set it in the `cpu` section:
+      1. `"enabled": false,`
+   1. If you want to enable AMD GPU mining, set it in the `opencl` section:
+      1. `"enabled": true,`
+   1. If you want to enable NVIDIA GPU mining, set it in the `cuda` section:
+      1. `"enabled": true,`
    1. Change the following section, with the details of the coin you are mining:
       1. `"url": "COIN.pool.gntl.co.uk:100nn",`
       1. `"user": "WALLET_ADDRESS",`
       1. `"pass": "WORKER_ID:EMAIL_ADDRESS or just WORKER_ID",`
-      1. e.g:
+      e.g:
       1. `"url": "xmr.pool.gntl.co.uk:10009",`
       1. `"user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",`
       1. `"pass": "Desktop01:support@gntl.co.uk",`
