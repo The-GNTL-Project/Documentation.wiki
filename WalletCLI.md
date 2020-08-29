@@ -19,10 +19,13 @@ Let's create the wallet and perform an initial sync with GNTL's remote node:
 1. Launch a Command Prompt.
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
    1. Create a new wallet by running `COIN-wallet-cli.exe --daemon-address daemon.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN`.
-      1. Follow the on screen instructions, to create a wallet, with a password.  Note down your seed phrase in a secure location (as this is used to restore your wallet in the future).
-      1. You'll also see your new wallet address shown, note than down too.
+      1. Follow the on screen instructions, which will create your wallet
+      1. Assign it a strong password.
+      1. Choose your language.
+      1. Note down your Wallet Address.
+      1. Note down you Recovery Seed (around 25 words) and in a secure location (as this is used to restore your wallet in the future).
+      1. For the `daemon is not set up to background mine` option, choose `No`.
       1. The wallet will sync with the remote node, and should be quick, as it's brand new.
-      1. Choose no to the `background mine` option.
       1. Type in `exit` and press enter, to exit the wallet.
    1. You should now be back at the Command Prompt, which you can now close.
 ## Wallet Launcher
