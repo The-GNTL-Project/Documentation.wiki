@@ -1,0 +1,1 @@
+XMRig config goes here
