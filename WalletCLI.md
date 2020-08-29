@@ -1,0 +1,1 @@
+Wallet CLI help goes here
