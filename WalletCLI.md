@@ -56,12 +56,16 @@ Let's look at how you can recover/restore your wallet, if it has become corrupte
    1. You should now be back at the Command Prompt, which you can now close.
 # Useful Wallet Commands
 Here are some useful commands you will need to use your wallet.  You can type in `help`, which shows you all the commands available, with an explanation of each, but we'll look at the common ones:
-1. Open your wallet, either manually, or by using the `COIN-Wallet.cmd`.
-   1. `balance` - Shows your Balance, where `Balance` is your total balance, and `Unlocked balance` is your available balance.
-   1. `refresh` - Refreshes your wallet, in case the wallet lost an internet connection and stopped syncing.
-   1. `rescan_bc` - re-scans the entire blockchain, which is sometimes required if your wallet is missing transactions.
-   1. `show_transfers` - Shows all transfers in and out.
-   1. `show_transfers in` - Shows all transfers that came in.
-   1. `show_transfers out` - Shows all transfers that went out.
-   1. `transfer` - Used to transfer coins.  Typical usage is:
-      1. `transfer address amount`.
+
+Open your wallet, either manually, or by using the `COIN-Wallet.cmd`.
+   
+- `balance` - Shows your Balance, where `Balance` is your total balance, and `Unlocked balance` is your available balance.
+- `refresh` - Refreshes your wallet, in case the wallet lost an internet connection and stopped syncing.
+- `rescan_bc` - re-scans the entire blockchain, which is sometimes required if your wallet is missing transactions.
+- `show_transfers` - Shows all transfers in and out.
+- `show_transfers in` - Shows all transfers that came in.
+- `show_transfers out` - Shows all transfers that went out.
+- `transfer` - Used to transfer coins.  Typical usage is:
+   - `transfer address amount`.
+- `sweep_all` - Transfer entire balance. Typical usage is:
+   - `sweep_all address`.
