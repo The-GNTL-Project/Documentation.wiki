@@ -1,13 +1,13 @@
 # Description
 This guide will help you tune your CPU for mining.
-# Installation
-## Pre-requisites
+# System Optimizations
+## Linux (Ubuntu, Debian)
 These are all required before you proceed:
 1. blah.
 1. blah.
 1. blah.
-## Do something here
-Let's now do something:
+## Windows
+In order to make all optimizations in Windows you will need to have either a Pro or Enterprise/LTSC license.
 1. blah.
 1. blah.
 1. blah.
