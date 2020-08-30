@@ -13,5 +13,5 @@ In order to make all optimizations in Windows you will need to have either a Pro
 1. Expand `Local Policy --> User Rights Assignment`.
 1. In the right pane double-click on, `Lock pages in memory`.
 1. Select, `Add User or Group`.
-1. Type in `Administrator` provide a single space and type in the name of your regular Windows User and select `Check Names`. Verify it looks correct and select `OK` twice and exit the Policy editor. 
+1. Type in `Administrator`, provide a single space, then type in the name of your regular Windows User and select `Check Names`. Verify it looks correct and select `OK` twice and exit the Policy editor. 
 
