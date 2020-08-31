@@ -52,4 +52,4 @@ exit
 # Configuration
 We will now configure the proxy for our needs:
 
-to-do
+¯\_(ツ)_/¯
