@@ -9,8 +9,10 @@ Installation has been tested on Ubuntu 16.04 Server LTS minimal install, but may
 These are all required before you proceed:
 1. Server with minimum of 512MB RAM, and at least 5GB Disk Space.
 1. Ubuntu 16.04 Server LTS minimal installed, with Standard system utilities & OpenSSH Server.
+1. An SSH Client, such as puTTY.
 ## Install Updates
 Lets update our server, using a screen session, in case we loose the SSH connection, this allows us to pickup where we left off:
+1. SSH into the server, and run the following:
 ```
 screen -S Install
 sudo apt-get update && apt-get upgrade -y
@@ -19,6 +21,7 @@ sudo reboot now
 ```
 ## Install XMR-Node-Proxy
 Lets now install XMR-Node-Proxy, again, using a screen session, in case we loose the SSH connection:
+1. SSH into the server, and run the following:
 ```
 screen -S Install
 CURUSER=$(whoami)
@@ -50,6 +53,6 @@ pm2 save
 exit
 ```
 # Configuration
-We will now configure the proxy for our needs:
-
-¯\\\_(ツ)_/¯
+We will now configure the proxy for our needs.  We will use `nano` to edit the config file, but you can use which ever editor you prefer:
+1. SSH into the server, and run the following:
+   1. Open up the config.
