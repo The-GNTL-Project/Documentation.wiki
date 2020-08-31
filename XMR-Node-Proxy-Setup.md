@@ -52,4 +52,4 @@ exit
 # Configuration
 We will now configure the proxy for our needs:
 
-¯\_(ツ)_/¯
+¯\\\_(ツ)_/¯
