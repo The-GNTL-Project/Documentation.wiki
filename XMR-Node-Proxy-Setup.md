@@ -47,6 +47,7 @@ configure using config.json
 cd ~/xmr-node-proxy/
 pm2 start proxy.js --name=proxy --log-date-format="YYYY-MM-DD HH:mm:ss:SSS Z"
 pm2 save
+exit
 ```
 # Configuration
 We will now configure the proxy for our needs:
