@@ -79,3 +79,12 @@ You are now left with a simple config.
    1. `CTRL-X`.
    1. `y`.
    1. Press Enter.
+# Run the Proxy
+We will now restart the proxy so it loads our configuration.
+1. Continuing in the SSH session, run through the following steps:
+   1. `pm2 restart proxy --update-env`.
+# Monitoring the Proxy
+The proxy has a live log monitor, accessible via the console, and it also has a web stats page showing connected miner stats.
+* Continuing in the SSH session, to opening up log monitor:
+  * `pm2 log` - This will show you a live auto-scrolling log.  Use `CTRL-C` to exit out of log monitor.
+* Web stats are available at `http://PROXYHOSTNAME_OR_IPDDRESS:8081/`.
