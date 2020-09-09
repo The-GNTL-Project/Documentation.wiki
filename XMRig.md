@@ -11,7 +11,7 @@ Where you see `COIN`, substitute this to the coin's Ticker, e.g. `xmr`
 These are all required before you proceed:
 1. 7-zip.
 1. The `COIN` you are mining, e.g. `xmr`.
-1. Pool port, typically `100nn`, `nn` being the last to digits unique to the pool.  See https://COIN.pool.gntl.co.uk/#/help/config_generator for guidance. e.g. `10009`
+1. Pool port, typically `100nn`, `nn` being the last to digits unique to the pool.  See https://COIN.pool.gntl.co.uk/#/ports for guidance. e.g. `10009`
 1. Wallet Address for the `COIN`.
 ## Download and Extract
 Let's now download and extract the required software:
