@@ -1,8 +1,11 @@
 # Description
 WalletCLI is available with almost all coins, and is much more stable than using a GUI Wallet, and is a low footprint on your PC, and it does not even have to be installed, as it's portable.
+
 The paths used in these instructions are examples, so feel free to substitute them.
+
 Where you see `PORT`, substitute this to the coin's port.
-Where you see `COIN`, substitute this to the coin's Ticker, e.g. `xmr`
+
+Where you see `COIN`, substitute this to the coin's Name, e.g. `monero`
 
 # Installation
 ## Pre-requisites
