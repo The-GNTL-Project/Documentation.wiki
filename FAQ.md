@@ -1,13 +1,20 @@
 # Description
 Here, you will find our frequently asked questions.
-### How do I run my own CLI Local Daemon on Linux?
-The Daemon executable is typically suffixed with a 'd', so you would run 'COINd --rpc-bind-ip 0.0.0.0 --confirm-external-bind'
+
+Where you see COIN, substitute this to the coin's Name, e.g. monero
+
+### How do I run my own CLI Local Daemon?
+The Daemon executable is typically suffixed with a `d`, so to run it with basic parameters, you would run:
+* `COINd --rpc-bind-ip 0.0.0.0 --confirm-external-bind --restricted-rpc`.
+
+You can check for all available parameters by running `COINd --help`.
 
 ### How do I connect my CLI Wallet to my Local Daemon?
-The wallet executable is typically named 'coin-wallet-cli', so you would run 'coin-wallet-cli --trusted-daemon --daemon-address 192.168.1.11:12345 --wallet-file=D:WalletsWALLETNAME --password X#$1Pd_z4~ta!3d', replace the daemon address and port with the appropriate details
+The wallet executable is typically named `COIN-wallet-cli', so you would run (replacing the daemon address, port, wallet location and password with the appropriate details):
+* `COIN-wallet-cli --trusted-daemon --daemon-address 192.168.1.11:12345 --wallet-file=C:\Wallets\WALLETNAME --password X#$1Pd_z4~ta!3d`
 
 ### What is mining and why should I be interested?
-Cryptocurrencies achieve decentralisation via a process called mining. When new transactions are created, they need to be validated. Miners compete with each other to validate a group of transactions(a.k.a. block). The winning miner is paid a block reward and collects transaction fees for the work carried out. Block rewards are also how new coins are generated and help regulate the economy of the currency.
+Cryptocurrencies achieve decentralization via a process called mining. When new transactions are created, they need to be validated. Miners compete with each other to validate a group of transactions(a.k.a. block). The winning miner is paid a block reward and collects transaction fees for the work carried out. Block rewards are also how new coins are generated and help regulate the economy of the currency.
 
 ### How do I start mining?
 You can start mining today if you have a computer that sits idle. Cyrpto can be mined on CPUs, GPU's or even a raspberry PI. To start mining you need to find the right mining software for your hardware and get going.
@@ -16,7 +23,7 @@ You can start mining today if you have a computer that sits idle. Cyrpto can be 
 If you are mining on a small scale, it becomes extremely hard and unpredictable to earn a stable profit on your mining income. Pool mining gives you the opportunity to join a group of miners and share earnings for a consistent payout.
 
 ### What is PPLNS?
-PPLNS is short for pay per last N shares. It is a method to split miner earnings fairly based on rounds. PPLNS hence favours loyal pool memebers over pool hoppers. For more information on PPLNS, have a look at What is PPLNS?
+PPLNS is short for pay per last N shares. It is a method to split miner earnings fairly based on rounds. PPLNS hence favours loyal pool members over pool hoppers.
 
 ### Is mining profitable?
 Mining can be profitable depending on the conditions involved. Your primary cost is your electricity and the cost of your hardware.
@@ -46,7 +53,7 @@ Optionally you could set a fixed difficulty via your miner command line options,
 Yes, check out our other pools on the side Menu bar, or the Pools homepage https://pool.gntl.co.uk
 
 ### Hardware?
-GPUs such as AMD Vega 56, 64, Frontier, VII etc. are best suited, but you can also use others, as well as CPUs.
+CPUs such as ARM, Intel, Xeon, and GPUs such as AMD and NVIDIA.
 
 ### Software?
 We recommend XMRig.
