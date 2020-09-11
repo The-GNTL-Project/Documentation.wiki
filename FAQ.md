@@ -49,8 +49,8 @@ When you select a pool port, the starting difficulty only represents your initia
 This assures you not creating too many or too few requests to your server optimizing bandwidth consumption and server loads.
 Optionally you could set a fixed difficulty via your miner command line options, though if you set a difficulty too high, you could exceed the 60 seconds job limit and loose earnings.
 
-### Can I mine other coins?
-Yes, check out our other pools on the side Menu bar, or the Pools homepage https://pool.gntl.co.uk
+### What coins can I mine?
+Check out our Pools homepage https://pool.gntl.co.uk
 
 ### Hardware?
 CPUs such as ARM, Intel, Xeon, and GPUs such as AMD and NVIDIA.
