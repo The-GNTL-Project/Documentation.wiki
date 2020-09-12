@@ -21,7 +21,7 @@ Let's now download and extract the required software:
 Let's create the wallet and perform an initial sync with GNTL's remote node:
 1. Launch a Command Prompt.
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
-   1. Create a new wallet by running `COIN-wallet-cli.exe --daemon-address daemon.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN`.
+   1. Create a new wallet by running `COIN-wallet-cli.exe --daemon-address node.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN`.
       1. Follow the on screen instructions, which will create your wallet
       1. Assign it a strong password.
       1. Choose your language.
@@ -36,7 +36,7 @@ Let's now create a batch file, which you to launch, sync and use your wallet:
 1. Create the file `C:\Data\WalletCLI\COIN-Wallet.cmd` using `Notepad`, with the following content (changing the variables):
 ```
 @echo off
-START "COIN Wallet" C:\Data\WalletCLI\COIN-wallet-cli --trusted-daemon --daemon-address daemon.pool.gntl.co.uk:PORT --wallet-file=C:\Data\Wallets\COIN
+START "COIN Wallet" C:\Data\WalletCLI\COIN-wallet-cli --trusted-daemon --daemon-address node.pool.gntl.co.uk:PORT --wallet-file=C:\Data\Wallets\COIN
 ```
 2. You can now launch your wallet using the batch file, as and when you need to.
 3. Type `exit` to save and close the wallet each time, do not just close the Command Prompt, else the wallet will not save.
@@ -44,7 +44,7 @@ START "COIN Wallet" C:\Data\WalletCLI\COIN-wallet-cli --trusted-daemon --daemon-
 Let's look at how you can recover/restore your wallet, if it has become corrupted, deleted, or you have just forgotten your password:
 1. Launch a Command Prompt.
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
-   1. Restore your wallet by running `COIN-wallet-cli.exe --daemon-address daemon.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COINnew -restore-from-seed`.
+   1. Restore your wallet by running `COIN-wallet-cli.exe --daemon-address node.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COINnew -restore-from-seed`.
       1. Follow the on screen instructions, which will restore your wallet from the Seed Phrase (which you would have saved when creating the wallet).
       1. For `Specify Electrum seed`, type/paste in your Seed Phrase (the 25 or so words).
       1. For `Enter seed offset passphrase`, you normally leave blank, unless you have one.
