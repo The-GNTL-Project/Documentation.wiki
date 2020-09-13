@@ -15,3 +15,8 @@ In order to make all optimizations in Windows you will need to have either a Pro
 1. Select, `Add User or Group`.
 1. Type in `Administrator`, provide a single space, then type in the name of your regular Windows User and select `Check Names`. Verify it looks correct, select `OK` twice and exit the Policy editor. 
 
+### Change Windows Power Plan to High Performance
+1. From the Start Menu, search for, `Choose a power plan`, and click `Open`.
+1. Select the `High Performance` plan (you may have to expand `Show additional plans`).
+1. Close the `Power Options` window.
+
