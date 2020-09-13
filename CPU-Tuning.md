@@ -8,10 +8,10 @@ These are all required before you proceed:
 1. blah.
 ## Windows
 In order to make all optimizations in Windows you will need to have either a Pro or Enterprise/LTSC license.
-### Huge Pages
-1. From the Start Menu, search for, `Local Security Policy`.
-1. Expand `Local Policy --> User Rights Assignment`.
-1. In the right pane double-click on, `Lock pages in memory`.
+### Enable the Lock Pages in Memory Option (aka Huge Pages)
+1. From the Start Menu, search for, `Local Security Policy`, and click `Run as Administrator`.
+1. Expand `Local Policies` > `User Rights Assignment`.
+1. In the right-hand pane double-click on, `Lock pages in memory`.
 1. Select, `Add User or Group`.
 1. Type in `Administrator`, provide a single space, then type in the name of your regular Windows User and select `Check Names`. Verify it looks correct, select `OK` twice and exit the Policy editor. 
 
