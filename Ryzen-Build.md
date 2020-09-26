@@ -14,6 +14,7 @@ These are all required before you proceed:
 **Memory**: Fast low latency ram, preferably Samsung B-die.
 
 **Video Card**: Most high-end Ryzen CPUs do not have an GPU, a high-end GPU is required if you are going to mine/game, else a low-end one is fine.
+
 **Storage**: Fast storage is great for gaming, else a simple SSD will be fine.
 
 **Power Supply**: At least 750W to handle all your components and future upgrade.
