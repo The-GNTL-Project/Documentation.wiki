@@ -3,13 +3,18 @@ This is a typical build for a AMD Ryzen machine
 # Components
 These are all required before you proceed:
 
-**Case**: Something of your taste, at least a Midi-Tower, to accommodate upgrades.
+**Case**: Something of your taste, at least a Midi-Tower, to accommodate upgrades. Some things to consider are if the system will serve a secondary purpose, or if it a dedicated device. If this is the start of your PC project, there is a good probability you will want to expand in the future.  Consider the following things:
+* Do not buy a case on looks alone, form must follow function. If it looks nice but is a difficult to work with, or has no expansion or extra components (fans), you might regret it later.
+* Filters are a good option to consider. You can typically fit aftermarket screens, but built-in is much cleaner.
+* A properly vented case should have an inlet, outlet, and ideally a passive vent for a PSU to get fresh air.  Typically these cases mount a PSU on the bottom of the case.
+* Consider expansion for 3.5" HDDs, you will likely want to add storage in the future, and there is no reason a miner can't also work as a file server
+* Ensure there are enough PCI slot punch-outs to accomodate your board, and perhaps future boards.
 
-**Motherboard**: Look for good ram support, as well as components such as NVMe/M2.
+**Motherboard**: Look for good ram support, as well as components such as NVMe/M2, multiple PCIe 4.0 x16 slots. One for each GPU that may be installed on the system. Note that if you are installing a large GPU directly on the board, it will cover the adjacent PCI slot. Ensure the slots are not just sized x16, but are actually wired as x16.  
 
-**CPU**: AMD Ryzen is the leader in high hashes.
+**CPU**: AMD Ryzen is the leader in high hashes that are energy efficient.
 
-**CPU Cooler**: You want to keep the CPU as cool as possible, so a big fat cooler is great.
+**CPU Cooler**: You want to keep the CPU as cool as possible, so a big fat cooler is great.  
 
 **Memory**: Fast low latency ram, preferably Samsung B-die.
 
