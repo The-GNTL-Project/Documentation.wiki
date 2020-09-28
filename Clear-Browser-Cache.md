@@ -1,5 +1,7 @@
 # Description
-Likely that changes have occurred, enough to break the display of pages.
+Pages are not app appearing correctly on the Chrome and Brave browsers.
+# Possible Reason
+It is likely that there has been recent changes to the website, enough to break the display of pages.
 # Fix
 Clear Cached images and files, via the Settings options:
 1. Click on the **Menu** and select **Settings**.
