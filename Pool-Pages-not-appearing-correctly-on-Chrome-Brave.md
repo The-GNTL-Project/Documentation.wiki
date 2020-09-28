@@ -1,0 +1,9 @@
+# Description
+Likely that changes have occurred, enough to break the display of pages.
+# Fix
+Clear Cached images and files, via the Settings options:
+1. Click on the **Menu** and select **Settings**.
+1. Type in `clear`, and select **Clear browsing data**.
+1. From the **Time** range drop-down, select **All time**.
+1. Un-tick everything apart from **Cached images and file**, and click on **Clear data**.
+1. Close the **Settings** window, and close all Browser windows, and re-launch the Browser.
