@@ -63,7 +63,7 @@ make -j$(nproc)
 For 0% donation:
 ```
 cd ~
-sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev
+sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev sed
 git clone https://github.com/xmrig/xmrig.git
 sed -i 's/5\;/0\;/g' xmrig/src/donate.h && sed -i 's/1\;/0\;/g' xmrig/src/donate.h
 mkdir xmrig/build && cd xmrig/build
