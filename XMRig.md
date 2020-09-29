@@ -60,7 +60,16 @@ mkdir xmrig/build && cd xmrig/build
 cmake ..
 make -j$(nproc)
 ```
-
+For 0% donation:
+```
+cd ~
+sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev
+git clone https://github.com/xmrig/xmrig.git
+sed -i 's/5\;/0\;/g' xmrig/src/donate.h && sed -i 's/1\;/0\;/g' xmrig/src/donate.h
+mkdir xmrig/build && cd xmrig/build
+cmake ..
+make -j$(nproc)
+```
 You should now be left with the `xmrig` binary in the build folder.  You can safely move this to a custom location, and then remove the source folder, e.g.:
 ```
 mkdir ~/XMRig
