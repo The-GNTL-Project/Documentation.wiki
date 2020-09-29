@@ -51,7 +51,7 @@ Let's now launch XMRig, and start mining:
 ## Ubuntu
 Run the following to grab lines to prepare the build environment, obtain the source, and build it:
 
-NOTE: To remove the default donation... after running the `git clone` line, edit the `xmrig/src/donate.h` file, setting both donate values to `0`, and save the file.
+Default build (includes xmrig dev donation):
 ```
 cd ~
 sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev
