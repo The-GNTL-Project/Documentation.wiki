@@ -47,6 +47,29 @@ e.g:
 Let's now launch XMRig, and start mining:
 1. Run `xmrig.exe` (as Administrator)
    1. You should now be mining.  Any issues, contact us on Discord for support.
+# Build from Source
+## Ubuntu
+Run the following to grab lines to prepare the build environment, obtain the source, and build it:
+
+NOTE: To remove the default donation... after running the `git clone` line, edit the `xmrig/src/donate.h` file, setting both donate values to `0`, and save the file.
+```
+cd ~
+sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev
+git clone https://github.com/xmrig/xmrig.git
+mkdir xmrig/build && cd xmrig/build
+cmake ..
+make -j$(nproc)
+```
+
+You should now be left with the `xmrig` binary in the build folder.  You can safely move this to a custom location, and then remove the source folder, e.g.:
+```
+mkdir ~/XMRig
+mv xmrig ~/XMRig/xmrig
+cd ~
+sudo rm xmrig -r
+```
+The xmrig binary is now located in the folder `XMRig`, in your home location.
+
 # Troubleshooting
 Here you will find some common error codes, and their meanings.
 * `read error: "end of file"` - You are trying to mine on a TLS port, but the config.json has the setting `"tls": false,`.  Change it to `"tls": true,`, and try again.
