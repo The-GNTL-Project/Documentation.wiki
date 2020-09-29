@@ -79,6 +79,59 @@ You are now left with a simple config.
    1. `CTRL-X`.
    1. `y`.
    1. Press Enter.
+## Example config file
+Here is our example config.json:
+```
+{
+  "pools": [
+    {
+      "hostname": "xmr.pool.gntl.co.uk",
+      "port": 30009,
+      "ssl": true,
+      "allowSelfSignedSSL": true,
+      "share": 100,
+      "username": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
+      "password": "XMR-NODE-PROXY:support@gntl.co.uk",
+      "keepAlive": true,
+      "algo": "rx/0",
+      "algo_perf": { "rx/0": 1, "rx/loki": 1 },
+      "blob_type": "cryptonote",
+      "default": true
+    }
+  ],
+  "listeningPorts": [
+    {
+      "port": 7000,
+      "ssl": true,
+      "diff": 10000
+    }
+  ],
+  "bindAddress": "0.0.0.0",
+  "developerShare": 0,
+  "daemonAddress": "127.0.0.1:18081",
+  "accessControl": {
+    "enabled": false,
+    "controlFile": "accessControl.json"
+  },
+  "httpEnable": true,
+  "httpAddress": "0.0.0.0",
+  "httpPort": "8081",
+  "httpUser": "",
+  "httpPass": "",
+  "addressWorkerID": false,
+  "minerInactivityTime": 120,
+  "keepOfflineMiners": 0,
+  "refreshTime": 30,
+  "theme": "light",
+  "coinSettings": {
+    "xmr":{
+      "minDiff": 1,
+      "maxDiff": 10000000,
+      "shareTargetTime": 30
+    }
+  }
+}
+```
 # Run the Proxy
 We will now restart the proxy so it loads our configuration.
 1. Continuing in the SSH session, run through the following steps:
