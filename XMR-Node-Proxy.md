@@ -53,33 +53,8 @@ pm2 save
 exit
 ```
 # Configuration
-We will now configure the proxy for our needs.  We will use `nano` to edit the config file, but you can use which ever editor you prefer:
-## Tidy up the Config file
-1. SSH into the server, and run through the following steps:
-   1. `nano xmr-node-proxy/config.json`.
-      1. Remove all pool sections apart from the 1st one.
-      1. Remove the coma from the 1 pool section that remains, so `},` becomes `}`.
-      1. Remove all listening ports, apart from the 1st one.
-      1. Remove the coma from the 1 listening port section that remains, so `},` becomes `}`.
-You are now left with a simple config.
-## Let now configure this for our needs
-1. Continuing in the SSH session, run through the following steps:
-   1. `pools` section:
-      1. `hostname` - This is the pool url for where you will be mining.
-      1. `port` - This is the pool port for the Pool.
-      1. `ssl` - Set this to `true` if you are using an SSL Port, else leave it as `false`.
-      1. `username` - This is your wallet address.
-      1. `password` - This is your Worker name, typically WORKER:EMAIL@DOMAIN.COM.
-   1. `listeningPorts` section:
-      1. `port` - Set this to whatever free port you want to use for your miners to connect to your proxy.
-      1. `ssl` - Set this to either `true` or `false`, depending on your needs.
-      1. `diff` - You can customise the difficulty for your miners, but the default is acceptable.
-## Save the changes
-1. Continuing in the SSH session, run through the following steps:
-   1. `CTRL-X`.
-   1. `y`.
-   1. Press Enter.
-## Example config file
+We will now configure the proxy for our needs.  We will use the following example config.json as a base for configuration:
+## Example Config File
 Here is our example config.json:
 ```
 {
@@ -132,6 +107,26 @@ Here is our example config.json:
   }
 }
 ```
+## Edit the Example Config file
+We will use `nano` to edit the config file, but you can use which ever editor you prefer:
+1. SSH into the server, and run through the following steps:
+   1. `nano xmr-node-proxy/config.json`.
+      1. Replace the contents with the Example Config File above.
+You are now left with our simple config.
+## Let's now configure this for our needs
+1. Continuing in the SSH session, run through the following steps:
+   1. `pools` section:
+      1. `username` - This is your wallet address, so change it to match yours.
+      1. `password` - This is your Worker name, typically WORKER:EMAIL@DOMAIN.COM, change this to yours.
+   1. `listeningPorts` section:
+      1. `port` - Set this to whatever free port you want to use for your miners to connect to your proxy.
+      1. `ssl` - Set this to either `true` or `false`, depending on your needs.
+      1. `diff` - You can customize the difficulty for your miners, but the default is acceptable.
+## Save the changes
+1. Continuing in the SSH session, run through the following steps:
+   1. `CTRL-X`.
+   1. `y`.
+   1. Press Enter.
 # Run the Proxy
 We will now restart the proxy so it loads our configuration.
 1. Continuing in the SSH session, run through the following steps:
