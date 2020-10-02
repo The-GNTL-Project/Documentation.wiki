@@ -12,9 +12,6 @@ You can start mining today if you have a computer that sits idle. Cyrpto can be 
 ### What is pool mining?
 If you are mining on a small scale, it becomes extremely hard and unpredictable to earn a stable profit on your mining income. Pool mining gives you the opportunity to join a group of miners and share earnings for a consistent payout.
 
-### What is PPLNS?
-PPLNS is short for pay per last N shares. It is a method to split miner earnings fairly based on rounds. PPLNS hence favours loyal pool members over pool hoppers.
-
 ### Is mining profitable?
 Mining can be profitable depending on the conditions involved. Your primary cost is your electricity and the cost of your hardware.
 It is not practical to calculate the exact amount you would earn as it depends on the total hash rate of the network, difficulty and your luck.
