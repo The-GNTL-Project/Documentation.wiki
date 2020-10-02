@@ -6,8 +6,8 @@ The payout for each user on PPLNS is determined as follows:
 
 1. While mining, all submitted results are tabulated in a continual list.
 1. A block is found by a miner with a difficulty of `x` and confirmed by the network.
-1. The mined difficulty is multiplied by `N` to determine the total number of shares, `x*N=Difficulty Limit`.
-1. The difficulty of the most recent shares are then summed until reaching the `Difficulty Limit`.
-1. When the limit is reached, you are paid based on the amount of shares you contributed.
+1. The mined difficulty is multiplied by `N` to determine limit, `x*N=Difficulty Limit`.
+1. The difficulty of the most recent shares are then summed until reaching the limit.
+1. When the limit is reached, you are paid a portion of the block reward based on the amount of shares you contributed in the difficulty summation.
 
 The PPLNS Window defines the approximate amount of time before earlier shares have no value (it is only an indicator).  This window constantly changes based on the pool's hashrate. It can be found on each coin's dashboard.  
