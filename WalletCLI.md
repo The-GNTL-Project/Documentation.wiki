@@ -3,6 +3,8 @@ WalletCLI is available with almost all coins, and is much more stable than using
 
 The paths used in these instructions are examples, so feel free to substitute them.
 
+Some WalletCLI's use slightly different parameters, so we have shown an example from the common ones.  If you see errors, just type in `--help` after the executable to show you the list of parameters.
+
 Where you see `PORT`, substitute this to the coin's port.
 
 Where you see `COIN`, substitute this to the coin's Name, e.g. `monero`
@@ -18,7 +20,7 @@ Let's now download and extract the required software:
 1. Extract the WalletCLI to a suitable location, e.g. `C:\Data\WalletCLI\`.
 1. You can now safely delete all files in the extracted location, apart from the `COIN-wallet-cli.exe`, as you will be using a remote daemon (unless you would like to run your own Daemon).
 ## Create your Wallet
-Let's create the wallet and perform an initial sync with GNTL's remote node:
+Let's create the wallet and perform an initial sync with GNTL's remote node.  NOTE: The folder structure for the wallet location must exist, as the WalletCLI is unable to create the structure for you:
 1. Launch a Command Prompt.
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
    1. Create a new wallet by running `COIN-wallet-cli.exe --daemon-address node.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN`.
