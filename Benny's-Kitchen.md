@@ -1,1 +1,13 @@
 Have you spent the entire day working in the mines? Toiling away for whatever coin you can dig up?  Perhaps it's time to take a break a cook a meal.  
+
+## Pork Chops in Mustard Sauce
+1. Brine pork chops in a mix of salt, pepper, white sugar, minced garlic and rosemary for at least 2 hours.
+1. Sear in a cast iron pan over high heat for ~2 minutes on each side, plus edges to render the fat.
+1. Turn the heat down, add some butter to the pan and baste the chops with the butter for a minute (add rosemary for additional flavor).
+1. Remove pork chops from pan and set aside.
+1. Add a small amount of olive oil with finely chopped shallots (or a vidalia onion) and 3-4 cloves of garlic.
+1. Once they have a bit of color, add 3/4 cup of white wine to deglaze the pan. 
+1. Reduce the alcohol and then add 1/3 cup of chicken stock. Reduce by 1/2.
+1. Add 1/3 cup of cream and bring to a simmer.
+1. Add 1 Tbs of spicy Dijon mustard.
+1. Return the pork chops to the pan and allow to simmer on low for about 4 minutes, remove and let sit to finish.
