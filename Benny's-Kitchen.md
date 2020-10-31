@@ -13,7 +13,7 @@ Have you spent the entire day working in the mines? Toiling away for whatever co
 1. Return the pork chops to the pan and allow to simmer on low for about 4 minutes, remove and let sit to finish.
 
 ## Pasta Fresco
-1. Start a large pot of water for pasta.
+1. Heat a large pot of water for pasta.
 1. In a small sauce pan, combine olive oil, red pepper flake, salt, and crushed garlic.
 1. When the garlic becomes a bit translucent, add (3) diced Roma tomatoes, a splash of red wine, and some Italian seasoning (basil, oregano, rosemary, marjoram, sage)
 1. Cook a pasta that can hold a loose sauce for about 4 minutes less than the recommended al dente time.
