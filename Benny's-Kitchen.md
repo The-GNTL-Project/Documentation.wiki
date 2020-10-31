@@ -24,7 +24,7 @@ Have you spent the entire day working in the mines? Toiling away for whatever co
 ## Baby Back Ribs
 1. Go down to your butcher, pick out a large rack of ribs and ask the person behind the counter to remove the membrane.  If you forget, you can grab it easily with a paper towel and pull it back slowly at a shallow angle to peal it away.
 1. Dry rub the ribs with a mixture of salt, pepper, paprika, mustard powder, mesquite, garlic, onion, and brown sugar.
-1. Lay out two sheets of aluminum foil, dull side up and place the ribs on the foil, add two more sheets of foil and crimp around the edges.
+1. Lay out two sheets of aluminum foil, dull side up and place the ribs on the foil, add two more sheets of foil on top and crimp around the edges.
 1. Cook for 2-3 hours on low heat (225 F).
 1. Remove the top layer of foil and slather the ribs with your favorite bbq sauce.
 1. Broil on low until the sauce caramelizes. If unable to get an even broil, use a kitchen torch.
