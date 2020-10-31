@@ -1,4 +1,4 @@
-Have you spent the entire day working in the mines? Toiling away for whatever coin you can dig up?  Perhaps it's time to take a break a cook a meal.  
+Have you spent the entire day working in the mines? Toiling away for whatever coin you can dig up?  Perhaps it's time to take a break and cook a meal.  
 
 ## Pork Chops in Mustard Sauce (Courtesy of @Ebm)
 1. Brine pork chops in a mix of salt, pepper, white sugar, minced garlic and rosemary for at least 2 hours.
