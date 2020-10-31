@@ -1,0 +1,1 @@
+Have you spent the entire day working in the mines? Toiling away for whatever coin you can dig up?  Perhaps it's time to take a break a cook a meal.  
