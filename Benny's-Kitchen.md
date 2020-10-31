@@ -11,3 +11,13 @@ Have you spent the entire day working in the mines? Toiling away for whatever co
 1. Add 1/3 cup of cream and bring to a simmer.
 1. Add 1 Tbs of spicy Dijon mustard.
 1. Return the pork chops to the pan and allow to simmer on low for about 4 minutes, remove and let sit to finish.
+
+## Pasta Fresco
+1. Start a large pot of water for pasta.
+1. In a small sauce pan, combine olive oil, red pepper flake, salt, and crushed garlic.
+1. When the garlic becomes a bit translucent, add (3) diced Roma tomatoes, a splash of red wine, and some Italian seasoning (basil, oregano, rosemary, marjoram, sage)
+1. Cook a pasta that can hold a loose sauce for about 4 minutes less than the recommended al dente time.
+1. Strain the pasta and leave behind a bit of the water
+1. Add the small sauce pan to the larger pot. 
+1. Allow the pasta to finish cooking until the remaining water is absorbed.
+
