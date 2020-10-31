@@ -1,6 +1,6 @@
 Have you spent the entire day working in the mines? Toiling away for whatever coin you can dig up?  Perhaps it's time to take a break a cook a meal.  
 
-## Pork Chops in Mustard Sauce
+## Pork Chops in Mustard Sauce (Courtesy of @Ebm)
 1. Brine pork chops in a mix of salt, pepper, white sugar, minced garlic and rosemary for at least 2 hours.
 1. Sear in a cast iron pan over high heat for ~2 minutes on each side, plus edges to render the fat.
 1. Turn the heat down, add some butter to the pan and baste the chops with the butter for a minute (add rosemary for additional flavor).
