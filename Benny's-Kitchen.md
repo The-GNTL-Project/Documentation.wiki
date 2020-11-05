@@ -30,3 +30,42 @@ Have you spent the entire day working in the mines? Toiling away for whatever co
 1. Remove the top layer of foil and slather the ribs with your favorite bbq sauce.
 1. Broil on low until the sauce caramelizes. If unable to get an even broil, use a kitchen torch.
 1. Flip the ribs meat side up, and repeat with more sauce and fire.
+
+## Tikka Masala 
+1. In a large saucepan, combine 2 Tbs ghee, 1 tsp cumin powder and half a vidalia onion, finely chopped. Cook until translucent
+1. Add 1 can of tomato puree, and heat slowly. Drive away all moisture until you are left with a paste, this will remove the acidity and return a sweeter flavor to the tomatoes
+1. Rehydrate the paste, add 2C water, and the following spices
+   - Garlic - 1 tsp
+   - Red Chile Powder- 3 tsp (Aleppo works well)
+   - Turmeric - 0.5 tsp
+   - Coriander - 3 tsp
+   - Cumin - 1 tsp
+   - Ginger - 1 tsp
+   - Fenugreek - 1 tsp
+   - Garam Masala - 2 tsp
+   - Chaat Masala - 2 tsp
+1. Return to a slow simmer and finish with 2 Tbs of heavy cream
+
+## Tikka Masala Marinade
+- Paneer 8 oz - large cubes
+- Green Pepper - coarse chop
+- Red Pepper - coarse chop
+- Red Onion - coarse chop
+- Ginger - 3 tsp
+- Garlic - 3 tsp
+- Red Chile Powder - 3 tsp (Aleppo)
+- Garam Masala - 1 tsp
+- Chaat Masala - 2 tsp
+- Fenugreek - 2 tsp
+- Coriander - 1 tsp
+- Lemon Juice - 6 tsp 
+- Thick plain yogurt - 1 regular serving amount (chobani plain)
+- Salt - bit
+
+## Paneer
+- Slowly heat 1 gallon of whole milk to 210 F (98 C), just before boil
+- Remove from heat, add a pinch of salt and 4 oz of lemon juice with a quick stir to incorporate
+- Allow to set for 10-20 minutes
+- Strain through cheesecloth or a nylon nut bag
+- Press out as much fluid as possible, forming it into a uniform flat shape about 1" thick
+- Refrigerate overnight.  If needed quickly, refrigerate for 2 hours, compress again, then freeze for 1 hour.
