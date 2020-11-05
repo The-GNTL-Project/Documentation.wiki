@@ -20,6 +20,7 @@ Have you spent the entire day working in the mines? Toiling away for whatever co
 1. Strain the pasta and leave behind a bit of the water
 1. Add the small sauce pan to the larger pot. 
 1. Allow the pasta to finish cooking until the remaining water is absorbed.
+1. Season with black pepper and fresh grated locatelli cheese. 
 
 ## Baby Back Ribs
 1. Go down to your butcher, pick out a large rack of ribs and ask the person behind the counter to remove the membrane.  If you forget, you can grab it easily with a paper towel and pull it back slowly at a shallow angle to peal it away.
