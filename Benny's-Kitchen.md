@@ -63,9 +63,9 @@ Have you spent the entire day working in the mines? Toiling away for whatever co
 - Salt - bit
 
 ## Paneer
-- Slowly heat 1 gallon of whole milk to 210 F (98 C), just before boil
-- Remove from heat, add a pinch of salt and 4 oz of lemon juice with a quick stir to incorporate
-- Allow to set for 10-20 minutes
-- Strain through cheesecloth or a nylon nut bag
-- Press out as much fluid as possible, forming it into a uniform flat shape about 1" thick
-- Refrigerate overnight.  If needed quickly, refrigerate for 2 hours, compress again, then freeze for 1 hour.
+1. Slowly heat 1 gallon of whole milk to 210 F (98 C), just before boil.
+1. Remove from heat, add a pinch of salt and 4 oz of lemon juice with a quick stir to incorporate.
+1. Allow to set for 10-20 minutes.
+1. Strain through cheesecloth or a nylon nut bag.
+1. Press out as much fluid as possible, forming it into a uniform flat shape about 1" thick.
+1. Refrigerate overnight.  If needed quickly, refrigerate for 2 hours, compress again, then freeze for 1 hour.
