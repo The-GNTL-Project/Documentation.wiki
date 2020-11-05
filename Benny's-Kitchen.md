@@ -69,3 +69,10 @@ Have you spent the entire day working in the mines? Toiling away for whatever co
 1. Strain through cheesecloth or a nylon nut bag.
 1. Press out as much fluid as possible, forming it into a uniform flat shape about 1" thick.
 1. Refrigerate overnight.  If needed quickly, refrigerate for 2 hours, compress again, then freeze for 1 hour.
+
+## Ghee
+1. Place 1 lb of butter into a suace pan and heat slowly to about 200 F.
+1. Hold at this temperature until all moisture evaporates and milk fats brown slightly.
+1. Preheat a mason jar with warm and boiling water to prevent rapid thermal shock.
+1. Pour the hot ghee into the jar and seal. 
+Unlike milk or butter, ghee is free of moisture. All milk solids are cooked. It can be treated like coconut oil with a stable and long shelf life.
