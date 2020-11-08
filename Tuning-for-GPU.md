@@ -28,6 +28,13 @@ We will now install and configure the downloaded files, to our requirements.  Pa
    1. These 2 files contains sub-key blocks from `0001` to `0013`.  You can now add/remove or edit the blocks in these files to match your environment, and Save and Close the Notepad windows.
 1. Double-click both `1100mhz_hbm_ad_905mv.reg` and `Disable_Crossfire_Ulps.reg`, and accept the prompts to merge the file into your computers registry.
 1. Reboot your computer.
-
-*** more to do ***
 ## NVIDIA cards
+*** to do ***
+# Run the Miner
+## AMD Vega cards
+### OverdriveNTool
+We now need to run apply manual clock settings, which is required at every reboot:
+1. Edit the `OverdriveNTool_Configure_Cards.cmd` file, and add/remove cards by adding/removing the corresponding entries.  You need to adjust this file, to match the number of cards you have present.  You can also run `OverdriveNTool.exe` to show you the card order, in case you have an iGPU.
+   1. e.g. `-r1 -r2` and `-p1RXVegaRef -p2RXVegaRef`.
+1. Double-click `OverdriveNTool_Configure_Cards.cmd`, which will apply soft clocks to your cards (removed at reboot).
+1. Now run your miner.
