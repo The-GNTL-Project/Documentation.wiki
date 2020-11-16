@@ -1,5 +1,24 @@
 Have you spent the entire day working in the mines? Toiling away for whatever coin you can dig up?  Perhaps it's time to take a break and cook a meal.  
 
+## New England Clam Chowder (Chowdah!)
+1. Dice up 4 pieces of slab bacon or an equivalent amount of panchetta and slowly annihilate them in a large soup pot. 
+1. Remove from heat, add 2 Tbs of butter, and allow to cool to room temperature.
+1. Add 0.25 cup of AP flour, and incorporate it into the bacon fat and melted butter, return the pot to a low heat and allow the flour to take on some color
+1. Dice and add in the following:
+   - Garlic - 3 cloves
+   - Vidalia (sweet) Onion - 1 medium
+   - Red potato - 2 medium
+   - Idaho potato - 2 medium
+   - Vegetable Broth - 2 cups
+   - Half-Half - 3 cups
+1. When the potatos are tender, mash them into the soup to make the base of the chowder
+1. Cut up and add in the following:
+   - Celery - 2 stalks, with leafy bits
+   - Italian Parsley - 1 bunch
+   - Sharp white cheddar - 8 oz
+1. When it comes to a low simmer, add in (2) drained cans of whole baby clams, return to simmer for a few minutes.
+1. Season with salt and pepper to taste as needed.
+
 ## Pork Chops in Mustard Sauce (Courtesy of @Ebm)
 1. Brine pork chops in a mix of salt, pepper, white sugar, minced garlic and rosemary for at least 2 hours.
 1. Sear in a cast iron pan over high heat for ~2 minutes on each side, plus edges to render the fat.
