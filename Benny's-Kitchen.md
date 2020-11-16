@@ -1,12 +1,12 @@
 Have you spent the entire day working in the mines? Toiling away for whatever coin you can dig up?  Perhaps it's time to take a break and cook a meal.  
 
 ## New England Clam Chowder (Chowdah!)
-1. Dice up 4 pieces of slab bacon or an equivalent amount of panchetta and slowly annihilate them in a large soup pot. 
+1. Dice up 4 pieces of slab bacon or an equivalent amount of panchetta and slowly annihilate them in a large soup pot.
+1. Add 1 medium diced vidalia (sweet) onion, simmer until translucent and lightly browned
 1. Remove from heat, add 2 Tbs of butter, and allow to cool to room temperature.
 1. Add 0.25 cup of AP flour, and incorporate it into the bacon fat and melted butter, return the pot to a low heat and allow the flour to take on some color
 1. Dice and add in the following:
    - Garlic - 3 cloves
-   - Vidalia (sweet) Onion - 1 medium
    - Red potato - 2 medium
    - Idaho potato - 2 medium
    - Vegetable Broth - 2 cups
