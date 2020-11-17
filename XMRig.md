@@ -36,12 +36,32 @@ Let's configure XMRig using our customized `config.json` file:
 "url": "COIN.pool.gntl.co.uk:100nn",
 "user": "WALLET_ADDRESS",
 "pass": "WORKER_ID:EMAIL_ADDRESS or just WORKER_ID",
+```
 
-e.g:
+e.g. 1 - Single worker (device), using a single `config.json` file:
+```
+"url": "xmr.pool.gntl.co.uk:10009",
+"user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
+"pass": "Desktop01",
 
 "url": "xmr.pool.gntl.co.uk:10009",
 "user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
 "pass": "Desktop01:support@gntl.co.uk",
+```
+
+e.g. 2 - Multiple workers (devices), using a separate `config.json` file for each worker:
+```
+"url": "xmr.pool.gntl.co.uk:10009",
+"user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
+"pass": "Desktop01:support@gntl.co.uk",
+
+"url": "xmr.pool.gntl.co.uk:10009",
+"user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
+"pass": "Desktop02",
+
+"url": "xmr.pool.gntl.co.uk:10009",
+"user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
+"pass": "Laptop01:support@gntl.co.uk",
 ```
 ## Launch the Miner
 Let's now launch XMRig, and start mining:
