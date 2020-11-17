@@ -46,7 +46,7 @@ START "COIN Wallet" C:\Data\WalletCLI\COIN-wallet-cli --trusted-daemon --daemon-
 Let's look at how you can recover/restore your wallet, if it has become corrupted, deleted, or you have just forgotten your password:
 1. Launch a Command Prompt.
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
-   1. Restore your wallet by running `COIN-wallet-cli.exe --daemon-address node.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COINnew --restore-from-seed`.
+   1. Restore your wallet by running `COIN-wallet-cli.exe --daemon-address node.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COINnew --restore-deterministic-wallet`.
       1. Follow the on screen instructions, which will restore your wallet from the Seed Phrase (which you would have saved when creating the wallet).
       1. For `Specify Electrum seed`, type/paste in your Seed Phrase (the 25 or so words).
       1. For `Enter seed offset passphrase`, you normally leave blank, unless you have one.
