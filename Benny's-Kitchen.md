@@ -9,7 +9,7 @@ Have you spent the entire day working in the mines? Toiling away for whatever co
    - Garlic - 3 cloves
    - Red potato - 2 medium
    - Idaho potato - 2 medium
-   - Vegetable Broth - 2 cups
+   - Vegetable Broth - 3-4 cups (add 3, hold off on any extra until the end when you can judge the texture)
    - Half-Half - 3 cups
 1. When the potatos are tender, mash them into the soup to make the base of the chowder
 1. Cut up and add in the following:
