@@ -33,6 +33,10 @@ We will now install and configure the downloaded files, to our requirements.  Pa
 # Run the Miner
 ## AMD Vega cards
 ### OverdriveNTool
+**NOTE**: The included configuration is for Vega cards with Samsung memory.  If you have Hynix, you will have to adjust the clock settings:
+
+e.g. Change `Mem_P3=1100` to `Mem_P3=935`.
+
 We now need to run apply manual clock settings, which is required at every reboot:
 1. Edit the `OverdriveNTool_Configure_Cards.cmd` file, and add/remove cards by adding/removing the corresponding entries.  You need to adjust this file, to match the number of cards you have present.  You can also run `OverdriveNTool.exe` to show you the card order, in case you have an iGPU.
    1. e.g. `-r1 -r2` and `-p1RXVegaRef -p2RXVegaRef`.
