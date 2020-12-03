@@ -7,7 +7,7 @@ Where you see COIN, substitute this to the coin's Name, e.g. monero
 Cryptocurrencies achieve decentralization via a process called mining. When new transactions are created, they need to be validated. Miners compete with each other to validate a group of transactions(a.k.a. block). The winning miner is paid a block reward and collects transaction fees for the work carried out. Block rewards are also how new coins are generated and help regulate the economy of the currency.
 
 ### How do I start mining?
-You can start mining today if you have a computer that sits idle. Cyrpto can be mined on CPUs, GPU's or even a raspberry PI. To start mining you need to find the right mining software for your hardware and get going.
+You can start mining today if you have a computer that sits idle. Crypto can be mined on CPUs, GPU's or even a raspberry Pi. To start mining you need to find the right mining software for your hardware and get going.
 
 ### What is pool mining?
 If you are mining on a small scale, it becomes extremely hard and unpredictable to earn a stable profit on your mining income. Pool mining gives you the opportunity to join a group of miners and share earnings for a consistent payout.
