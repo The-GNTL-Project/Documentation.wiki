@@ -46,10 +46,6 @@ sudo chown -R $CURUSER. ~/.pm2
 pm2 install pm2-logrotate
 source ~/.bashrc
 pm2 set pm2-logrotate:retain 14
-configure using config.json
-cd ~/xmr-node-proxy/
-pm2 start proxy.js --name=proxy --log-date-format="YYYY-MM-DD HH:mm:ss:SSS Z"
-pm2 save
 exit
 ```
 # Configuration
@@ -128,9 +124,13 @@ You are now left with our simple config.
    1. `y`.
    1. Press Enter.
 # Run the Proxy
-We will now restart the proxy so it loads our configuration.
+We will now start the proxy so it loads our configuration.
 1. Continuing in the SSH session, run through the following steps:
-   1. `pm2 restart proxy --update-env`.
+```
+cd ~/xmr-node-proxy/
+pm2 start proxy.js --name=proxy --log-date-format="YYYY-MM-DD HH:mm:ss:SSS Z"
+pm2 save
+```
 # Monitoring the Proxy
 The proxy has a live log monitor, accessible via the console, and it also has a web stats page showing connected miner stats.
 * Continuing in the SSH session, to opening up log monitor:
