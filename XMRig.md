@@ -19,7 +19,7 @@ Let's now download and extract the required software:
 1. `XMRig-n.n.n-Including-AMD-BKdilse.7z` - This is the CPU & AMD (opencl) Miner.  This is always required.
 1. `XMRig-n.n.n-NVIDIA-DLLs-Only.7z` - This is the NVIDIA (cuda) DLLs.  Only required if you want to use NVIDIA GPU for Mining.
 
-NOTE: Equilibria uses the `CN/GPU` Algorithm, which is not supported in the latest releases of XMRig, so grab `v5.9.0`.
+NOTE: Conceal and Equilibria use the `CN/GPU` Algorithm, which is not supported in the latest releases of XMRig, so grab `v5.9.0`.
 1. Download required version of XMRig from the [GNTL Discord Server](https://discord.gg/4HyVA2A)
 1. Extract XMRig to a suitable location, e.g. `C:\Data\XMRig\`.
 ## Configure XMRig
