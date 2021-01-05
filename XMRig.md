@@ -105,3 +105,7 @@ Here you will find some common error codes, and their meanings.
 * `error: "Unauthenticated", code: -1` and `no active pools, stop mining` - Your hardware may require clock adjustments, power setting checks, as the device is struggling to hash.  Try applying some clock settings for your device, and try again.
 * The miner does not connect to the pool, and connects to the XMRig Dev Pool instead using a 5% Fee.  This occurs when there is an issue with the config, so review the initial XMRig console, which should display the error it is seeing, correct your config, and try again.
 * Difficulty is too high, or adjusting incorrectly.  The pool adjusts your difficulty automatically, but occasionally it is not correct.  Review the difficulty when it looks ok, and set it manually in the `config.json`, adding `+nnnn` after your wallet address, which sets a static difficulty, and try again.
+## Enable Logging
+This is how you enable logging, with an example path (note that the path is a little like Linux formatting):
+1. Open `config.json` in `Notepad`.
+   1. Change `"log-file": null,` to `"log-file": "C:/Miner/XMRig/xmrig.log"`.
