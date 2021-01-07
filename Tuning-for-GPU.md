@@ -29,7 +29,21 @@ We will now install and configure the downloaded files, to our requirements.  Pa
 1. Double-click both `1100mhz_hbm_ad_905mv.reg` and `Disable_Crossfire_Ulps.reg`, and accept the prompts to merge the file into your computers registry.
 1. Reboot your computer.
 ## NVIDIA cards
-*** to do ***
+### Pre-requisites
+These are all required before you proceed, and files are available them on the Internet:
+1. **Administrator privileges** - To install software.
+1. **MSI Afterburner**, available from **https://www.guru3d.com/files-details/afterburner-download-msi.html**.
+1. Recommended Settings for your card, available on the Internet.
+### Install and Configure to our requirements
+We will now install and configure the downloaded files, to our requirements.  Paths can be substituted to whatever you are using:
+1. Copy all files over to `C:\Miner\Config\`.
+1. Install **MSI Afterburner**.
+1. Launch **MSI Afterburner**.
+   1. Click the **Cog** button to open up **MSI Afterburner properties**.
+      1. On the **General Tab**, tick **Unlock voltage control**, and then click **OK**.  Choose **Yes** when prompted to restart MSI Afterburner.
+   1. In the **Profile** section, click on the **Save** button, and then click **1** to save the default profile as **1**.
+   1. Refer to your card's recommended clock settings, and adjust the sliders accordingly, and then click the **Tick** button.
+   1. In the **Profile** section, click on the **Save** button, and then click **2** to save the default profile as **2**.
 # Run the Miner
 ## AMD Vega cards
 ### OverdriveNTool
