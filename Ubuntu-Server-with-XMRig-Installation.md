@@ -42,7 +42,7 @@ cd ~/XMRig
 wget https://raw.githubusercontent.com/GNTLMiningPools/Mining-Support/master/config.json
 ```
 ## Edit the config.json file, adding Pool, Wallet and Worker name
-Edit the file using your preferred editor, adding for example:
+Edit the file `~/XMRig/config.json` using your preferred editor, adding for example:
 ```
 "url": "xmr.pool.gntl.co.uk:10009",
 "user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
