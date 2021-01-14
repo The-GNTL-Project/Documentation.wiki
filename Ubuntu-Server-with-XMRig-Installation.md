@@ -31,7 +31,7 @@ sudo rm xmrig -r
 ```
 ## Enable Hugepages
 This will increase your hashing performance:
-Edit the file using your preferred editor, adding the following to the end of the file:
+Edit the file `/etc/sysctl.conf` using your preferred editor, adding the following to the end of the file:
 ```
 vm.nr_hugepages=1024
 ```
