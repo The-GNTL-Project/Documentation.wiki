@@ -43,7 +43,7 @@ These are some common hardware recommendations:
     * xxx.
     * xxx.
 ## Memory
-  * G.SKILL Ripjaws V Series F4-3200C14D-16GVK 16 GB (8 GB x 2) DDR4 3200 MHz CL14 Memory Kit.
+  * Team Group RIPPED Edition 16GB (2x8GB) DDR4PC4-28800C14 3600MHz Dual Channel Kit.
     * xxx.
     * xxx.
     * xxx.
@@ -57,9 +57,6 @@ These are some common hardware recommendations:
   * xxx.
     * xxx.
 # Tuning
-## BIOS Changes
-These are the recommendations:
-1. xxx.
 ## Clocking
 These are the recommendations:
 1. xxx.
