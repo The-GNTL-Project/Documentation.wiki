@@ -1,5 +1,5 @@
 # Description
-Pages are not app appearing correctly on the Chrome and Brave browsers.
+Pages are not appearing correctly on the Chrome and Brave browsers.
 # Possible Reason
 It is likely that there has been recent changes to the website, enough to break the display of pages.
 # Fix
