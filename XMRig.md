@@ -101,7 +101,7 @@ The xmrig binary is now located in the folder `XMRig`, in your home location.
 
 # Troubleshooting
 Here you will find some common error codes, and their meanings.
-* `connect error: "operation cancelled"` - Your public IP address may be in the Pools IP Blacklist (possibly by error), please contact Pool Support.
+* `connect error: "operation cancelled"` - You have not configured the `COIN.pool.gntl.co.uk:100nn` values, or your public IP address may be in the Pools IP Blacklist (possibly by error), please contact Pool Support.
 * `connect error: "permission denied"` - Your Anti-Virus or Firewall software may be blocking the miner executable.  Ensure you have created an exclusion for the miner folder.
 * `read error: "end of file"` - You are trying to mine on a TLS port, but the config.json has the setting `"tls": false,`.  Change it to `"tls": true,`, and try again.
 * `error: "Unauthenticated", code: -1` and `no active pools, stop mining` - Your hardware may require clock adjustments, power setting checks, as the device is struggling to hash.  Try applying some clock settings for your device, and try again.
