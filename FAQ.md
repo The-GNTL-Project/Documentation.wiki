@@ -27,6 +27,10 @@ Payout threshold is the minimum amount that needs to be earned before the pool p
 To change your payment threshold, click the wrench after you login via "Login" button on the top right.
 You could also adjust your payout threshold to regulate your payout schedule etc daily/weekly etc depending on your hash rate. NOTE: There is a known cache issue with the Pool UI, so you may have to open the browser in Private mode, to make sure changes are saved.
 
+### What is the Pool Scaling Transaction Fee?
+The pool has to pays the transaction fee when it pays you, just as you pay the transaction fee when you pay someone or send your coins to an exchange.  The pool will deduct a scaling amount every time it pays you. 
+ To save on fees, it is recommended that you increase your minimum payout.  The higher your payout, the lower the transaction fee.  If you set your minimum payout high enough, your fee is waived and you will receive your full payout.  You can view the Fee scale on the pool's homepage, as a scaling graph.
+
 ### IP Banning?
 Your IP gets banned if you submit invalid shares to the pool server. This usually happens if your card is overclocked or unstable.
 The ban is temporary and usually cleared in 15 mins.
