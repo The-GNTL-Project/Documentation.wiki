@@ -63,6 +63,18 @@ e.g. 2 - Multiple workers (devices), using a separate `config.json` file for eac
 "user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
 "pass": "Laptop01:support@gntl.co.uk",
 ```
+
+e.g. 3 - Single worker (device), using a single `config.json` file, assigning a static difficulty of 25000:
+```
+"url": "xmr.pool.gntl.co.uk:10009",
+"user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo+25000",
+"pass": "Desktop01",
+
+"url": "xmr.pool.gntl.co.uk:10009",
+"user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo+25000",
+"pass": "Desktop01:support@gntl.co.uk",
+```
+
 ## Launch the Miner
 Let's now launch XMRig, and start mining:
 1. Run `xmrig.exe` (as Administrator)
