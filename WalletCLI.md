@@ -5,7 +5,7 @@ The paths used in these instructions are examples, so feel free to substitute th
 
 Some WalletCLI's use slightly different parameters, so we have shown an example from the common ones.  If you see errors, just type in `--help` after the executable to show you the list of parameters.
 
-Where you see `PORT`, substitute this to the coin's port.
+Where you see `PORT`, substitute this to the coin's remote node port, which is shown on the Pool's homepage, as the Remote Node.
 
 Where you see `COIN`, substitute this to the coin's Name, e.g. `monero`
 
