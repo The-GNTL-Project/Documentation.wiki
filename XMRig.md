@@ -111,6 +111,13 @@ sudo rm xmrig -r
 ```
 The xmrig binary is now located in the folder `XMRig`, in your home location.
 
+## Download the GNTL custom config.json file
+```
+cd ~/XMRig
+wget https://raw.githubusercontent.com/GNTLMiningPools/Mining-Support/master/config.json
+```
+Configure using the examples above.
+
 # Troubleshooting
 Here you will find some common error codes, and their meanings.
 * `connect error: "operation cancelled"` - You have not configured the `COIN.pool.gntl.co.uk:100nn` values, or your public IP address may be in the Pools IP Blacklist (possibly by error), please contact Pool Support.
