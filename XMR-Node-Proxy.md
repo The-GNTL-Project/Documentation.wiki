@@ -1,22 +1,22 @@
 # Description
 Here is our simple setup guide for XMR Node Proxy, using the Moneroocean maintained repository.
+
 We recommend using XMR Node Proxy, when you are mining using more than 10 workers.  The proxy gains a massive boost over a basic pool by accepting that the majority of the hashes submitted will not be valid (does not exceed the required difficulty of the pool). Due to this, the proxy doesn't bother with attempting to validate the hash state nor value until the share difficulty exceeds the pool difficulty.
 
-In testing, we've seen AWS t2.micro instances take upwards of 2k connections, while t2.small taking 6k. The proxy is extremely light weight, and while there are more features on the way, it's our goal to keep the proxy as light weight as possible.
-Installation has been tested on Ubuntu 16.04 Server LTS minimal install, but may also work on newer versions.
+The proxy is extremely light weight.  Installation has been tested on Ubuntu Server 20.04.1 (minimal install), but can also work on other versions.
 # Installation
 ## Pre-requisites
 These are all required before you proceed:
-1. Server with minimum of 512MB RAM, and at least 5GB Disk Space.
-1. Ubuntu 16.04 Server LTS minimal installed, with Standard system utilities & OpenSSH Server.
+1. A Computer with a minimum of 512MB RAM, and at least 5GB Disk Space.
+1. Ubuntu Server 20.04 installed, with OpenSSH Server.
 1. An SSH Client, such as puTTY.
 ## Install Updates
 Lets update our server, using a screen session, in case we loose the SSH connection, this allows us to pickup where we left off:
 1. SSH into the server, and run the following:
 ```
 screen -S Install
-sudo apt-get update && apt-get upgrade -y
-sudo apt-get dist-upgrade -y
+sudo apt update && apt upgrade -y
+sudo apt dist-upgrade -y
 sudo reboot now
 ```
 ## Install XMR-Node-Proxy
@@ -25,9 +25,7 @@ Lets now install XMR-Node-Proxy, again, using a screen session, in case we loose
 ```
 screen -S Install
 CURUSER=$(whoami)
-sudo apt-get -y update
-sudo DEBIAN_FRONTEND=noninteractive apt-get -y upgrade
-sudo DEBIAN_FRONTEND=noninteractive apt-get -y install git curl make g++ python-virtualenv libboost-dev libboost-system-dev libboost-date-time-dev
+sudo apt -y install make g++ python libboost-dev libboost-system-dev libboost-date-time-dev libsodium-dev
 cd ~
 git clone https://github.com/MoneroOcean/xmr-node-proxy
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.0/install.sh | bash
@@ -49,9 +47,9 @@ pm2 set pm2-logrotate:retain 14
 exit
 ```
 # Configuration
-We will now configure the proxy for our needs.  We will use the following example config.json as a base for configuration:
-## Example Config File
-Here is our example config.json:
+We will now configure the proxy for our needs.  We will use the following config as a base for configuration:
+## Base Config
+Here is the content, which we will use as a base:
 ```
 {
   "pools": [
@@ -64,7 +62,7 @@ Here is our example config.json:
       "username": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
       "password": "XMR-NODE-PROXY:support@gntl.co.uk",
       "keepAlive": true,
-      "algo": "rx/0",
+      "algo": null,
       "algo_perf": { "rx/0": 1, "rx/loki": 1 },
       "blob_type": "cryptonote",
       "default": true
@@ -91,35 +89,35 @@ Here is our example config.json:
   "httpPass": "",
   "addressWorkerID": false,
   "minerInactivityTime": 120,
-  "keepOfflineMiners": 0,
+  "keepOfflineMiners": 1,
   "refreshTime": 30,
   "theme": "light",
   "coinSettings": {
     "xmr":{
-      "minDiff": 1,
-      "maxDiff": 10000000,
+      "minDiff": 100,
+      "maxDiff": 5000000000000,
       "shareTargetTime": 30
     }
   }
 }
 ```
-## Edit the Example Config file
-We will use `nano` to edit the config file, but you can use which ever editor you prefer:
+## Edit the installed Config File
+We will use `nano` to edit the installed config file (replacing the contents with our own), but you can use which ever editor you prefer:
 1. SSH into the server, and run through the following steps:
    1. `nano xmr-node-proxy/config.json`.
-      1. Replace the contents with the Example Config File above.
-You are now left with our simple config.
-## Let's now configure this for our needs
-1. Continuing in the SSH session, run through the following steps:
-   1. `pools` section:
-      1. `username` - This is your wallet address, so change it to match yours.
-      1. `password` - This is your Worker name, typically WORKER:EMAIL@DOMAIN.COM, change this to yours.
+      1. Replace the contents with the Base Config (above).
+You are now left with our Base Config.
+## Configure this for our needs
+1. Continuing in the editor, run through the following steps:
+   1. `pools` section changes:
+      1. `username` - Set this to your wallet address.
+      1. `password` - Set this to a valid Worker name, typically WORKER:EMAIL@DOMAIN.COM.
    1. `listeningPorts` section:
-      1. `port` - Set this to whatever free port you want to use for your miners to connect to your proxy.
-      1. `ssl` - Set this to either `true` or `false`, depending on your needs.
+      1. `port` - Set this to whatever port your individual miners will be connecting to the proxy on.
+      1. `ssl` - Set this to either `true` or `false`, depending on your needs.  It's not essential in an internal environment.
       1. `diff` - You can customize the difficulty for your miners, but the default is acceptable.
 ## Save the changes
-1. Continuing in the SSH session, run through the following steps:
+1. Continuing in the editor, run through the following steps:
    1. `CTRL-X`.
    1. `y`.
    1. Press Enter.
