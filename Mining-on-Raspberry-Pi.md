@@ -22,11 +22,13 @@ These are all required before you proceed:
 
 ## Installing XMRig
 Once at the location of your tar.gz file, do the following:
-`sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev`
-`tar xvf xmrig-6.x.x.tar.gz`
-`mkdir xmrig/build && cd xmrig/build`
-`cmake ..`
-`make -j$(nproc)`
+```
+sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev
+tar xvf xmrig-6.x.x.tar.gz
+mkdir xmrig/build && cd xmrig/build
+cmake ..
+make -j$(nproc)
+```
 
 Your XMRig should now be ready to run, save for configuration. You are more than welcome to try using the config.json and the --config parameter of XMRig, but I haven't had any luck with it whatsoever. For those who want to run it using command parameters, I recommend using the [xmrig config wizard](https://xmrig.com/wizard)
 ## Resources
