@@ -31,7 +31,7 @@ Let's configure XMRig using our customized `config.json` file:
       1. `"enabled": true,`
    1. If you want to enable NVIDIA GPU mining, set it in the `cuda` section:
       1. `"enabled": true,`
-   1. Change the following section, with the details of the `COIN` you are mining, and then Save and Close `Notepad`:
+   1. Change the following section, with the details of the `COIN` you are mining, and then Save and Close `Notepad`  **NOTE**: The email format can be first@domain.com, first.last@domain.com, but cannot be first.initial.last@domain.com (please contact support if you need this enabled):
 ```
 "url": "COIN.pool.gntl.co.uk:100nn",
 "user": "WALLET_ADDRESS",
