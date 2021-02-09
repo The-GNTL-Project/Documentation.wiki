@@ -120,6 +120,24 @@ wget https://raw.githubusercontent.com/GNTLMiningPools/Mining-Support/master/con
 ```
 Configure using the examples above.
 
+# Launching multiple instances to mine different coins
+Here you will find a sample Command File, which launches multiple instances of XMRig with custom configs for different coins.
+
+You must config each coin config with your desired mining settings, such as CPU/GPU threads, and turn on/off CPU/GPU mining.
+
+You should also create the appropriate folder structure.  e.g. `C:\XMRig` (containing the miner sofware), `C:\XMRig\Configs` (containing the custom configs)
+1. Open **Notepad** and paste in the following:
+
+```
+@echo off
+set XMRIGPATH=C:\XMRig
+START powershell -Command "Start-Process -WorkingDirectory %XMRIGPATH% 'xmrig.exe' '--config=Configs\BLOC_config.json' -Verb runAs"
+START powershell -Command "Start-Process -WorkingDirectory %XMRIGPATH% 'xmrig.exe' '--config=Configs\CONCEAL_config.json' -Verb runAs"
+START powershell -Command "Start-Process -WorkingDirectory %XMRIGPATH% 'xmrig.exe' '--config=Configs\HAVEN_config.json' -Verb runAs"
+```
+
+1. Save the file to a suitable location and close **Notepad**, naming it `Start-XMRig.cmd` (be sure to change the **Save as type** to **All Files**).
+1. Double-click the `Start-XMRig.cmd` to start mining, which will launch multiple instances of XMRig, using your custom configs.
 # Troubleshooting
 Here you will find some common error codes, and their meanings.
 * `connect error: "operation cancelled"` - You have not configured the `COIN.pool.gntl.co.uk:100nn` values, or your public IP address may be in the Pools IP Blacklist (possibly by error), please contact Pool Support.
