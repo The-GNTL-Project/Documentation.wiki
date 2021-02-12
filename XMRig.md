@@ -34,6 +34,9 @@ Let's configure XMRig using our customized `config.json` file:
    1. Change the following section, with the details of the `COIN` you are mining, and then Save and Close `Notepad`.
 
 **NOTE**: The email format can be first@domain.com, first.last@domain.com, but cannot be first.initial.last@domain.com (please contact support if you need this enabled):
+
+
+2. You need to change this section, using the examples below. The `WORKER_ID` is what you want to call your miner, `WORKER_ID:EMAIL_ADDRESS` will allow payout threshold changes and email alerts:
 ```
 "url": "COIN.pool.gntl.co.uk:100nn",
 "user": "WALLET_ADDRESS",
