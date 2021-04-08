@@ -1,5 +1,5 @@
 # Description
-Description here...
+Description goes here...
 # Installation
 ## Pre-requisites
 These are all required before you proceed:
