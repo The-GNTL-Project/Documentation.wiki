@@ -5,23 +5,39 @@ The paths used in these instructions are examples, so feel free to substitute th
 
 Some WalletCLI's use slightly different parameters, so we have shown an example from the common ones.  If you see errors, just type in `--help` after the executable to show you the list of parameters.
 
-Where you see `PORT`, substitute this to the coin's remote node port, which is shown on the Pool's homepage, as the Remote Node.
+Where you see **PORT**, substitute this to the coin's remote node port, which is shown on the Pool's homepage, as the Remote Node, e.g. **16662**.
 
-Where you see `COIN`, substitute this to the coin's Name, e.g. `monero`
+Where you see **COIN**, substitute this to the coin's Name, e.g. **GNTL**.
 
 # Installation
 ## Pre-requisites
 These are all required before you proceed:
-1. Download link to WalletCLI.
-1. Port used by remote node.
+1. Latest version of the release.
+1. Remote node address and port (if you intend to use one). See Pool's homepage for these details..
 ## Download and Extract
 Let's now download and extract the required software:
-1. Download the WalletCLI zip file from the coin's download link, or github repository.
-1. Extract the WalletCLI to a suitable location, e.g. `C:\Data\WalletCLI\`.
-1. You can now safely delete all files in the extracted location, apart from the `COIN-wallet-cli.exe`, as you will be using a remote daemon (unless you would like to run your own Daemon).
+1. Download the latest release of CLI from the official source (details are available in the Getting Started section of the Pool).
+1. Extract the WalletCLI to a suitable location, e.g. **C:\Data\WalletCLI\**.
+1. You can delete non-essential files, and keep only what is required, as listed below (example of filenames):
+   1. **COIN-wallet-cli.exe** - This is the Wallet CLI (we want to keep this).
+   1. **COINd.exe** - This is the Daemon (only required is you will run your own daemon, and sync the blockchain).
+## Run the Daemon (optional)
+You can run your Daemon, which is the most secure way to use the Wallet CLI with, and it also supports the network, as other peers can also exchange data with your Daemon:
+1. Launch a **Command Prompt**.
+   1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
+   1. Run the Daemon executable, which will launch and start to download the blockchain, showing you the progress in the Command Prompt:.
+      1. `COINd`.
+
+NOTE: It may take several hours or longer, to fully sync the blockchain, depending on your hardware and internet connection.
+
+To exit the Daemon at any time:
+`exit` or simply use **CTRL-C**.
+
+NOTE: Do not just close the Command Prompt, as this will not save the current progress, to allow you to continue later.  The stopping of the daemon must be graceful.
+
 ## Create your Wallet
 Let's create the wallet and perform an initial sync with GNTL's remote node.  NOTE: The folder structure for the wallet location must exist, as the WalletCLI is unable to create the structure for you:
-1. Launch a Command Prompt.
+1. Launch a **Command Prompt**.
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
    1. Create a new wallet by running `COIN-wallet-cli.exe --daemon-address node.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN`.
       1. Follow the on screen instructions, which will create your wallet
