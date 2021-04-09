@@ -79,13 +79,24 @@ Let's look at how you can recover/restore your wallet, if it has become corrupte
 Here are some useful commands you will need to use your wallet.  You can type in `help`, which shows you all the commands available, with an explanation of each, but we'll look at the common ones:
 
 Open your wallet, either manually, or by using the `COIN-Wallet.cmd`.
+* `address` - Displays the wallet's main address.
+* `address all` - Displays all the wallet's addresses.
+* `address new LABEL` - Creates a new sub-address labelled LABEL (name it whatever you want).
 * `balance` - Shows your Balance, where `Balance` is your total balance, and `Unlocked balance` is your available balance.
+* `bc_height` - Displays the blockchain height.
+* `password` - Used to change your wallet password.
+* `help` - Displays help on all wallet commands.
 * `refresh` - Refreshes your wallet, in case the wallet lost an internet connection and stopped syncing.
 * `rescan_bc` - re-scans the entire blockchain, which is sometimes required if your wallet is missing transactions.
+* `seed` - Displays the wallet's seed phrase.
 * `show_transfers` - Shows all transfers in and out.
 * `show_transfers in` - Shows all transfers that came in.
 * `show_transfers out` - Shows all transfers that went out.
-* `transfer` - Used to transfer coins.  Typical usage is:
-   * `transfer address amount`.
+* `status` - Displays the wallet's status:
 * `sweep_all` - Transfer entire balance. Typical usage is:
    * `sweep_all address`.
+* `transfer` - Used to transfer coins.  Typical usage is:
+   * `transfer address amount`.
+# Troubleshooting
+## Common Issues
+Here you will find some common error codes, and their meanings:
