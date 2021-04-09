@@ -54,6 +54,15 @@ Difficulty is a measure of how difficult it is to find a hash below a given targ
 Mining is probabilistic in nature: if you find a block earlier than you statistically should on average, you are lucky, and if it takes longer, you are unlucky. A perfect pool would find a block on 100% luck value. Less then 100% means the pool was lucky. More then 100% means the pool was unlucky. Over a long period of time, luck should thread towards 100%. You can check the average luck the pool has on the last 25 blocks, on the pool's dashboard.
 Effort is used somewhat interchangeably with luck. A low effort block is similar to high luck, a high effort block is similar to low luck.
 
+### Why have I not earned for days?
+The dashboard shows you your estimated earnings, if a block is mine at 100% effort.  If the pool has experienced bad luck, the effort can go over 100%, so everyone mining will not get any balance due until a block is mined.  Once a high effort block is mined, and confirmed, the total due is updated for all miners, and won't be as much as the estimate, due to the amount of effort it took to mine.  Subsequent lower effort blocks will make up for this, as your reward will be higher.
+
+### Why does the hashrate shown on the Pool differ from my Miner?
+The pool calculates your hashrate base on the hashes sent and the timings of when they were sent. This process is a rough indication, and normally shows a result which is close to your miner, after 24 hours. This is only an indicator, and can occasionally be way off. Do not rely on these stats to be very accurate, always rely on your miner stats.
+
+### IP Banning?
+Your IP gets banned if you submit invalid shares to the pool server. This usually happens if your device  is overclocked or unstable. The ban is temporary and usually cleared in a few minutes. You could also contact your pool admin and request an unban, if you are seeing longer bans.
+
 ### How do I run my own CLI Local Daemon?
 The Daemon executable is typically suffixed with a `d`, so to run it with basic parameters, you would run:
 * `COINd --rpc-bind-ip 0.0.0.0 --confirm-external-bind --restricted-rpc`.
