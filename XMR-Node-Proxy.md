@@ -35,7 +35,7 @@ nvm alias default v8.11.3
 cd ~/xmr-node-proxy
 npm install || exit 1
 npm install -g pm2
-cp config_example.json config.json
+wget https://github.com/The-GNTL-Project/Configs/blob/master/XNP_config.json config.json
 openssl req -subj "/C=IT/ST=Pool/L=Daemon/O=Mining Pool/CN=mining.proxy" -newkey rsa:2048 -nodes -keyout cert.key -x509 -out cert.pem -days 36500
 cd ~
 pm2 status
@@ -47,80 +47,15 @@ pm2 set pm2-logrotate:retain 14
 exit
 ```
 # Configuration
-We will now configure the proxy for our needs.  We will use the following config as a base for configuration:
-## Base Config
-Here is the content, which we will use as a base:
-```
-{
-  "pools": [
-    {
-      "hostname": "xmr.pool.gntl.co.uk",
-      "port": 30009,
-      "ssl": true,
-      "allowSelfSignedSSL": true,
-      "share": 100,
-      "username": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
-      "password": "XMR-NODE-PROXY:support@gntl.co.uk",
-      "keepAlive": true,
-      "algo": null,
-      "algo_perf": { "rx/0": 1, "rx/loki": 1 },
-      "blob_type": "cryptonote",
-      "default": true
-    }
-  ],
-  "listeningPorts": [
-    {
-      "port": 7000,
-      "ssl": true,
-      "diff": 10000
-    }
-  ],
-  "bindAddress": "0.0.0.0",
-  "developerShare": 0,
-  "daemonAddress": "127.0.0.1:18081",
-  "accessControl": {
-    "enabled": false,
-    "controlFile": "accessControl.json"
-  },
-  "httpEnable": true,
-  "httpAddress": "0.0.0.0",
-  "httpPort": "8081",
-  "httpUser": "",
-  "httpPass": "",
-  "addressWorkerID": false,
-  "minerInactivityTime": 120,
-  "keepOfflineMiners": 1,
-  "refreshTime": 30,
-  "theme": "light",
-  "coinSettings": {
-    "xmr":{
-      "minDiff": 100,
-      "maxDiff": 5000000000000,
-      "shareTargetTime": 30
-    }
-  }
-}
-```
+We will now configure the proxy for our needs.  We have already downloaded our base **config.json**.  Change it to suit your needs, and restart the proxy for the changes to take effect.
 ## Edit the installed Config File
-We will use `nano` to edit the installed config file (replacing the contents with our own), but you can use which ever editor you prefer:
-1. SSH into the server, and run through the following steps:
-   1. `nano xmr-node-proxy/config.json`.
-      1. Replace the contents with the Base Config (above).
-You are now left with our Base Config.
-## Configure this for our needs
-1. Continuing in the editor, run through the following steps:
-   1. `pools` section changes:
-      1. `username` - Set this to your wallet address.
-      1. `password` - Set this to a valid Worker name, typically WORKER:EMAIL@DOMAIN.COM.
-   1. `listeningPorts` section:
-      1. `port` - Set this to whatever port your individual miners will be connecting to the proxy on.
-      1. `ssl` - Set this to either `true` or `false`, depending on your needs.  It's not essential in an internal environment.
-      1. `diff` - You can customize the difficulty for your miners, but the default is acceptable.
-## Save the changes
-1. Continuing in the editor, run through the following steps:
-   1. `CTRL-X`.
-   1. `y`.
-   1. Press Enter.
+Edit **~/xmr-node-proxy/config.json** using your preferred editor, and change the following fields, to match your own details.  You may also change other parameters, such as ports:
+```
+"hostname": "POOL_URL",
+"port": POOL_PORT,
+"username": "YOUR_WALLET_ADDRESS",
+"password": "YOUR_WORKER_NAME:YOUR_EMAIL_ADDRESS or just WORKER_NAME",
+```
 # Run the Proxy
 We will now start the proxy so it loads our configuration.
 1. Continuing in the SSH session, run through the following steps:
