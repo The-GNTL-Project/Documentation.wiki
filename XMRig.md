@@ -117,7 +117,7 @@ The xmrig binary is now located in the folder **XMRig**, in your home location.
 ### Download the GNTL customized config.json
 ```
 cd ~/XMRig
-wget https://github.com/The-GNTL-Project/Configs/blob/master/XMRig_config.json config.json
+wget -O config.json https://raw.githubusercontent.com/The-GNTL-Project/Configs/master/XMRig_config.json
 ```
 ### Configure using the examples from the Windows section.
 Use the Configure XMRig section above, to config the miner using your favorite editor.
