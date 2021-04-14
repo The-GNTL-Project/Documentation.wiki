@@ -39,7 +39,7 @@ vm.nr_hugepages=1024
 ## Download the GNTL custom config.json file
 ```
 cd ~/XMRig
-wget https://raw.githubusercontent.com/The-GNTL-Project/Configs/master/XMRig_config.json
+wget -O config.json https://raw.githubusercontent.com/The-GNTL-Project/Configs/master/XMRig_config.json
 ```
 ## Edit the config.json file, adding Pool, Wallet and Worker name
 Edit the file `~/XMRig/config.json` using your preferred editor, adding for example:
