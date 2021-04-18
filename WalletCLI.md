@@ -36,7 +36,11 @@ To exit the Daemon at any time:
 NOTE: Do not just close the Command Prompt, as this will not save the current progress, to allow you to continue later.  The stopping of the daemon must be graceful.
 
 ## Create your Wallet
-Let's create the wallet and perform an initial sync with GNTL's remote node.  NOTE: The folder structure for the wallet location must exist, as the WalletCLI is unable to create the structure for you:
+Let's create the wallet and perform an initial sync with GNTL's remote node.
+
+Best Practice: You should create the wallet, note down your details, including the seed phrase, delete wallet files, restore wallet from seed, compare wallet address.  This tests that you wrote down your seed correctly, and proves a restore works (in case you need to use it in future).
+
+NOTE: The folder structure for the wallet location must exist, as the WalletCLI is unable to create the structure for you:
 1. Launch a **Command Prompt**.
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
    1. Create a new wallet by running `COIN-wallet-cli.exe --daemon-address node.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN`.
