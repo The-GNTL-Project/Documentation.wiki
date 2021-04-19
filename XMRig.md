@@ -14,6 +14,7 @@ These are all required before you proceed:
 1. The **COIN** you are mining, e.g. **gntl**.
 1. Pool port, typically **100nn**, **nn** being the last to digits unique to the pool.  See the Port List page for the pool (list of pools are here: https://pool.gntl.co.uk) for guidance. e.g. For the GNTL Coin Pool, port is **10007**.
 1. Wallet Address for the **COIN**.
+1. A folder which has been excluded from your Anti-Virus software, because mining software will be flagged as malicious e.g. C:\Data\XMRig\.
 ### Download and Extract
 Let's now download and extract the required software:
 **NOTE**: Conceal and Equilibria use the **CN/GPU** Algorithm, which is not supported in the latest releases of XMRig, so grab **v5.9.0**.
