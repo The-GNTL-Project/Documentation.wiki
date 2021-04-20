@@ -48,13 +48,13 @@ NOTE: The folder structure for the wallet location must exist, as the WalletCLI 
       1. Assign it a strong password.
       1. Choose your language.
       1. Note down your Wallet Address.
-      1. Note down you Recovery Seed (around 25 words) and in a secure location (as this is used to restore your wallet in the future).
+      1. Note down your Recovery Seed (around 25 words) and in a secure location (as this is used to restore your wallet in the future).
       1. For the `daemon is not set up to background mine` option, choose `No`.
       1. The wallet will sync with the remote node, and should be quick, as it's brand new.
       1. Type in `exit` and press enter, to exit the wallet.
    1. You should now be back at the Command Prompt, which you can now close.
 ## Wallet Launcher
-Let's now create a batch file, which you to launch, sync and use your wallet:
+Let's now create a batch file, which you use to launch, sync and use your wallet:
 1. Create the file `C:\Data\WalletCLI\COIN-Wallet.cmd` using `Notepad`, with the following content (changing the variables):
 ```
 @echo off
