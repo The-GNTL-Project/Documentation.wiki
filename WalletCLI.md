@@ -60,8 +60,7 @@ Let's now create a batch file, which you use to launch, sync and use your wallet
 @echo off
 START "COIN Wallet" C:\Data\WalletCLI\COIN-wallet-cli --trusted-daemon --daemon-address node.pool.gntl.co.uk:PORT --wallet-file=C:\Data\Wallets\COIN
 ```
-2. You can now launch your wallet using the batch file, as and when you need to.
-3. Type `exit` to save and close the wallet each time, do not just close the Command Prompt, else the wallet will not save.
+2. You can now launch directly into your wallet using the batch file.  Make sure to exit using the `exit` command, else the wallet will not properly save.
 # Wallet Recovery
 Let's look at how you can recover/restore your wallet, if it has become corrupted, deleted, or you have just forgotten your password:
 1. Launch a Command Prompt.
