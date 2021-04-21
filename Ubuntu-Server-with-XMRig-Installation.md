@@ -80,7 +80,7 @@ Let's now grant the required permissions for this to work:
 ```
 sudo systemctl daemon-reload
 sudo systemctl enable mining
-sudo chmod 0775 ~/StartMining
+sudo chmod 0755 ~/StartMining
 ```
 # Run the Miner
 Simply reboot the server, which will start the miner on the next boot.
