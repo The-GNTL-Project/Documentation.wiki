@@ -35,7 +35,7 @@ nvm alias default v8.11.3
 cd ~/xmr-node-proxy
 npm install || exit 1
 npm install -g pm2
-wget -O config.json https://raw.githubusercontent.com/The-GNTL-Project/Configs/blob/master/XNP_config.json
+wget -O config.json https://raw.githubusercontent.com/The-GNTL-Project/Configs/master/XNP_config.json
 openssl req -subj "/C=IT/ST=Pool/L=Daemon/O=Mining Pool/CN=mining.proxy" -newkey rsa:2048 -nodes -keyout cert.key -x509 -out cert.pem -days 36500
 cd ~
 pm2 status
