@@ -124,10 +124,10 @@ You can perform the same inspection on this node by updating the port and using 
 
 To add more nodes, repeat this process.
 
-# Clone and Replace a Failing disk
+## Clone and Replace a Failing disk
 [This is a placeholder]
 
-# Increasing disk size
+## Increasing disk size
 Lets say you replaced a failing disk with a larger disk and it cloned successfully.  The next step would be to increase the partition size to fill the empty space on the new (larger) disk. We will accomplish that with the following (assuming the node is `storj_01` and the associated partition is `/dev/sdc1`):
 
 1. Stop the node, disconnect it:
