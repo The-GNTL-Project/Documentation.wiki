@@ -6,7 +6,7 @@ This is a work in progress for STORJ documentation. Outlined here are the basic 
 * System (Server) - System that the node resides on
 * Satellite - Storj Server
 * Dashboard - Storj http interface
-* Docker - Interface for controlling storj
+* Docker - Interface for controlling Storj. Docker has "images" of software, you run things inside "containers".
 
 # Installation
 ## Pre-requisites
@@ -83,7 +83,7 @@ The official documentation can be found here: https://docs.storj.io/node/depende
 
 `docker run -d --restart unless-stopped -p 28967:28967 -p 14002:14002 -e WALLET="[Etherium Wallet]" -e EMAIL="[you@email.com]" -e ADDRESS="[DOMAIN or IP]:28967" -e BANDWIDTH="20TB" -e STORAGE="2.4TB" --mount type=bind,source="/root/.local/share/storj/identity/storagenode/",destination=/app/identity --mount type=bind,source="/mnt/storj_01",destination=/app/config --name storj_01 storjlabs/storagenode:beta`
 
-That command will create a new docker instance for your Storj jode.  It will have a total bandwidth of 20TB, and per Storj policy, 10% of the 2.7TB is reserved, so we only allow 2.4TB of storage.  The destination is our mounted disk, and the docker container is called `storj_01`.
+That command will create a new docker container for your Storj node.  It will have a total bandwidth of 20TB, and per Storj policy, 10% of the 2.7TB is reserved, so we only allow 2.4TB of storage.  The destination is our mounted disk, and the docker container is called `storj_01`.
 
 You can confirm the node is running by visiting your local IP address at port 14002 in a web browser (ex: 192.168.0.100:14002).  Alternatively, you can confirm online status with, `docker exec -it storj_01 ./dashboard.sh`, exit with `ctrl+c` (your node is still running).
 
