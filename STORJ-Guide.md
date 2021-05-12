@@ -99,7 +99,28 @@ Watchtower will keep an eye over your docker container and make sure you are alw
 
      `docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock storjlabs/watchtower storj_01 watchtower --stop-timeout 300s --interval 21600`
 
-If you have multiple nodes setup on the system (see below), simply list them in sequence using the same single command:
+If you have multiple nodes setup on the system, see bottom of Additional Node setup.          
 
-          `docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock storjlabs/watchtower storj_01 storj_02 storj_03 storj_04 watchtower --stop-timeout 300s --interval 21600`
+## Adding additional nodes
+The ideal method is to dedicate each node to a specific HDD.  Setting up RAID or JBOD is not fruitful.  If one node goes down, they all go down, whereas separating each disk allows things to fail and not wipe out everything. Setting up a second node requires following all the previous steps.  You must:
+1. Setup a new disk, mount, fstab entry
+1. Open a new port on your router/firewall (one higher, so if the first node is 28967, open up 28968 as well.
+1. Generate a new authorization token
+1. Create a new identity, we'll call it `storagenode2`: `identity_linux_amd64 create storagenode2`
+1. Authorize the identity: `identity_linux_amd64 authorize storagenode2 [email:characterstring]`
+1. Run the following command, note the differences in how the ports are specified, and how the node is named:
+
+     `docker run -d --restart unless-stopped -p 28968:28967 -p 14003:14002 -e WALLET="[Etherium Wallet]" -e EMAIL="[you@email.com]" -e ADDRESS="[Domain or IP]:28968" -e BANDWIDTH="20TB" -e STORAGE="2.4TB" --mount type=bind,source="/root/.local/share/storj/identity/storagenode2/",destination=/app/identity --mount type=bind,source="/mnt/storj_02",destination=/app/config --name storj_02 storjlabs/storagenode:beta`
+
+You can perform the same inspection on this node by updating the port and using the same commands or web address shown above.
+
+1. If you create a new node, you will want to create a new instance of watchtower:
+
+     `docker stop -t 300 watchtower && docker rm watchtower`
+
+1. Recast watchtower to update both nodes, notice how it now lists both `storj_01` and `storj_02`:
+
+     `docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock storjlabs/watchtower storj_01 storj_02 watchtower --stop-timeout 300s --interval 21600`
+
+To add more nodes, repeat this process.
 
