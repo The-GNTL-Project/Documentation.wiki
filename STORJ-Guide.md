@@ -13,6 +13,7 @@ This is a work in progress for STORJ documentation. Outlined here are the basic 
 Initial setup will assume a _single_ node is being configured on a Ubuntu 20 based system. 
 1. Open an exception in your firewall and router for Port 28967. This port should forward to the server hosting your node.
 1. You need to have a static IP, domain, or dynamic DNS setup. This will not be covered.
+1. You have an Etherium wallet.
 ## Disk Setup
 1. We will assume that you have a 3TB disk located at `/dev/sdc`.  
      `lsblk` --> Identify your storj disk (again, tutorial will treat this as `/dev/sdc`
@@ -50,5 +51,36 @@ This process is not exactly direct, or quick.  It requires first getting an auth
 1. Confirm the Identity is correctly setup, the following command should return back two lines, `2`, and `3`
 
      `grep -c BEGIN ~/.local/share/storj/identity/storagenode/ca.cert && grep -c BEGIN ~/.local/share/storj/identity/storagenode/identity.cert`
+1. Backup your ID:
 
-[STILL WORKING ON IT]
+     `cp -R ~/.local/share/storj/identity/storagenode /your/backup/location`
+
+If this process worked, you have created an ID, registered it to Storj and authorized it on your system with your unique key.
+## Install Docker
+1. Setup APT:
+     
+     `sudo apt-get update && sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release`
+1. Install PGP Key:
+
+     `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg`
+1. Add repository:
+
+     `echo \
+  "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu \
+  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null`
+1. Install docker:
+
+    `sudo apt-get update && sudo apt-get install docker-ce docker-ce-cli containerd.io`
+1. Confirm it works:
+
+    `docker run hello-world`
+
+If all this works, you now have a disk ready to connect to your storj identity using docker.  Lets do that.
+
+## Starting your node
+
+The official documentation can be found here: https://docs.storj.io/node/dependencies/identityhttps://docs.storj.io/node/dependencies/identity. In a nutshell, it boils down to this command, replacing square bracket information as needed (omit brackets):
+
+`docker run -d --restart unless-stopped -p 28967:28967 -p 14002:14002 -e WALLET="[Etherium Wallet]" -e EMAIL="[you@email.com]" -e ADDRESS="[DOMAIN or IP]:28967" -e BANDWIDTH="20TB" -e STORAGE="2.4TB" --mount type=bind,source="/root/.local/share/storj/identity/storagenode/",destination=/app/identity --mount type=bind,source="/mnt/storj_01",destination=/app/config --name storj_01 storjlabs/storagenode:beta`
+
+That command will create a new docker instance for your Storj jode.  It will have a total bandwidth of 20TB, and per Storj policy, 10% of the 2.7TB is reserved, so we only allow 2.4TB of storage.  The destination is our mounted disk, and the docker container is called `storj_01`.
