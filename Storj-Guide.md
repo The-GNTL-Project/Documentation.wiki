@@ -155,6 +155,6 @@ Lets say you replaced a failing disk with a larger disk and it cloned successful
 
 1. Confirm it is up and reports new size:
 
-   `docker exec -it storj_01 ./dashboard.sh
+   `docker exec -it storj_01 ./dashboard.sh`
 
 There is no need to recast watchtower, provided you kept the names the same (`storj_01`) watchtower will still see it.
