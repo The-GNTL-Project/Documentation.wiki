@@ -84,3 +84,13 @@ The official documentation can be found here: https://docs.storj.io/node/depende
 `docker run -d --restart unless-stopped -p 28967:28967 -p 14002:14002 -e WALLET="[Etherium Wallet]" -e EMAIL="[you@email.com]" -e ADDRESS="[DOMAIN or IP]:28967" -e BANDWIDTH="20TB" -e STORAGE="2.4TB" --mount type=bind,source="/root/.local/share/storj/identity/storagenode/",destination=/app/identity --mount type=bind,source="/mnt/storj_01",destination=/app/config --name storj_01 storjlabs/storagenode:beta`
 
 That command will create a new docker instance for your Storj jode.  It will have a total bandwidth of 20TB, and per Storj policy, 10% of the 2.7TB is reserved, so we only allow 2.4TB of storage.  The destination is our mounted disk, and the docker container is called `storj_01`.
+
+You can confirm the node is running by visiting your local IP address at port 14002 in a web browser (ex: 192.168.0.100:14002).  Alternatively, you can confirm online status with, `docker exec -it storj_01 ./dashboard.sh`, exit with `ctrl+c` (your node is still running).
+
+#Maintenance
+There are a few things that you'll need to do as a node operator, they'll all be covered here:
+* Setting up watchtower (automatically update your docker node software)
+* Adding additional nodes (each node should be a dedicated HDD)
+* Cloning/Replacing a failing disk
+* Increasing disk size
+
