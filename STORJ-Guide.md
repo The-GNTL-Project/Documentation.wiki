@@ -87,7 +87,7 @@ That command will create a new docker instance for your Storj jode.  It will hav
 
 You can confirm the node is running by visiting your local IP address at port 14002 in a web browser (ex: 192.168.0.100:14002).  Alternatively, you can confirm online status with, `docker exec -it storj_01 ./dashboard.sh`, exit with `ctrl+c` (your node is still running).
 
-#Maintenance
+# Maintenance
 There are a few things that you'll need to do as a node operator, they'll all be covered here:
 * Setting up watchtower (automatically update your docker node software)
 * Adding additional nodes (each node should be a dedicated HDD)
