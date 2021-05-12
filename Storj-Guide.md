@@ -124,3 +124,37 @@ You can perform the same inspection on this node by updating the port and using 
 
 To add more nodes, repeat this process.
 
+# Clone and Replace a Failing disk
+[This is a placeholder]
+
+# Increasing disk size
+Lets say you replaced a failing disk with a larger disk and it cloned successfully.  The next step would be to increase the partition size to fill the empty space on the new (larger) disk. We will accomplish that with the following (assuming the node is `storj_01` and the associated partition is `/dev/sdc1`):
+
+1. Stop the node, disconnect it:
+
+    `docker stop -t 300 storj_01 && umount /dev/sdc1`
+1. Check existing file system for errors, fix any found:
+
+    `e2fsck -f /dev/sdc1`
+1. Grow the partition: 
+
+    `growpart /dev/sdc1`
+1. Resize the filesystem to match the partition:
+
+    `resize2fs /dev/node_partition`
+1. Check for errors, ideally nothing broke:
+
+    `e2fsck -f /dev/node_partition`
+1. Remount:
+
+    `mount /dev/sdc1`
+1. Remove old docker container (it was the previous disk size):
+
+    `docker rm storj_01`
+1. Recast the node --> See above process for setting up a node, only this time specify a larger size (allow 10% for waste).
+
+1. Confirm it is up and reports new size:
+
+   `docker exec -it storj_01 ./dashboard.sh
+
+There is no need to recast watchtower, provided you kept the names the same (`storj_01`) watchtower will still see it.
