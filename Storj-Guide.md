@@ -125,7 +125,29 @@ You can perform the same inspection on this node by updating the port and using 
 To add more nodes, repeat this process.
 
 ## Clone and Replace a Failing disk
-[This is a placeholder]
+This portion of the guide will describe how to clone a disk.  The target disk must be equal in size or larger than the source disk. Confirm disk sizes with `lsblk` to identify the disk then `fdisk -l /dev/sdc` for instance. We will assume /dev/sdc is the old disk, and /dev/sdd is the new disk.  
+
+1. Stop the node, disconnect it:
+
+    `docker stop -t 300 storj_01 && umount /dev/sdc1`
+1. Check existing file system for errors, fix any found:
+
+    `e2fsck -f /dev/sdc1`
+1. Clone the disk:
+    
+    `dd if=/dev/sdc of=/dev/sdd bs=128M status=progress`
+1. Check the cloned disk:
+
+    `e2fsck -f /dev/sdd1`
+1. Assign a random UUID to the old disk to prevent any collisions on reboot (since they were cloned, they now have the same UUID, we need to be sure we only mount the new drive and not the old one):
+
+    `tune2fs -U random /dev/sdc1`
+1. Remount the new disk:
+
+    `mount /dev/sdd1`
+1. Restart the node:
+
+    `docker start storj_01`
 
 ## Increasing disk size
 Lets say you replaced a failing disk with a larger disk and it cloned successfully.  The next step would be to increase the partition size to fill the empty space on the new (larger) disk. We will accomplish that with the following (assuming the node is `storj_01` and the associated partition is `/dev/sdc1`):
