@@ -12,7 +12,7 @@ This is a work in progress for STORJ documentation. Outlined here are the basic 
 ## Pre-requisites
 Initial setup will assume a _single_ node is being configured on a Ubuntu 20 based system. 
 1. Open an exception in your firewall and router for Port 28967. This port should forward to the server hosting your node.
-1. You need to have a static IP, domain, or dynamic DNS setup. This will not be covered.
+1. You need to have a static IP, domain, or dynamic DNS setup. This is left as an exercise for the reader.
 1. You have an Etherium wallet.
 ## Disk Setup
 1. We will assume that you have a 3TB disk located at `/dev/sdc`.  
