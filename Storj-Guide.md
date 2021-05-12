@@ -106,7 +106,7 @@ The ideal method is to dedicate each node to a specific HDD.  Setting up RAID or
 1. Setup a new disk, mount, fstab entry
 1. Open a new port on your router/firewall (one higher, so if the first node is 28967, open up 28968 as well.
 1. Generate a new authorization token
-1. Create a new identity, we'll call it `storagenode2`: `identity_linux_amd64 create storagenode2`
+1. Create a new identity, we'll call it 'storagenode2': `identity_linux_amd64 create storagenode2`
 1. Authorize the identity: `identity_linux_amd64 authorize storagenode2 [email:characterstring]`
 1. Run the following command, note the differences in how the ports are specified, and how the node is named:
 
