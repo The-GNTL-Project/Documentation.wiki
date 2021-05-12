@@ -94,3 +94,12 @@ There are a few things that you'll need to do as a node operator, they'll all be
 * Cloning/Replacing a failing disk
 * Increasing disk size
 
+## Watchtower
+Watchtower will keep an eye over your docker container and make sure you are always on the latest Storj node version. Set it up with the following command:
+
+     `docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock storjlabs/watchtower storj_01 watchtower --stop-timeout 300s --interval 21600`
+
+If you have multiple nodes setup on the system (see below), simply list them in sequence using the same single command:
+
+          `docker run -d --restart=always --name watchtower -v /var/run/docker.sock:/var/run/docker.sock storjlabs/watchtower storj_01 storj_02 storj_03 storj_04 watchtower --stop-timeout 300s --interval 21600`
+
