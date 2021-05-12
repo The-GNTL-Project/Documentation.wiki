@@ -125,7 +125,7 @@ You can perform the same inspection on this node by updating the port and using 
 To add more nodes, repeat this process.
 
 ## Clone and Replace a Failing disk
-This portion of the guide will describe how to clone a disk.  The target disk must be equal in size or larger than the source disk. Confirm disk sizes with `lsblk` to identify the disk then `fdisk -l /dev/sdc` for instance. We will assume /dev/sdc is the old disk, and /dev/sdd is the new disk.  
+This portion of the guide will describe how to clone a disk.  The target disk must be equal in size or larger than the source disk. Confirm disk sizes with `lsblk` to identify the disk then `fdisk -l /dev/sdc` for instance. We will assume `/dev/sdc` is the old disk, and `/dev/sdd` is the new disk.  
 
 1. Stop the node, disconnect it:
 
