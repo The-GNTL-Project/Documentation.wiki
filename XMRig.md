@@ -147,6 +147,7 @@ START powershell -Command "Start-Process -WorkingDirectory %XMRIGPATH% 'xmrig.ex
 
 1. Save the file to a suitable location and close **Notepad**, naming it **Start-XMRig.cmd** (be sure to change the **Save as type** to **All Files**).
 1. Double-click the **Start-XMRig.cmd** to start mining, which will launch multiple instances of XMRig, using your custom configs.
+# Mining to a Daemon
 # Troubleshooting
 ## Common Errors
 Here you will find some common error codes, and their meanings.
