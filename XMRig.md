@@ -148,6 +148,19 @@ START powershell -Command "Start-Process -WorkingDirectory %XMRIGPATH% 'xmrig.ex
 1. Save the file to a suitable location and close **Notepad**, naming it **Start-XMRig.cmd** (be sure to change the **Save as type** to **All Files**).
 1. Double-click the **Start-XMRig.cmd** to start mining, which will launch multiple instances of XMRig, using your custom configs.
 # Mining to a Daemon
+This will allow you to solo mine without using a pool. Be aware this is inadvisable for any coin with a high network hashrate, as your chances of finding a block alone are very slim.
+###Run the Daemon
+Run the daemon for your selected coin as per [the instructions here](https://github.com/The-GNTL-Project/Documentation/wiki/WalletCLI#run-the-daemon-optional), and wait for it to fully sync.
+###Configure XMRig
+If you're already set up to mine to a pool, once you have the daemon running you only need to change two options in the config file to begin solo mining.
+```
+"url": "127.0.0.1:16662",
+"daemon": true,
+```
+Note the above port (16662) will only work for the GNTL daemon, if mining other coins you'll need to change this to the appropriate port for the daemon you're running.
+###Run the Miner
+Run XMRig as you normally would. Don't be alarmed when you don't see any shares being accepted; since there's no pool, there's no need to submit shares to prove your hashrate!
+
 # Troubleshooting
 ## Common Errors
 Here you will find some common error codes, and their meanings.
