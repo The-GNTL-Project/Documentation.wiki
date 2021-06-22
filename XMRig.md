@@ -151,14 +151,29 @@ START powershell -Command "Start-Process -WorkingDirectory %XMRIGPATH% 'xmrig.ex
 # Mining to a Daemon
 This will allow you to solo mine without using a pool. Be aware this is inadvisable for any coin with a high network hashrate, as your chances of finding a block alone are very slim.
 ## Run the Daemon
-Run the daemon for your selected coin as per [the instructions here](https://github.com/The-GNTL-Project/Documentation/wiki/WalletCLI#run-the-daemon-optional), and wait for it to fully sync.
+Run the daemon for your selected coin as per [the instructions here](https://github.com/The-GNTL-Project/Documentation/wiki/WalletCLI#run-the-daemon-optional), and wait for it to fully sync.  If you would like to run a Daemon on a Remote machine, be sure to add `--rpc-bind-ip 0.0.0.0 --confirm-external-bind` to the daemon run command.
 ## Configure XMRig
-If you're already set up to mine to a pool, once you have the daemon running you only need to change two options in the config file to begin solo mining.
+If you're already set up to mine to a pool, once you have the daemon running you only need to change a few lines, depending on what you currently have setup, in the config file to begin solo mining.
 ```
+"algo": "THE_ALGO_YOU_ARE_MINING",
+"url": "IP_ADDRESS:PORT",
+"daemon": true,
+"tls": false,
+```
+e.g. To point to a remote GNTL daemon:
+```
+"algo": "rx/arq",
+"url": "192.168.1.10:16662",
+"daemon": true,
+"tls": false,
+```
+e.g. To point to a local GNTL daemon:
+```
+"algo": "rx/arq",
 "url": "127.0.0.1:16662",
 "daemon": true,
+"tls": false,
 ```
-Note the above port (16662) will only work for the GNTL daemon, if mining other coins you'll need to change this to the appropriate port for the daemon you're running.
 ## Run the Miner
 Run XMRig as you normally would. Don't be alarmed when you don't see any shares being accepted; since there's no pool, there's no need to submit shares to prove your hashrate!
 
