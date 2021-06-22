@@ -175,7 +175,7 @@ e.g. To point to a local GNTL daemon:
 "tls": false,
 ```
 ## Run the Miner
-Run XMRig as you normally would. Don't be alarmed when you don't see any shares being accepted; since there's no pool, there's no need to submit shares to prove your hashrate!
+Run XMRig as you normally would. You should start seeing shares accepted.
 
 # Troubleshooting
 ## Common Errors
