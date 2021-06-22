@@ -148,12 +148,12 @@ START powershell -Command "Start-Process -WorkingDirectory %XMRIGPATH% 'xmrig.ex
 1. Save the file to a suitable location and close **Notepad**, naming it **Start-XMRig.cmd** (be sure to change the **Save as type** to **All Files**).
 1. Double-click the **Start-XMRig.cmd** to start mining, which will launch multiple instances of XMRig, using your custom configs.
 
-# Mining to a Daemon
+# Mining to a Daemon (Solo)
 This will allow you to solo mine without using a pool. Be aware this is inadvisable for any coin with a high network hashrate, as your chances of finding a block alone are very slim.
 ## Run the Daemon
-Run the daemon for your selected coin as per [the instructions here](https://github.com/The-GNTL-Project/Documentation/wiki/WalletCLI#run-the-daemon-optional), and wait for it to fully sync.  If you would like to run a Daemon on a Remote machine, be sure to add `--rpc-bind-ip 0.0.0.0 --confirm-external-bind` to the daemon run command.
+Run the daemon for your selected coin as per [the instructions here](https://github.com/The-GNTL-Project/Documentation/wiki/WalletCLI#run-the-daemon-optional), and wait for it to fully sync.  If you would like to run a Daemon on a Remote machine, be sure to add `--rpc-bind-ip 0.0.0.0 --confirm-external-bind` to the daemon run command, so it listens on all IP addresses rather than the localhost IP address.
 ## Configure XMRig
-If you're already set up to mine to a pool, once you have the daemon running you only need to change a few lines, depending on what you currently have setup, in the config file to begin solo mining.
+If you're already set up to mine to a pool, once you have the daemon running you only need to change a few lines, depending on what you currently have setup, in the config file.
 ```
 "algo": "THE_ALGO_YOU_ARE_MINING",
 "url": "IP_ADDRESS:PORT",
@@ -175,7 +175,7 @@ e.g. To point to a local GNTL daemon:
 "tls": false,
 ```
 ## Run the Miner
-Run XMRig as you normally would. You should start seeing shares accepted.
+Run XMRig as you normally would.  You won't see shares being accepted, but you should see **accepted** once you've mined a block.
 
 # Troubleshooting
 ## Common Errors
