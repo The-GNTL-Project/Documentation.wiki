@@ -1,3 +1,29 @@
+## Table of Contents
+
+  - [Description](#description)
+  - [Install and Run](#install-and-run)
+    - [Windows](#windows)
+      - [Pre-requisites](#Pre-requisites)
+      - [Download and Extract](#download-and-extract)
+      - [Configure XMRig](#configure-xmrig)
+      - [Launch the Miner](#launch-the-miner)
+      - [Launch the Miner using Command Line](#launch-the-miner-using-command-line)
+    - [Ubuntu](#ubuntu)
+      - [Build from Source](#build-from-source)
+      - [Download Config](#download-config)
+      - [Launch the Miner](#launch-the-miner-1)
+      - [Launch the Miner using Command Line](#launch-the-miner-using-command-line-1)
+  - [Customization](#customization)
+    - [Launching multiple instances to mine different coins](#launching-multiple-instances-to-mine-different-coins)
+      - [Windows](#windows-1)
+    - [Solo Mining to a Daemon](#solo-mining-to-a-daemon)
+      - [Run the Daemon](#run-the-daemon)
+      - [Configure XMRig](#configure-xmrig-1)
+      - [Launch the Miner](#launch-the-miner-2)
+  - [Troubleshooting](#troubleshooting)
+    - [Common Errors](#common-errors)
+    - [Enable Logging](#enable-logging)
+
 # Description
 XMRig is our preferred miner due the support and release life cycle being excellent.
 XMRig is available with support for the majority of our Pools.
@@ -6,7 +32,7 @@ We have donated in the past, and do so every now and then, so we have gone ahead
 The paths used in these instructions are examples, so feel free to substitute them.
 Where you see **COIN**, substitute this to the coin's Ticker, e.g. **gntl**
 
-# Installation
+# Install and Run
 ## Windows
 ### Pre-requisites
 These are all required before you proceed:
@@ -83,6 +109,11 @@ Let's configure XMRig using our customized **config.json** file:
 Let's now launch XMRig, and start mining:
 1. Run **xmrig.exe** (as Administrator)
    1. You should now be mining.  Any issues, contact us on Discord for support.
+### Launch the Miner using Command Line
+If you prefer the command method to launch XMRig, without a **config,json**, use this format:
+```
+xmrig.exe -o gntl.pool.gntl.co.uk:10007 -u gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL -p Laptop01:support@gntl.co.uk --tls
+```
 ## Ubuntu
 ### Build from Source
 You have two build options here, so choose the appropriate one, run through the lines to prepare the build environment, obtain the source, and build it:
@@ -115,21 +146,27 @@ sudo rm xmrig -r
 ```
 The xmrig binary is now located in the folder **XMRig**, in your home location.
 
-### Download the GNTL customized config.json
+### Download Config
+We have the GNTL customized config.json, which saves you enabling various options.
 ```
 cd ~/XMRig
 wget -O config.json https://raw.githubusercontent.com/The-GNTL-Project/Configs/master/XMRig_config.json
 ```
-### Configure using the examples from the Windows section.
-Use the Configure XMRig section above, to config the miner using your favorite editor.
-## Launch the Miner
+Use the [Configure XMRig](#configure-xmrig) section above, to configure the miner using your favorite editor.
+### Launch the Miner
 ```
 cd ~/XMRig
 sudo ./xmrig
 ```
+### Launch the Miner using Command Line
+If you prefer the command method to launch XMRig, without a **config,json**, use this format:
+```
+./xmrig.exe -o gntl.pool.gntl.co.uk:10007 -u gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL -p Laptop01:support@gntl.co.uk --tls
+```
 
-# Launching multiple instances to mine different coins
-## Windows
+# Customization
+## Launching multiple instances to mine different coins
+### Windows
 Here you will find a sample Command File, which launches multiple instances of XMRig with custom configs for different coins.
 
 You must config each coin config with your desired mining settings, such as CPU/GPU threads, and turn on/off CPU/GPU mining.
@@ -148,11 +185,11 @@ START powershell -Command "Start-Process -WorkingDirectory %XMRIGPATH% 'xmrig.ex
 1. Save the file to a suitable location and close **Notepad**, naming it **Start-XMRig.cmd** (be sure to change the **Save as type** to **All Files**).
 1. Double-click the **Start-XMRig.cmd** to start mining, which will launch multiple instances of XMRig, using your custom configs.
 
-# Mining to a Daemon (Solo)
+## Solo Mining to a Daemon
 This will allow you to solo mine without using a pool. Be aware this is inadvisable for any coin with a high network hashrate, as your chances of finding a block alone are very slim.
-## Run the Daemon
+### Run the Daemon
 Run the daemon for your selected coin as per [the instructions here](https://github.com/The-GNTL-Project/Documentation/wiki/WalletCLI#run-the-daemon-optional), and wait for it to fully sync.  If you would like to run a Daemon on a Remote machine, be sure to add `--rpc-bind-ip 0.0.0.0 --confirm-external-bind` to the daemon run command, so it listens on all IP addresses rather than the localhost IP address.
-## Configure XMRig
+### Configure XMRig
 If you're already set up to mine to a pool, once you have the daemon running you only need to change a few lines, depending on what you currently have setup, in the config file.
 ```
 "algo": "THE_ALGO_YOU_ARE_MINING",
@@ -174,7 +211,7 @@ e.g. To point to a local GNTL daemon:
 "daemon": true,
 "tls": false,
 ```
-## Run the Miner
+### Launch the Miner
 Run XMRig as you normally would.  You won't see shares being accepted, but you should see **accepted** once you've mined a block.
 
 # Troubleshooting
