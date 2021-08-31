@@ -16,6 +16,7 @@ These are all required before you proceed:
 1. Remote node address and port (if you intend to use one). See Pool's homepage for these details..
 ## Download and Extract
 Let's now download and extract the required software:
+1. Exclude a folder from Anti-Virus scans, as mining related software is usually flagged up as malicious.  e.g. **C:\Data\WalletCLI\**.
 1. Download the latest release of CLI from the official source (details are available in the Getting Started section of the Pool).
 1. Extract the WalletCLI to a suitable location, e.g. **C:\Data\WalletCLI\**.
 1. You can delete non-essential files, and keep only what is required, as listed below (example of filenames):
