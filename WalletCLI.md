@@ -24,9 +24,9 @@ Let's now download and extract the required software:
    1. **COINd.exe** - This is the Daemon (only required is you will run your own daemon, and sync the blockchain).
 ## Run the Daemon (optional)
 You can run your Daemon, which is the most secure way to use the Wallet CLI with, and it also supports the network, as other peers can also exchange data with your Daemon:
-1. Launch a **Command Prompt**.
+1. Launch a **Command Prompt** (Start > type in `Command Prompt` > select **Command Prompt**).
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
-   1. Run the Daemon executable, which will launch and start to download the blockchain, showing you the progress in the Command Prompt:.
+   1. Run the Daemon executable, which will launch and start to download the blockchain, showing you the progress in the **Command Prompt**:.
       1. `COINd`.
 
 NOTE: It may take several hours or longer, to fully sync the blockchain, depending on your hardware and internet connection.
@@ -34,7 +34,7 @@ NOTE: It may take several hours or longer, to fully sync the blockchain, dependi
 To exit the Daemon at any time:
 `exit` or simply use **CTRL-C**.
 
-NOTE: Do not just close the Command Prompt, as this will not save the current progress, to allow you to continue later.  The stopping of the daemon must be graceful.
+NOTE: Do not just close the **Command Prompt**, as this will not save the current progress, to allow you to continue later.  The stopping of the daemon must be graceful.
 
 ## Create your Wallet
 Let's create the wallet and perform an initial sync with GNTL's remote node.
@@ -42,7 +42,7 @@ Let's create the wallet and perform an initial sync with GNTL's remote node.
 Best Practice: You should create the wallet, note down your details, including the seed phrase, delete wallet files, restore wallet from seed, compare wallet address.  This tests that you wrote down your seed correctly, and proves a restore works (in case you need to use it in future).
 
 NOTE: The folder structure for the wallet location must exist, as the WalletCLI is unable to create the structure for you:
-1. Launch a **Command Prompt**.
+1. Launch a **Command Prompt** (Start > type in `Command Prompt` > select **Command Prompt**).
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
    1. Create a new wallet by running `COIN-wallet-cli.exe --daemon-address node.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN`.
       1. Follow the on screen instructions, which will create your wallet
@@ -53,7 +53,7 @@ NOTE: The folder structure for the wallet location must exist, as the WalletCLI 
       1. For the `daemon is not set up to background mine` option, choose `No`.
       1. The wallet will sync with the remote node, and should be quick, as it's brand new.
       1. Type in `exit` and press enter, to exit the wallet.
-   1. You should now be back at the Command Prompt, which you can now close.
+   1. You should now be back at the **Command Prompt**, which you can now close.
 ## Wallet Launcher
 Let's now create a batch file, which you use to launch, sync and use your wallet:
 1. Create the file `C:\Data\WalletCLI\COIN-Wallet.cmd` using `Notepad`, with the following content (changing the variables):
@@ -64,7 +64,7 @@ START "COIN Wallet" C:\Data\WalletCLI\COIN-wallet-cli --trusted-daemon --daemon-
 2. You can now launch directly into your wallet using the batch file.  Make sure to exit using the `exit` command, else the wallet will not properly save.
 # Wallet Recovery
 Let's look at how you can recover/restore your wallet, if it has become corrupted, deleted, or you have just forgotten your password:
-1. Launch a Command Prompt.
+1. Launch a Command Prompt (Start > type in Command Prompt > select Command Prompt).
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
    1. Restore your wallet by running `COIN-wallet-cli.exe --daemon-address node.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COINnew --restore-deterministic-wallet`.
       1. Follow the on screen instructions, which will restore your wallet from the Seed Phrase (which you would have saved when creating the wallet).
