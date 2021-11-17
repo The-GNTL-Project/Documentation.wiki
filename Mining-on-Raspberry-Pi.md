@@ -14,10 +14,14 @@ Depending on conditions, it would be best off to actively cool your Raspberry Pi
 # Installation
 ## Pre-requisites
 These are all required before you proceed:
-1. Start by acquiring the .zip of a 64-bit OS from the index located [here](https://downloads.raspberrypi.org/raspios_arm64/images/). As of January 23rd, 2021, the currently known working build is "raspios_arm64-2020-08-24"
+1. Start by acquiring the .zip of a 64-bit OS from the index located [here](https://downloads.raspberrypi.org/raspios_lite_arm64/images/). As of November 17th, 2021, the currently known working build is "raspios_lite_arm64-2021-11-08"
 
 2. To install XMRig you will either need to use a tool to move your files over to the raspberry pi from another computer (like WinSCP) or use the browser on the pi to download the file directly.
-* As of 1/29/2021 the following releases of the XMRig binary are known to work on a Raspberry Pi, older versions along with future releases may work as well, but as of right now, 6.5.0, 6.4.0, 6.3.5, and 6.3.3 are tested using this guide (if you test another build and it works, let me know! Contact info below). These can all be acquired [here](https://github.com/xmrig/xmrig/releases?after=v6.5.1). Grab the "Source code (tar.gz)" download.
+*Alternatively, you can use this to get the most recent XMRig source if on a lite OS with no browser. 
+```
+git clone https://github.com/xmrig/xmrig.git
+```
+* As of 1/29/2021 the following releases of the XMRig binary are known to work on a Raspberry Pi, older versions along with future releases may work as well, but as of right now, v6.15.3 is tested using this guide (if you test another build and it works, let me know! Contact info below). These can all be acquired [here](https://github.com/xmrig/xmrig/releases/tag/v6.15.3). Grab the "Source code (tar.gz)" download.
 
 
 ## Installing XMRig
@@ -27,6 +31,16 @@ sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-de
 tar xvf xmrig-6.x.x.tar.gz
 mkdir xmrig/build && cd xmrig/build
 cmake ..
+make
+```
+Or if you used Git to get the most recent version:
+```
+mkdir xmrig/build && cd xmrig/build
+cmake ..
+make
+```
+**_In case the final make command fails_**, past XMRig versions have required the make command to be run as follows, so attempt this as well:
+```
 make -j$(nproc)
 ```
 
