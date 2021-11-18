@@ -21,24 +21,29 @@ These are all required before you proceed:
 ```
 git clone https://github.com/xmrig/xmrig.git
 ```
-* As of 1/29/2021 the following releases of the XMRig binary are known to work on a Raspberry Pi, older versions along with future releases may work as well, but as of right now, v6.15.3 is tested using this guide (if you test another build and it works, let me know! Contact info below). These can all be acquired [here](https://github.com/xmrig/xmrig/releases/tag/v6.15.3). Grab the "Source code (tar.gz)" download.
-
-
-## Installing XMRig
-Once at the location of your tar.gz file, do the following:
+* As of 1/29/2021 the following releases of the XMRig binary are known to work on a Raspberry Pi, older versions along with future releases may work as well, but as of right now, v6.15.3 is tested using this guide (if you test another build and it works, let me know! Contact info below). These can all be acquired [here](https://github.com/xmrig/xmrig/releases/tag/v6.15.3). Grab the "Source code (tar.gz)" download. 
+After downloading use this to unpack.
 ```
 sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev
 tar xvf xmrig-6.x.x.tar.gz
+```
+
+## Installing XMRig
+At this time, if you would like to compile a 0% dev fee version of XMRig:
+```
+cd xmrig/src
+nano donate.h
+```
+Within the file, change both of the lines that contain a 1, to a 0.
+
+Once at the location of your unpacked tar.gz file, or git clone instance, do the following:
+```
 mkdir xmrig/build && cd xmrig/build
 cmake ..
 make
 ```
-Or if you used Git to get the most recent version:
-```
-mkdir xmrig/build && cd xmrig/build
-cmake ..
-make
-```
+
+
 **_In case the final make command fails_**, past XMRig versions have required the make command to be run as follows, so attempt this as well:
 ```
 make -j$(nproc)
