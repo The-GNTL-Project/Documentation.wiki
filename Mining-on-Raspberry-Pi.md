@@ -49,6 +49,13 @@ make
 make -j$(nproc)
 ```
 
+As a side note, if you run your Raspberry Pi headless, or would like to mine multiple currencies at once, (like GNTL and ARQ) you may want to install screen. 
+Screen allows you to essentially have "windows" of each process running so that you can do multiple things at a time.
+```
+sudo apt install screen
+```
+After installation, you can find out more about how to use the program [here](https://www.gnu.org/software/screen/manual/screen.html)
+
 Your XMRig should now be ready to run, save for configuration. You are more than welcome to try using the config.json and the --config parameter of XMRig, but I haven't had any luck with it whatsoever. For those who want to run it using command parameters, I recommend using the [xmrig config wizard](https://xmrig.com/wizard)
 ## Resources
 ### Contact:
