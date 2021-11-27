@@ -45,7 +45,7 @@ These are all required before you proceed:
 Let's now download and extract the required software:
 **NOTE**: Conceal and Equilibria use the **CN/GPU** Algorithm, which is not supported in the latest releases of XMRig, so grab **v5.9.0**.
 
-**XMRig-vn.n.n-Windows-BKdilse.exe** - This is the CPU & OpenCL (AMD) Miner. This is always required.
+**XMRig-vn.n.n-Windows-BKdilse.exe** - This is the CPU & OpenCL (AMD) Miner, and it's a self-extracting file. This is always required.
 
 NOTE: Nvidia cards will require the XMRig package, as well as additional DLLs available on XMRig's Github.  There are compatibility issues with versions, so you need to try a version which works with your GPU.
 
