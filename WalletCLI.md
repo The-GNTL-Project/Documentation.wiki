@@ -41,7 +41,7 @@ Let's create the wallet and perform an initial sync with GNTL's remote node.
 
 Best Practice: You should create the wallet, note down your details, including the seed phrase, delete wallet files, restore wallet from seed, compare wallet address.  This tests that you wrote down your seed correctly, and proves a restore works (in case you need to use it in future).
 
-NOTE: The folder structure for the wallet location must exist, as the WalletCLI is unable to create the structure for you:
+NOTE: The folder structure for the wallet location must exist, as the WalletCLI is unable to create the structure for you, so either create **C:\Data\Wallets**, or change the wallet folder to another destination:
 1. Launch a **Command Prompt** (Start > type in `Command Prompt` > select **Command Prompt**).
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
    1. Create a new wallet by running `COIN-wallet-cli.exe --daemon-address COIN.pool.gntl.co.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN`.
