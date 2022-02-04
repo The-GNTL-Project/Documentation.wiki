@@ -59,7 +59,7 @@ After installation, you can find out more about how to use the program [here](ht
 Your XMRig should now be ready to run, save for configuration. You are more than welcome to try using the config.json and the --config parameter of XMRig, but I haven't had any luck with it whatsoever. For those who want to run it using command parameters, I recommend using the [xmrig config wizard](https://xmrig.com/wizard)
 ## Resources
 ### Contact:
-* @L1ghtn1ng in the GNTL Mining Pools Discord
+* @L1ghtn1ng in [The GNTL Project discord server](https://discord.gg/4HyVA2A)
 * E-Mail lkv0315@me.com Subject: Raspberry Pi Mining Tutorial
 * Message me here on GitHub
 ### General stuff that I referenced:
