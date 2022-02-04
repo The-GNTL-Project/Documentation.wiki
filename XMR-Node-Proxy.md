@@ -1,3 +1,6 @@
+**NOTE: This guide is outdated, and will be updated soon, in the meantime, you can use the instructions from: https://github.com/MoneroOcean/xmr-node-proxy***.  You should still be able to use our simple config file: https://raw.githubusercontent.com/The-GNTL-Project/Configs/master/XNP_config.json.
+
+
 # Description
 Here is our simple setup guide for XMR Node Proxy, using the Moneroocean maintained repository.
 
