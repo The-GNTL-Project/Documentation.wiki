@@ -30,7 +30,9 @@ curl -L https://raw.githubusercontent.com/MoneroOcean/xmr-node-proxy/master/inst
 cd ~/xmr-node-proxy
 rm config.json
 wget -O config.json https://raw.githubusercontent.com/The-GNTL-Project/Configs/master/XNP_config.json
-
+source ~/.bashrc
+pm2 start proxy.js --name=proxy --log-date-format="YYYY-MM-DD HH:mm:ss:SSS Z"
+pm2 save
 ```
 
 # Configuration
