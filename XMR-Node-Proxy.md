@@ -3,7 +3,7 @@ Here is our simple setup guide for XMR Node Proxy, using the Moneroocean maintai
 
 We recommend using XMR Node Proxy, when you are mining using more than 10 workers.  The proxy gains a massive boost over a basic pool by accepting that the majority of the hashes submitted will not be valid (does not exceed the required difficulty of the pool). Due to this, the proxy doesn't bother with attempting to validate the hash state nor value until the share difficulty exceeds the pool difficulty.
 
-The proxy is extremely light weight.  Installation has been tested on Ubuntu Server 20.04.1 (minimal install), but can also work on other versions.
+The proxy is extremely light weight.  Installation has been tested on Debian 11 (minimal install), but can also work on other versions.
 
 # Installation
 
@@ -26,13 +26,14 @@ Lets now install XMR-Node-Proxy, again, using the bash installer script:
 
 SSH into the server, and run the following:
 ```
+sudo apt install curl
 curl -L https://raw.githubusercontent.com/MoneroOcean/xmr-node-proxy/master/install.sh | bash
 cd ~/xmr-node-proxy
-rm config.json
 wget -O config.json https://raw.githubusercontent.com/The-GNTL-Project/Configs/master/XNP_config.json
 source ~/.bashrc
 pm2 start proxy.js --name=proxy --log-date-format="YYYY-MM-DD HH:mm:ss:SSS Z"
 pm2 save
+pm2 set pm2-logrotate:retain 14
 ```
 
 # Configuration
