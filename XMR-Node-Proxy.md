@@ -57,6 +57,16 @@ pm2 start proxy.js --name=proxy --log-date-format="YYYY-MM-DD HH:mm:ss:SSS Z"
 pm2 save
 ```
 
+# Force PM2 to spawn proxy
+PM2 may not always resurrect the proxy start-up, so let's force it by running the following, which will spit out a command line, which we **must** run:
+```
+pm2 startup
+```
+Example Output from the **pm2 startup** command:
+```
+sudo env PATH=$PATH:/home/USERNAME/.nvm/versions/node/v14.17.3/bin /home/USERNAME/.nvm/versions/node/v14.17.3/lib/node_modules/pm2/bin/pm2 startup systemd -u USERNAME --hp /home/USERNAME
+```
+
 # Start Mining to the Proxy
 Point your miner to the proxy **IP/HOSTNAME:7000**, and start mining.
 
