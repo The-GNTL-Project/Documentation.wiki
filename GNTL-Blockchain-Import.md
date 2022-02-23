@@ -24,3 +24,9 @@ You should see the import progress status.  The blockchain will be imported to:
 ```
 ~/.gntl/
 ```
+
+## Clean up:
+Once the import is complete, start the Daemon as normal.  You can now delete the downloaded export from:
+```
+/home/USERNAME/gntlblockchain
+```
