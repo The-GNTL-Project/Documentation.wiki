@@ -99,6 +99,8 @@ Open your wallet, either manually, or by using the `COIN-Wallet.cmd`.
 * `status` - Displays the wallet's status:
 * `sweep_all` - Transfer entire balance. Typical usage is:
    * `sweep_all address`.
+* `sweep_below nn` - Transfer amounts below nn amount.  This is used to combine multiple small outputs into a few larger ones. Typical usage is:
+   * `sweep_below nn address`.
 * `transfer` - Used to transfer coins.  Typical usage is:
    * `transfer address amount`.
 # Troubleshooting
