@@ -12,7 +12,7 @@ These are all required before you proceed:
 Download the latest version:
 ```
 cd ~
-wget https://gntl.cash/downloads/gntl_bootstrap_daily
+wget https://explorer.gntl.cash/downloads/gntl_bootstrap_daily
 ```
 
 ## Import the Bootstrap file:
