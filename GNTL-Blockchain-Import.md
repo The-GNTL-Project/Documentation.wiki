@@ -1,5 +1,5 @@
 # Description
-This is an example of how to import the GNTL blockchain using the bootstrap file, which has previously been exported.  We will be using Debian/Ubuntu as our distribution, the commands may differ for other distributions.
+This is an example of how to import the GNTL Blockchain using the bootstrap file, which is updated daily.  We will be using Debian/Ubuntu as our distribution, the commands may differ for other distributions.
 
 Where you see `USERNAME`, substitute this to your username being used to log into the system, e.g. `bkdilse`
 
