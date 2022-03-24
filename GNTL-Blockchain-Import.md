@@ -6,7 +6,7 @@ Where you see `USERNAME`, substitute this to your username being used to log int
 # Installation
 ## Pre-requisites
 These are all required before you proceed:
-1. Latest [GNTL Release](https://github.com/The-GNTL-Project/gntl/releases/latest) already extracted in `~/gntl`.
+1. Latest [GNTL Release](https://gntl.cash/pages/downloads.html) already extracted in `~/gntl`.
 
 ## Download the Bootstrap file
 Download the latest version:
