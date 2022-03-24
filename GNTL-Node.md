@@ -17,26 +17,26 @@ Grab the latest release, available from the [GNTL](https://gntl.cash/pages/downl
 
 Place the binaries in the following folder:
 ```
-/home/USERNAME/gntl/
+~/gntl/
 ```
 Grant the binaries, read and execute permissions:
 ```
-sudo chmod -R +rx /home/USERNAME/gntl/*
+sudo chmod -R +rx ~/gntl/*
 ```
 
 ## Bash Script
 Let's create our bash script, which will run the node with our chosen parameters:
 ```
-nano /home/USERNAME/RunGNTLNode
+nano ~/GNTLNode
 ```
 Here is the content for our bash script:
 ```
 #!/bin/sh
-screen -dmS GNTLDaemon /home/USERNAME/gntl/gntld --rpc-bind-ip 0.0.0.0 --confirm-external-bind --restricted-rpc --public-node
+screen -dmS GNTLDaemon ~/gntl/gntld --rpc-bind-ip 0.0.0.0 --confirm-external-bind --restricted-rpc --public-node
 ```
 Grant our bash script, read and execute permissions:
 ```
-sudo chmod +rx /home/USERNAME/RunGNTLNode
+sudo chmod +rx ~/GNTLNode
 ```
 
 ## Configure Service
@@ -56,22 +56,21 @@ Type=forking
 RemainAfterExit=yes
 User=USERNAME
 WorkingDirectory=/home/USERNAME
-ExecStart=/home/USERNAME/RunGNTLNode 
+ExecStart=/home/USERNAME/GNTLNode
 KillMode=none
 
 [Install]
 WantedBy=multi-user.target
 ```
 
-Grant the service read and execute permissions, reload the content, and enable it:
+Reload services, and enable GNTLNode:
 ```
-sudo chmod 0755 /etc/systemd/system/GNTLNode.service
 sudo systemctl daemon-reload
 sudo systemctl enable GNTLNode
 ```
 
 ## GNTL Blockchain Import
-To save time, you can use the [Bootstrap file](https://github.com/The-GNTL-Project/Documentation/wiki/GNTL-Blockchain-Import) to speed up the initial sync.
+To save time, you can use the [Bootstrap file](https://github.com/The-GNTL-Project/Documentation/wiki/GNTL-Blockchain-Import) to speed up the initial sync, else you will be waiting a while for sync to complete.
 
 # Completion
 We can now reboot our server, to confirm all went well, and see our node running in a screen session, once the server has started up:
