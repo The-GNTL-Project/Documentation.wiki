@@ -12,16 +12,16 @@ These are all required before you proceed:
 1. Firewall rule to allow P2P (Daemon Sync): **16661 (TCP In/Out)**
 1. Firewall rule to allow RPC (Wallet Sync): **16662 (TCP In)**.
 
-## GNTL Release binary
-Grab the latest **gntld** available from the [GNTL](https://gntl.cash/pages/downloads.html) website.
+## GNTL Release binaries
+Grab the latest release, available from the [GNTL](https://gntl.cash/pages/downloads.html) website.
 
-Place **gntld** in the following folder:
+Place the binaries in the following folder:
 ```
 /home/USERNAME/gntl/
 ```
-Grant the binary, read and execute permissions:
+Grant the binaries, read and execute permissions:
 ```
-sudo chmod +rx /home/USERNAME/gntl/gntld
+sudo chmod +rx /home/USERNAME/gntl/*
 ```
 
 ## Bash Script
