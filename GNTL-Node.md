@@ -21,7 +21,7 @@ Place the binaries in the following folder:
 ```
 Grant the binaries, read and execute permissions:
 ```
-sudo chmod +rx /home/USERNAME/gntl/*
+sudo chmod -R +rx /home/USERNAME/gntl/*
 ```
 
 ## Bash Script
