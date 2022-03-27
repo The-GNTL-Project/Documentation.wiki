@@ -13,15 +13,18 @@ These are all required before you proceed:
 1. Firewall rule to allow RPC (Wallet Sync): **16662 (TCP In)**.
 
 ## GNTL Release binaries
-Grab the latest [GNTL Release](https://github.com/The-GNTL-Project/gntl/releases).
+Grab the download link for the latest [GNTL Release](https://github.com/The-GNTL-Project/gntl/releases).
 
-Place the binaries in the following folder:
+We'll use **v1.0.2** as an example:
 ```
-~/gntl/
+wget https://github.com/The-GNTL-Project/gntl/releases/download/v1.0.2/GNTL-Linux-x86_64-v1.0.2.tar.gz
 ```
-Grant the binaries, read and execute permissions:
+
+Create **~/gntl/**, extract binaries, and remove the downloaded file:
 ```
-sudo chmod -R +rx ~/gntl/*
+mkdir ~/gntl/
+tar -xvf GNTL-Linux-x86_64-v1.0.2.tar.gz -C ~/gntl/
+rm GNTL-Linux-x86_64-v1.0.2.tar.gz
 ```
 
 ## Bash Script
