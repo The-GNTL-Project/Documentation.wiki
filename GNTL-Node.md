@@ -13,7 +13,7 @@ These are all required before you proceed:
 1. Firewall rule to allow RPC (Wallet Sync): **16662 (TCP In)**.
 
 ## GNTL Release binaries
-Grab the latest release, available from the [GNTL](https://gntl.cash/pages/downloads.html) website.
+Grab the latest [GNTL Release](https://github.com/The-GNTL-Project/gntl/releases).
 
 Place the binaries in the following folder:
 ```
