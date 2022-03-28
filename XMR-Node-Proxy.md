@@ -10,7 +10,7 @@ The proxy is extremely light weight.  Installation has been tested on Debian 11 
 ## Pre-requisites
 These are all required before you proceed:
 1. A Computer with a minimum of 512MB RAM, and at least 5GB Disk Space.
-1. Ubuntu Server 20.04 installed, with OpenSSH Server.
+1. Debian 11 installed, with OpenSSH Server.
 1. An SSH Client, such as puTTY.
 
 ## Add your user to sudoers
