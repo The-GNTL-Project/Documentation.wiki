@@ -8,23 +8,22 @@ Where you see `USERNAME`, substitute this to your username being used to log int
 These are all required before you proceed:
 1. Basic Linux knowledge.
 1. Knowledge of using **nano** as our file editor.
-1. A Linux machine setup, with at least 512MB ram, and 1 CPU core available for use.
+1. A Linux machine setup, with **screen** installed, at least **512MB RAM**, and **1 CPU Core** available for use.
 1. Firewall rule to allow P2P (Daemon Sync): **16661 (TCP In/Out)**
 1. Firewall rule to allow RPC (Wallet Sync): **16662 (TCP In)**.
 
 ## GNTL Release binaries
 Grab the download link for the latest [GNTL Release](https://github.com/The-GNTL-Project/gntl/releases).
 
-We'll use **v1.0.2** as an example:
+We'll use **v1.0.3** compile on Ubuntu 20.04, as an example:
 ```
-wget https://github.com/The-GNTL-Project/gntl/releases/download/v1.0.2/GNTL-Linux-x86_64-v1.0.2.tar.gz
+https://github.com/The-GNTL-Project/gntl/releases/download/v1.0.3/GNTL-Linux-x86_64-Ubuntu-2004-v1.0.3.tar.gz
 ```
 
-Create **~/gntl/**, extract binaries, and remove the downloaded file:
+Create extract binaries, and remove the downloaded file:
 ```
-mkdir ~/gntl/
-tar -xvf GNTL-Linux-x86_64-v1.0.2.tar.gz -C ~/gntl/
-rm GNTL-Linux-x86_64-v1.0.2.tar.gz
+tar -xvf GNTL-Linux-x86_64-Ubuntu-2004-v1.0.3.tar.gz
+rm GNTL-Linux-x86_64-Ubuntu-2004-v1.0.3.tar.gz
 ```
 
 ## Bash Script
