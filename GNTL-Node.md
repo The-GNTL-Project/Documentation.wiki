@@ -17,7 +17,7 @@ Grab the download link for the latest [GNTL Release](https://github.com/The-GNTL
 
 We'll use **v1.0.3** compile on Ubuntu 20.04, as an example:
 ```
-https://github.com/The-GNTL-Project/gntl/releases/download/v1.0.3/GNTL-Linux-x86_64-Ubuntu-2004-v1.0.3.tar.gz
+wget https://github.com/The-GNTL-Project/gntl/releases/download/v1.0.3/GNTL-Linux-x86_64-Ubuntu-2004-v1.0.3.tar.gz
 ```
 
 Create extract binaries, and remove the downloaded file:
