@@ -79,7 +79,7 @@ If all this works, you now have a disk ready to connect to your storj identity u
 
 ## Starting your node
 
-The official documentation can be found here: https://docs.storj.io/node/dependencies/identityhttps://docs.storj.io/node/dependencies/identity. In a nutshell, it boils down to this command, replacing square bracket information as needed (omit brackets):
+The official documentation can be found here: https://docs.storj.io/node/dependencies/identity. In a nutshell, it boils down to this command, replacing square bracket information as needed (omit brackets):
 
 `docker run -d --restart unless-stopped -p 28967:28967 -p 14002:14002 -e WALLET="[Etherium Wallet]" -e EMAIL="[you@email.com]" -e ADDRESS="[DOMAIN or IP]:28967" -e BANDWIDTH="20TB" -e STORAGE="2.4TB" --mount type=bind,source="/root/.local/share/storj/identity/storagenode/",destination=/app/identity --mount type=bind,source="/mnt/storj_01",destination=/app/config --name storj_01 storjlabs/storagenode:beta`
 
