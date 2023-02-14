@@ -37,8 +37,8 @@ Where you see **COIN**, substitute this to the coin's Ticker, e.g. **gntl**
 ### Pre-requisites
 These are all required before you proceed:
 1. 7-zip.
-1. The **COIN** you are mining, e.g. **gntl**.
-1. Pool port, typically **100nn**, **nn** being the last to digits unique to the pool.  See the Port List page for the pool (list of pools are here: https://pool.gntl.co.uk) for guidance. e.g. For the GNTL Coin Pool, port is **10007**.
+1. The **COIN** you are mining, e.g. **gntl**.  NOTE: for **gntl** use **pool**.
+1. Pool port, typically **100nn**, **nn** being the last to digits unique to the pool.  See the Port List page for the pool (list of pools are here: https://pools.gntl.uk) for guidance. e.g. For the GNTL Coin Pool, port is **10007**.
 1. Wallet Address for the **COIN**.
 1. A folder which has been excluded from your Anti-Virus software, because mining software will be flagged as malicious e.g. C:\Data\XMRig\.
 ### Download and Extract
@@ -69,40 +69,40 @@ Let's configure XMRig using our customized **config.json** file:
 
 2. You need to change this section, using the examples below. The `WORKER_ID` is what you want to call your miner, `WORKER_ID:EMAIL_ADDRESS` will allow payout threshold changes and email alerts:
 ```
-"url": "COIN.pool.gntl.co.uk:100nn",
+"url": "COIN.gntl.uk:100nn",
 "user": "WALLET_ADDRESS",
 "pass": "WORKER_ID:EMAIL_ADDRESS or just WORKER_ID",
 ```
 
 **e.g. 1** - Single worker (device), without E-Mail registration, using a single **config.json** file:
 ```
-"url": "gntl.pool.gntl.co.uk:10007,
+"url": "pool.gntl.uk:10007,
 "user": "gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL",
 "pass": "Desktop01",
 ```
 
 **e.g. 2** - Single worker (device), with E-Mail registration, using a single **config.json** file::
 ```
-"url": "gntl.pool.gntl.co.uk:10007",
+"url": "pool.gntl.uk:10007",
 "user": "gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL",
 "pass": "Desktop01:support@gntl.co.uk",
 ```
 
 **e.g. 3** - Single worker (device), using a single **config.json** file, assigning a static difficulty of 25000:
 ```
-"url": "gntl.pool.gntl.co.uk:10007",
+"url": "pool.gntl.uk:10007",
 "user": "gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL+25000",
 "pass": "Desktop01",
 ```
 
 **e.g. 4** - Multiple workers (devices), using a separate **config.json** files, one for each worker:
 ```
-"url": "gntl.pool.gntl.co.uk:10007",
+"url": "pool.gntl.uk:10007",
 "user": "gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL",
 "pass": "Desktop01:support@gntl.co.uk",
 ```
 ```
-"url": "gntl.pool.gntl.co.uk:10007",
+"url": "pool.gntl.uk:10007",
 "user": "gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL",
 "pass": "Laptop01:support@gntl.co.uk",
 ```
@@ -114,7 +114,7 @@ Let's now launch XMRig, and start mining:
 ### Launch the Miner using Command Line
 If you prefer the command method to launch XMRig, without a **config,json**, use this format:
 ```
-xmrig.exe -o gntl.pool.gntl.co.uk:10007 -u gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL -p Laptop01:support@gntl.co.uk --tls
+xmrig.exe -o pool.gntl.uk:10007 -u gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL -p Laptop01:support@gntl.co.uk --tls
 ```
 ## Ubuntu
 ### Build from Source
@@ -163,7 +163,7 @@ sudo ./xmrig
 ### Launch the Miner using Command Line
 If you prefer the command method to launch XMRig, without a **config,json**, use this format:
 ```
-./xmrig.exe -o gntl.pool.gntl.co.uk:10007 -u gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL -p Laptop01:support@gntl.co.uk --tls
+./xmrig.exe -o pool.gntl.uk:10007 -u gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL -p Laptop01:support@gntl.co.uk --tls
 ```
 
 # Customization
@@ -219,7 +219,7 @@ Run XMRig as you normally would.  You won't see shares being accepted, but you s
 # Troubleshooting
 ## Common Errors
 Here you will find some common error codes, and their meanings.
-* `connect error: "operation cancelled"` - You have not configured the `COIN.pool.gntl.co.uk:100nn` values, or your public IP address may be in the Pools IP Blacklist (possibly by error), please contact Pool Support.
+* `connect error: "operation cancelled"` - You have not configured the `COIN.gntl.uk:100nn` values, or your public IP address may be in the Pools IP Blacklist (possibly by error), please contact Pool Support.
 * `connect error: "permission denied"` - Your Anti-Virus or Firewall software may be blocking the miner executable.  Ensure you have created an exclusion for the miner folder.
 * `read error: "end of file"` - You are trying to mine on a TLS port, but the config.json has the setting `"tls": false,`.  Change it to `"tls": true,`, and try again.
 * `login error code: 4` - The version of XMRig is potentially incorrect, try a different version.
