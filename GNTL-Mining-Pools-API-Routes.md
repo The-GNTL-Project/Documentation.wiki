@@ -5,16 +5,16 @@ Here, you will find our Pool API Routes.
 * Where you see WALLET, substitute this with your wallet address
 
 ### Pool Configuration
-https://COIN.pool.gntl.co.uk/api/config
+https://COIN.gntl.uk/api/config
 
 ### Pool Top Miners
-https://COIN.pool.gntl.co.uk/api/pool/topMiners
+https://COIN.gntl.uk/api/pool/topMiners
 
 ### Pool Statistics
-https://COIN.pool.gntl.co.uk/api/pool/stats
+https://COIN.gntl.uk/api/pool/stats
 
 ### Network Statistics
-https://COIN.pool.gntl.co.uk/api/network/stats
+https://COIN.gntl.uk/api/network/stats
 
 ### Miner Statistics
-https://COIN.pool.gntl.co.uk/api/miner/WALLET/stats/allWorkers
+https://COIN.gntl.uk/api/miner/WALLET/stats/allWorkers
