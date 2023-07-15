@@ -192,10 +192,11 @@ This will allow you to solo mine without using a pool. Be aware this is inadvisa
 ### Run the Daemon
 Run the daemon for your selected coin as per [the instructions here](https://github.com/The-GNTL-Project/Documentation/wiki/WalletCLI#run-the-daemon-optional), and wait for it to fully sync.  If you would like to run a Daemon on a Remote machine, be sure to add `--rpc-bind-ip 0.0.0.0 --confirm-external-bind` to the daemon run command, so it listens on all IP addresses rather than the localhost IP address.
 ### Configure XMRig
-If you're already set up to mine to a pool, once you have the daemon running you only need to change a few lines, depending on what you currently have setup, in the config file.
+Once you have the daemon running you only need to change a few lines, depending on what you currently have setup, in the config file.  The following are mandatory.
 ```
 "algo": "THE_ALGO_YOU_ARE_MINING",
 "url": "IP_ADDRESS:PORT",
+"user": "WALLET_ADDRESS",
 "daemon": true,
 "tls": false,
 ```
@@ -203,6 +204,7 @@ e.g. To point to a remote GNTL daemon:
 ```
 "algo": "rx/arq",
 "url": "192.168.1.10:16662",
+"user": "gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL",
 "daemon": true,
 "tls": false,
 ```
@@ -210,6 +212,7 @@ e.g. To point to a local GNTL daemon:
 ```
 "algo": "rx/arq",
 "url": "127.0.0.1:16662",
+"user": "gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL",
 "daemon": true,
 "tls": false,
 ```
