@@ -188,6 +188,8 @@ START powershell -Command "Start-Process -WorkingDirectory %XMRIGPATH% 'xmrig.ex
 1. Double-click the **Start-XMRig.cmd** to start mining, which will launch multiple instances of XMRig, using your custom configs.
 
 ## Solo Mining to a Daemon
+**NOTE: v6 of XMRig have removed support for rx/arq, so it's not possible to use this to mine.  You will have to grab v5.n.n**
+
 This will allow you to solo mine without using a pool. Be aware this is inadvisable for any coin with a high network hashrate, as your chances of finding a block alone are very slim.
 ### Run the Daemon
 Run the daemon for your selected coin as per [the instructions here](https://github.com/The-GNTL-Project/Documentation/wiki/WalletCLI#run-the-daemon-optional), and wait for it to fully sync.  If you would like to run a Daemon on a Remote machine, be sure to add `--rpc-bind-ip 0.0.0.0 --confirm-external-bind` to the daemon run command, so it listens on all IP addresses rather than the localhost IP address.
@@ -222,7 +224,7 @@ Run XMRig as you normally would.  You won't see shares being accepted, but you s
 # Troubleshooting
 ## Common Errors
 Here you will find some common error codes, and their meanings.
-* `connect error: "operation cancelled"` - You have not configured the `COIN.gntl.uk:100nn` values, or your public IP address may be in the Pools IP Blacklist (possibly by error), please contact Pool Support.
+* `connect error: "operation cancelled"` or `connect error: "connection refused"` - You have not configured the `COIN.gntl.uk:100nn` values, or your public IP address may be in the Pools IP Blacklist, please contact Pool Support.
 * `connect error: "permission denied"` - Your Anti-Virus or Firewall software may be blocking the miner executable.  Ensure you have created an exclusion for the miner folder.
 * `read error: "end of file"` - You are trying to mine on a TLS port, but the config.json has the setting `"tls": false,`.  Change it to `"tls": true,`, and try again.
 * `login error code: 4` - The version of XMRig is potentially incorrect, try a different version.
