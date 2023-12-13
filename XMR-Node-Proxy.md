@@ -13,17 +13,25 @@ These are all required before you proceed:
 1. Debian 11 installed, with OpenSSH Server.
 1. An SSH Client, such as puTTY.
 
-## Add your user to sudoers
-Add your user to /etc/sudoers, this must be done so the script can sudo up and do it's job.
+## Create a User
+If you do not have a user created, create one.
+Change <USERNAME> and <PASSWORD> to whatever your username and password are:
 
-Change **USERNAME** to whatever your username is.
 ```
-sudo echo "USERNAME ALL=(ALL) NOPASSWD:ALL" >> /etc/sudoers
+adduser <USERNAME>
+<PASSWORD>
+```
+
+## Add your user to sudoers
+This must be done so the script can sudo up and do it's job.
+```
+sudo usermod -aG sudo <USERNAME>
+echo "<USERNAME> ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/<USERNAME>
 ```
 If you see an access denied message, do the following:
 ```
 sudo su
-echo "USERNAME ALL=(ALL) NOPASSWD:ALL" >> /etc/sudoers
+echo "<USERNAME> ALL=(ALL) NOPASSWD:ALL" | tee /etc/sudoers.d/<USERNAME>
 exit
 ```
 
