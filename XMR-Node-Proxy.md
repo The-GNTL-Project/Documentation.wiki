@@ -18,7 +18,13 @@ Add your user to /etc/sudoers, this must be done so the script can sudo up and d
 
 Change **USERNAME** to whatever your username is.
 ```
+sudo echo "USERNAME ALL=(ALL) NOPASSWD:ALL" >> /etc/sudoers
+```
+If you see an access denied message, do the following:
+```
+sudo su
 echo "USERNAME ALL=(ALL) NOPASSWD:ALL" >> /etc/sudoers
+exit
 ```
 
 ## Install XMR-Node-Proxy
