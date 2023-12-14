@@ -39,6 +39,36 @@ exit
 ## Login as your user
 If not already logged in, login as your user.
 
+## Create Swap File
+A swap file will help, when RAM is running low.  Adjust the size, depending on how much disk space you have free.
+
+Create Swap File:
+```
+sudo swapoff -a
+sudo fallocate -l 8G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+```
+Open File System Table:
+```
+sudo nano /etc/fstab
+```
+Add line at the end:
+```
+/swapfile swap swap defaults 0 0
+```
+Save and Exit:
+**CTRL S**
+**CTRL X**
+
+Show Swap File Usage and switch on
+```
+sudo swapon --show
+sudo free -h
+sudo swapon -a
+```
+
 ## Start a Screen Session
 Screen will retain the session on disconnect, which we can re-connect to:
 ```
