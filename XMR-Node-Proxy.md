@@ -9,20 +9,20 @@ The proxy is extremely light weight.  Installation has been tested on Debian 11 
 
 ## Pre-requisites
 These are all required before you proceed:
-1. A Computer with a minimum of 512MB RAM, and at least 5GB Disk Space.
-1. Debian 11 installed, with OpenSSH Server.
-1. An SSH Client, such as puTTY.
+* Minimum specification of 1 CPU Core, 512MB RAM, and at least 5GB Disk Space (the installation may struggle during compile due to low RAM).  Recommended minimum specifications are 2 CPU Cores and 2GB RAM.
+* Debian 11 installed, with OpenSSH Server.
+* An SSH Client, such as puTTY.
 
 ## Create a User
 If you do not have a user created, create one.
-Change <USERNAME> and <PASSWORD> to whatever your username and password are:
-
+Change <USERNAME> and <PASSWORD> to your desired username and password:
 ```
-adduser <USERNAME>
-<PASSWORD>
+sudo adduser <USERNAME>
+<[sudo] password>
+<USER PASSWORD>
 ```
 
-## Add your user to sudoers
+## Add your new/existing user to sudoers
 This must be done so the script can sudo up and do it's job.
 ```
 sudo usermod -aG sudo <USERNAME>
@@ -35,12 +35,19 @@ echo "<USERNAME> ALL=(ALL) NOPASSWD:ALL" | tee /etc/sudoers.d/<USERNAME>
 exit
 ```
 
-## Install XMR-Node-Proxy
-Lets now install XMR-Node-Proxy, again, using the bash installer script:
+## Login as your user
+If not already logged in, login as your user.
 
-SSH into the server, and run the following:
+## Start a Screen Session
+Screen will retain the session on disconnect, which we can re-connect to:
 ```
-sudo apt install curl
+screen -S Install
+```
+
+## Install XMR-Node-Proxy
+Lets now install XMR-Node-Proxy:
+```
+sudo apt install curl -y
 curl -L https://raw.githubusercontent.com/MoneroOcean/xmr-node-proxy/master/install.sh | bash
 cd ~/xmr-node-proxy
 wget -O config.json https://raw.githubusercontent.com/The-GNTL-Project/Configs/master/XNP_config.json
@@ -54,7 +61,7 @@ pm2 set pm2-logrotate:retain 14
 We will now configure the proxy for our needs.
 
 ## Edit the installed Config File
-Edit **~/xmr-node-proxy/config.json** using your preferred editor, and change the following fields, to match your own details.  You may also change other parameters, such as ports:
+Edit **~/xmr-node-proxy/config.json** using your preferred editor, and set the Pool Configuration details, for the pool you are mining on:
 ```
 "hostname": "POOL_URL",
 "port": POOL_PORT,
@@ -63,8 +70,7 @@ Edit **~/xmr-node-proxy/config.json** using your preferred editor, and change th
 ```
 
 # Run the Proxy
-We will now start the proxy so it loads our configuration.
-Continuing in the SSH session, run through the following steps:
+We will now start the proxy so it loads our configuration:
 ```
 cd ~/xmr-node-proxy/
 pm2 start proxy.js --name=proxy --log-date-format="YYYY-MM-DD HH:mm:ss:SSS Z"
@@ -72,13 +78,21 @@ pm2 save
 ```
 
 # Force PM2 to spawn proxy
-PM2 may not always resurrect the proxy start-up, so let's force it by running the following, which will spit out a command line, which we **must** run:
+PM2 may not always resurrect the proxy start-up, so let's force it by running the following, which will output a command line, which we **must** run:
 ```
 pm2 startup
 ```
 Example Output from the **pm2 startup** command:
 ```
 sudo env PATH=$PATH:/home/USERNAME/.nvm/versions/node/v14.17.3/bin /home/USERNAME/.nvm/versions/node/v14.17.3/lib/node_modules/pm2/bin/pm2 startup systemd -u USERNAME --hp /home/USERNAME
+```
+
+Run the output you see in your installation.
+
+## Exit Screen Session
+Install is now complete, so we can exit the Screen session:
+```
+exit
 ```
 
 # Start Mining to the Proxy
