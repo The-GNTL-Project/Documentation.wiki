@@ -11,6 +11,7 @@ The proxy is extremely light weight.  Installation has been tested on Debian 11 
 These are all required before you proceed:
 * Minimum specification of 1 CPU Core, 512MB RAM, and at least 5GB Disk Space (the installation may struggle during compile due to low RAM).  Recommended minimum specifications are 2 CPU Cores and 2GB RAM.
 * Debian 11 installed, with OpenSSH Server.
+* TCP Port 7000 is open inbound on your firewall
 * An SSH Client, such as puTTY.
 
 ## Create a User
