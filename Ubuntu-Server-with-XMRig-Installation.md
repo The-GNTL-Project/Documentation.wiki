@@ -9,7 +9,7 @@ Where you see `COIN`, substitute this to the coin's Ticker, e.g. `xmr`
 These are all required before you proceed:
 1. Ubuntu Server with OpenSSH Server installed and configured for access.
 1. The `COIN` you are mining, e.g. `xmr`.
-1. Pool port, typically `100nn`, `nn` being the last to digits unique to the pool.  See https://COIN.pool.gntl.co.uk/#/ports for guidance. e.g. `10009`
+1. Pool port, typically `100nn`, `nn` being the last to digits unique to the pool.  See our Discord for port list for guidance. e.g. `10009`
 1. Your Wallet Address for the `COIN`.
 1. SSH client connected to the server.
 ## Build XMRig from Source
@@ -44,8 +44,8 @@ wget -O config.json https://raw.githubusercontent.com/The-GNTL-Project/Configs/m
 ## Edit the config.json file, adding Pool, Wallet and Worker name
 Edit the file `~/XMRig/config.json` using your preferred editor, adding for example:
 ```
-"url": "xmr.pool.gntl.co.uk:10009",
-"user": "49ViJcGQQby765Np8yMaRz71eHXLhd7KiQMCqoqRKDGi5FKvmn1RoBj2BdxzpBmfhTUogZyoTKG3WgqTTWAiG9zJ26fVVoo",
+"url": "pool.gntl.uk:10007",
+"user": "gnt1ibrAtYtThQWQ8QdeLPWGD9ZeqnDsJ9A4d86DMC2RD7frBSE1uZmFezsbW7TXHdNHYWDWsccRo8TpE55p2HWR74ofajRWc5",
 "pass": "Desktop01",
 ```
 ## Create a Service to run XMRig
