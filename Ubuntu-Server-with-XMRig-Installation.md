@@ -73,7 +73,7 @@ This is what the service runs.  We have separated this, as it's easier to add/re
 Create the file `~/StartMining` using your preferred editor:
 ```
 #!/bin/sh
-screen -dmS Miner /home/miner/XMRig/xmrig
+screen -dmS Mine sudo /home/miner/XMRig/xmrig
 ```
 ## Set permissions for the Service and Startup files
 Let's now grant the required permissions for this to work:
