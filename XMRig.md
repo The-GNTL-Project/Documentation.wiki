@@ -37,8 +37,7 @@ Where you see **COIN**, substitute this to the coin's Ticker, e.g. **gntl**
 ### Pre-requisites
 These are all required before you proceed:
 1. 7-zip.
-1. The **COIN** you are mining, e.g. **gntl**.  NOTE: for **gntl** use **pool**.
-1. Pool port, typically **100nn**, **nn** being the last to digits unique to the pool.  See the Port List page for the pool (list of pools are here: https://pools.gntl.uk) for guidance. e.g. For the GNTL Coin Pool, port is **10007**.
+1. Pool URL and Port, available from the [GNTL Discord Server](https://discord.gg/4HyVA2A).
 1. Wallet Address for the **COIN**.
 1. A folder which has been excluded from your Anti-Virus software, because mining software will be flagged as malicious e.g. C:\Data\XMRig\.
 ### Download and Extract
@@ -67,9 +66,9 @@ Let's configure XMRig using our customized **config.json** file:
 **NOTE**: The email format can be first@domain.com, first.last@domain.com, but cannot be first.initial.last@domain.com (please contact support if you need this enabled):
 
 
-2. You need to change this section, using the examples below. The `WORKER_ID` is what you want to call your miner, `WORKER_ID:EMAIL_ADDRESS` will allow payout threshold changes and email alerts:
+2. You need to change this section, using the **examples** below. The `WORKER_ID` is what you want to call your miner, `WORKER_ID:EMAIL_ADDRESS` will allow payout threshold changes and email alerts:
 ```
-"url": "COIN.gntl.uk:100nn",
+"url": "COIN.gntl.uk:PORT",
 "user": "WALLET_ADDRESS",
 "pass": "WORKER_ID:EMAIL_ADDRESS or just WORKER_ID",
 ```
