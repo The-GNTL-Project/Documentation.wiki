@@ -74,7 +74,7 @@ The wallet executable is typically named `COIN-wallet-cli', so you would run (re
 * `COIN-wallet-cli --trusted-daemon --daemon-address 192.168.1.11:12345 --wallet-file=C:\Wallets\WALLETNAME --password X#$1Pd_z4~ta!3d`
 
 ### What coins can I mine?
-Check out our Pools homepage https://pool.gntl.co.uk
+Check out our Pools homepage https://pools.gntl.uk
 
 ### Hardware?
 * CPUs:
