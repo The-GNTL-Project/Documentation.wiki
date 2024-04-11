@@ -72,7 +72,7 @@ sudo systemctl enable GNTLNode
 ```
 
 ## GNTL Blockchain Import
-To save time, you can use the [Bootstrap file](https://github.com/The-GNTL-Project/Documentation/wiki/GNTL-Blockchain-Import) to speed up the initial sync, else you will be waiting a while for sync to complete.
+To save time, you can download the [GNTL Chain Database](https://github.com/The-GNTL-Project/Documentation/wiki/GNTL-Blockchain-Import) to speed up the initial sync, else you will be waiting a while for sync to complete.
 
 # Completion
 We can now reboot our server, to confirm all went well, and see our node running in a screen session, once the server has started up:
