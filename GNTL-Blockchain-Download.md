@@ -16,7 +16,7 @@ mkdir -p .gntl/lmdb
 ```
 
 ## Download the Blockchain Database
-Download the live version, one of the source locations:
+Download the live version, from one of these source locations:
 ```
 cd .gntl/lmdb
 wget -O data.mdb https://de01-rn.gntl.cash/GNTLChain #Frankfurt 1
