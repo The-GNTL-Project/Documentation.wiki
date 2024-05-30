@@ -86,6 +86,7 @@ Open your wallet, either manually, or by using the `COIN-Wallet.cmd`.
 * `address` - Displays the wallet's main address.
 * `address all` - Displays all the wallet's addresses.
 * `address new LABEL` - Creates a new sub-address labelled LABEL (name it whatever you want).
+* `address_book add WALLET_ADDRESS Description` - Allows you to save a destination wallet address in your address book.
 * `balance` - Shows your Balance, where `Balance` is your total balance, and `Unlocked balance` is your available balance.
 * `bc_height` - Displays the blockchain height.
 * `password` - Used to change your wallet password.
