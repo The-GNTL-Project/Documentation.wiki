@@ -37,7 +37,7 @@ Where you see **COIN**, substitute this to the coin's Ticker, e.g. **gntl**
 ### Pre-requisites
 These are all required before you proceed:
 1. 7-zip.
-1. Pool URL and Port, available from the [GNTL Discord Server](https://discord.gg/4HyVA2A).
+1. Pool URL and Port, available from the [GNTL Discord Server](https://discord.gntl.uk).
 1. Wallet Address for the **COIN**.
 1. A folder which has been excluded from your Anti-Virus software, because mining software will be flagged as malicious e.g. C:\Data\XMRig\.
 ### Download and Extract
@@ -50,7 +50,7 @@ NOTE: Nvidia cards will require the XMRig package, as well as additional DLLs av
 
 https://github.com/xmrig/xmrig-cuda/releases/latest
 
-1. Download required version of XMRig from the [GNTL Discord Server](https://discord.gg/4HyVA2A)
+1. Download required version of XMRig from the [GNTL Discord Server](https://discord.gntl.uk)
 1. Extract XMRig to a suitable location, e.g. C:\Data\XMRig\.
 ### Configure XMRig
 Let's configure XMRig using our customized **config.json** file:
