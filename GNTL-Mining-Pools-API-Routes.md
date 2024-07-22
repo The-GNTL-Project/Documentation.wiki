@@ -17,4 +17,7 @@ https://COIN.gntl.uk/api/pool/stats
 https://COIN.gntl.uk/api/network/stats
 
 ### Miner Statistics
+https://COIN.gntl.uk/api/miner/WALLET/stats
+
+### Worker Statistics
 https://COIN.gntl.uk/api/miner/WALLET/stats/allWorkers
