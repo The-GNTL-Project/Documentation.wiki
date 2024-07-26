@@ -46,12 +46,20 @@ NOTE: The folder structure for the wallet location must exist, as the WalletCLI 
    1. Change to the extracted zip location, e.g. `cd /d C:\Data\WalletCLI\`.
    1. Create a new wallet by running `COIN-wallet-cli.exe --daemon-address COIN.gntl.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN`.
       1. Follow the on screen instructions, which will create your wallet
-      1. Assign it a strong password.
+      1. Assign it a blank password for now.
       1. Choose your language.
       1. Note down your Wallet Address.
       1. Note down your Recovery Seed (around 25 words) and in a secure location (as this is used to restore your wallet in the future).
       1. For the `daemon is not set up to background mine` option, choose `No`.
       1. The wallet will sync with the remote node, and should be quick, as it's brand new.
+      1. Type in `bc_height` and note down the current height.
+      1. Type in `exit` and press enter, to exit the wallet.
+      1. Type in `del C:\Data\Wallets\COIN*.*` to delete the new wallet, as we will now restore it to test that the seed phrase was notes properly.
+      1. Restore the wallet by running `COIN-wallet-cli.exe --daemon-address COIN.gntl.uk:PORT --trusted-daemon --generate-new-wallet=C:\Data\Wallets\COIN --restore-deterministic-wallet`
+      1. Paste your seed phrase in.
+      1. Assign a strong password.
+      1. Type in the current height you noted down earlier.
+      1. The restore is now complete.  Confirm that the wallet address matches what you noted down earlier.
       1. Type in `exit` and press enter, to exit the wallet.
    1. You should now be back at the **Command Prompt**, which you can now close.
 ## Wallet Launcher
