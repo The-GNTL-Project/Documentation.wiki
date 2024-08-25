@@ -50,6 +50,11 @@ We will now start the proxy so it loads our configuration:
 
 # Start Mining to the Proxy
 Config your miners miner to the proxy **IP/HOSTNAME:7000**, and start the miners.
+In the **pools** section, you only need to configure the following.  NOTE The user must be unique for each of your miners:
+```
+            "url": "IP/HOSTNAME:7000",
+            "user": "UNIQUE WORKER_NAME",
+```
 
 # Monitoring the Proxy
 The proxy has a live log monitor, accessible via the command prompt.
