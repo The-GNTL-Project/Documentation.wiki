@@ -22,8 +22,8 @@ Lets now install XMRig-Proxy:
 ```
 config.json
 SHA256SUMS
-start
-xmrig-proxy
+start.cmd
+xmrig-proxy.exe
 ```
 1. Delete all files apart from **xmrig-proxy**.
 1. Download our [XMRig-Proxy Config](https://raw.githubusercontent.com/The-GNTL-Project/Configs/master/XMRigProxy_config.json) and save it in the **C:\Mining\xmrig-proxy** folder.
@@ -31,7 +31,7 @@ xmrig-proxy
 1. The folder **C:\Mining\xmrig-proxy** should now contain the following files:
 ```
 config.json
-xmrig-proxy
+xmrig-proxy.exe
 ```
 
 # Configuration
