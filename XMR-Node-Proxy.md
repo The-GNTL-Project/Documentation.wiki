@@ -1,7 +1,7 @@
 # Description
 Here is our simple setup guide for XMR Node Proxy, using the Moneroocean maintained repository.
 
-We recommend using XMR Node Proxy, when you are mining using more than 10 workers.  The proxy gains a massive boost over a basic pool by accepting that the majority of the hashes submitted will not be valid (does not exceed the required difficulty of the pool). Due to this, the proxy doesn't bother with attempting to validate the hash state nor value until the share difficulty exceeds the pool difficulty.
+We recommend using XMR Node Proxy, when you are mining using more than 15 workers.  The proxy gains a massive boost over a basic pool by accepting that the majority of the hashes submitted will not be valid (does not exceed the required difficulty of the pool). Due to this, the proxy doesn't bother with attempting to validate the hash state nor value until the share difficulty exceeds the pool difficulty.
 
 The proxy is extremely light weight.  Installation has been tested on Debian 11 (minimal install), but can also work on other versions.
 
