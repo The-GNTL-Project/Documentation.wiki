@@ -49,16 +49,16 @@ We will now start the proxy so it loads our configuration:
 1. Double-click on **xmrig-proxy** to launch it.
 
 # Start Mining to the Proxy
-Config your miners miner to the proxy **IP/HOSTNAME:7000**, and start the miners.
-In the **pools** section, you only need to configure the following.  NOTE The user must be unique for each of your miners:
+Configure your miners to mine to the proxy **IP/HOSTNAME:7000**, and start the miners.
+In the **pools** section, you only need to configure the following.  NOTE The user field is the worker name field, and must be unique for each of your miners:
 ```
             "url": "IP/HOSTNAME:7000",
-            "user": "UNIQUE WORKER_NAME",
+            "user": "UNIQUE_WORKER_NAME",
 ```
 
 # Monitoring the Proxy
 The proxy has a live log monitor, accessible via the command prompt.
-Commands are:
+Console Interactive Commands are:
 ```
 h - Shows Hashrate
 c - Shows Connections
