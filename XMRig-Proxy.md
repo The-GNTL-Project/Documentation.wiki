@@ -49,7 +49,7 @@ We will now start the proxy so it loads our configuration:
 1. Double-click on **xmrig-proxy** to launch it.
 
 # Start Mining to the Proxy
-Point your miners to the proxy **IP/HOSTNAME:7000**, and start mining.
+Config your miners miner to the proxy **IP/HOSTNAME:7000**, and start the miners.
 
 # Monitoring the Proxy
 The proxy has a live log monitor, accessible via the command prompt.
