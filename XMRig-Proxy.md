@@ -1,3 +1,14 @@
+## Table of Contents
+
+  - [Description](#description)
+  - [Installation](#installation)
+    - [Pre-requisites](#Pre-requisites)
+    - [Install XMRig-Proxy](#install-xmrig-proxy)
+  - [Configuration](#configuration)
+  - [Run the Proxy](#run-the-proxy)
+  - [Start Mining to the Proxy](#start-mining-to-the-proxy)
+  - [Monitoring the Proxy](#monitoring-the-proxy)
+
 # Description
 Here is our simple setup guide for XMRig Proxy, using the official repository.
 
