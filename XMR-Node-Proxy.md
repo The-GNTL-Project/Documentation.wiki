@@ -127,7 +127,12 @@ exit
 ```
 
 # Start Mining to the Proxy
-Point your miner to the proxy **IP/HOSTNAME:7000**, and start mining.
+Configure your miners to mine to the proxy **IP/HOSTNAME:7000**, and start the miners.
+In the **pools** section, you only need to configure the following.  NOTE The pass field is the worker name field, and must be unique for each of your miners:
+```
+            "url": "IP/HOSTNAME:7000",
+            "pass": "UNIQUE_WORKER_NAME",
+```
 
 # Monitoring the Proxy
 The proxy has a live log monitor, accessible via the console, and it also has a web stats page showing connected miner stats.
