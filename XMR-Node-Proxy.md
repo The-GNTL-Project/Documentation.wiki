@@ -1,3 +1,22 @@
+## Table of Contents
+
+  - [Description](#description)
+  - [Installation](#installation)
+    - [Pre-requisites](#Pre-requisites)
+    - [Create a User](#create-a-user)
+    - [Add your new/existing user to sudoers](#add-your-newexisting-user-to-sudoers)
+    - [Login as your user](#login-as-your-user)
+    - [Create Swap File](#create-swap-file)
+    - [Start a Screen Session](#start-a-screen-session)
+    - [Install XMR-Node-Proxy](#install-xmr-node-proxy)
+    - [Exit Screen Session](#exit-screen-session)
+  - [Configuration](#configuration)
+    - [Edit the installed Config File](#edit-the-installed-config-file)
+  - [Run the Proxy](#run-the-proxy)
+  - [Force PM2 to spawn proxy](#force-pm2-to-spawn-proxy)
+  - [Start Mining to the Proxy](#start-mining-to-the-proxy)
+  - [Monitoring the Proxy](#monitoring-the-proxy)
+
 # Description
 Here is our simple setup guide for XMR Node Proxy, using the Moneroocean maintained repository.
 
@@ -88,6 +107,12 @@ pm2 save
 pm2 set pm2-logrotate:retain 14
 ```
 
+## Exit Screen Session
+Install is now complete, so we can exit the Screen session:
+```
+exit
+```
+
 # Configuration
 We will now configure the proxy for our needs.
 
@@ -119,12 +144,6 @@ sudo env PATH=$PATH:/home/USERNAME/.nvm/versions/node/v14.17.3/bin /home/USERNAM
 ```
 
 Run the output you see in your installation.
-
-## Exit Screen Session
-Install is now complete, so we can exit the Screen session:
-```
-exit
-```
 
 # Start Mining to the Proxy
 Configure your miners to mine to the proxy **IP/HOSTNAME:7000**, and start the miners.
