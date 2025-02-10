@@ -37,20 +37,21 @@ A separate Staking wallet will be used, to ensure that you don't lock up all fun
 ```
 transfer <MAIN_WALLET_ADDRESS> <AMOUNT>
 ```
-NOTE: If the result does not show **Transaction 1/1**, this transfer will have to be repeated, once the funds are unlocked.
+NOTE: If the result does not show **Transaction 1/1**, this transfer will be split, so you will have to repeat this process once the funds are unlocked.
 
-2. Wait for the funds to unlock.
+2. Wait for the funds to unlock (4 blocks to unlock).
 3. Check Outputs:
 ```
 unspent_outputs
 ```
-4. Confirm that there is an output of `<AMOUNT>`, if not, repeat the transfer command above, until you have at least 1 output of `<AMOUNT>`.
-
+4. Confirm that there is an output of `<AMOUNT>.000000000, number of keys: 1`, if not, repeat the transfer command above, until you have at least 1 output of `<AMOUNT>.000000000, number of keys: 1`.
+Amount: 50000.000000000, number of keys: 1
 ## Transfer funds to Staking Wallet
 1. In Main Wallet, carry out the following, adding an extra 1 GNTL to cover fees, during staking:
 ```
 transfer <STAKING_WALLET_ADDRESS> <AMOUNT_PLUS_1_GNTL>
 ```
+2. Wait for the funds to unlock (4 blocks to unlock).
 
 ## Stake Coins
 1. TBC
