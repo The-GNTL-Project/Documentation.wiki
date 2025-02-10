@@ -1,7 +1,19 @@
+# GNTL Coin Staking Guide
+<img src="https://github.com/The-GNTL-Project/Images/raw/master/GNTL_Icon_Round_200x200.png" alt="GNTL Coin">
+
+Copyright (c) 2021-2025, The GNTL Project
+
+## Table of Contents
+
+  - [Description](#description)
+  - [Staking Details](#staking-details)
+  - [How to stake](#how-to-stake)
+  - [Monitoring](#monitoring)
+
 # Description
 Here you will find detailed instructions about how staking works for GNTL Coin.
 
-## Staking Details (still being agreed):
+## Staking Details:
 * Previous Node rewards will be replaced.
 * Reward Fund: n% of Governance Earnings.
 * Reward source: Governance Wallet.
@@ -13,28 +25,31 @@ Here you will find detailed instructions about how staking works for GNTL Coin.
 
 # How to stake
 ## Prerequisites
-* CLI Wallet (Main).
-* CLI Wallet (Staking).
+* CLI Wallet (Main) - This is your normal wallet.
+* CLI Wallet (Staking) - This is a dedicated Staking wallet, for which you will share certain details, still retaining privacy.
 * 100,000 GNTL in your Main Wallet.
 
 ## Create 1 large output in Main Wallet (Optional)
-- In Main Wallet, carry out the following:
+1. In Main Wallet, carry out the following:
 ```
-transfer MAIN_WALLET_ADDRESS 100000
+transfer <MAIN_WALLET_ADDRESS> <AMOUNT>
 ```
-- Confirm the result shows **Transaction 1/1**, else the transfer will have to be repeated.
-- Wait for the funds to unlock.
-- Check Outputs:
+NOTE: If the result does not show **Transaction 1/1**, this transfer will have to be repeated, once the funds are unlocked.
+
+2. Wait for the funds to unlock.
+3. Check Outputs:
 ```
 unspent_outputs
 ```
-- Confirm that there is an output of 100000, if not, repeat the transfer command above, until you have at least 1 output of 100000.
+4. Confirm that there is an output of `<AMOUNT>`, if not, repeat the transfer command above, until you have at least 1 output of `<AMOUNT>`.
 
-## Transfer funds to Stake Wallet
-- In Main Wallet, carry out the following:
+## Transfer funds to Staking Wallet
+1. In Main Wallet, carry out the following, adding an extra 1 GNTL to cover fees, during staking:
 ```
-transfer STAKE_WALLET_ADDRESS 100001
+transfer <STAKING_WALLET_ADDRESS> <AMOUNT_PLUS_1_GNTL>
 ```
-- We are sending an extra 1 GNTL to cover fees, during staking.
+
+## Stake Coins
+1. TBC
 
 # Monitoring
