@@ -33,6 +33,7 @@ A separate Staking wallet will be used, to ensure that you don't lock up all fun
 * 100,000 GNTL in your Main Wallet.
 
 ## Create 1 large output in Main Wallet (Optional)
+You will likely have many outputs (smaller change) in your wallet.  These outputs can be combined into a larger output, making it easier to transact.  The way you do this is to send a larger transaction back to yourself.
 1. In Main Wallet, carry out the following:
 ```
 transfer <MAIN_WALLET_ADDRESS> <AMOUNT>
