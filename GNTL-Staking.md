@@ -14,14 +14,15 @@ Copyright (c) 2021-2025, The GNTL Project
 Here you will find detailed instructions about how staking works for GNTL Coin.
 
 ## Staking Details:
-* Previous Node rewards will be replaced.
-* Reward Fund: n% of Governance Earnings.
-* Reward source: Governance Wallet.
-* Node setup not required.
+* Node setup is not required.
+* Supersedes previous Node rewards.
+* Reward Source: n% of Governance Rewards (1% of block reward).
 * On chain staking, manually activated via the CLI Wallet.
 * Minimum stake: 100,000 GNTL.
 * Increments: 10,000 GNTL.
 * Maximum stake: No Limit.
+* Minimum stake period: 28 days (around a month).
+* Maximum stake period: 84 days (around 3 months).
 * Go Live date: TBC
 
 # How to stake
