@@ -25,6 +25,7 @@ Here you will find detailed instructions about how staking works for GNTL Coin.
 * Go Live date: TBC
 
 # How to stake
+A separate Staking wallet will be used, to ensure that you don't lock up all funds.
 ## Prerequisites
 * CLI Wallet (Main) - This is your normal wallet.
 * CLI Wallet (Staking) - This is a dedicated Staking wallet, for which you will share certain details, still retaining privacy.
