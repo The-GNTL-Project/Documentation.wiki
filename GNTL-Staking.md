@@ -22,6 +22,7 @@ Here you will find detailed instructions about how staking works for GNTL Coin.
 * Minimum stake: 100,000 GNTL.
 * Increments: 10,000 GNTL.
 * Maximum stake: No Limit.
+* Go Live date: TBC
 
 # How to stake
 ## Prerequisites
