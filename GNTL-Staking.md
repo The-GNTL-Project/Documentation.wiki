@@ -45,7 +45,7 @@ NOTE: If the result does not show **Transaction 1/1**, this transfer will be spl
 unspent_outputs
 ```
 4. Confirm that there is an output of `<AMOUNT>.000000000, number of keys: 1`, if not, repeat the transfer command above, until you have at least 1 output of `<AMOUNT>.000000000, number of keys: 1`.
-Amount: 50000.000000000, number of keys: 1
+
 ## Transfer funds to Staking Wallet
 1. In Main Wallet, carry out the following, adding an extra 1 GNTL to cover fees, during staking:
 ```
