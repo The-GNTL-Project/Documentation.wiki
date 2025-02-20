@@ -22,7 +22,7 @@ Here you will find detailed instructions about how staking works for GNTL Coin.
 * Additional Denominations: 10,000 GNTL.
 * Maximum stake: No Limit.
 * Minimum stake period: 20,160 Blocks (28 days, around a month).
-* Maximum stake period: 120,960 Blocks (168 days, around 6 months).
+* Maximum stake period: 262,800 Blocks (365 days, 1 year).
 * Go Live date: TBC
 
 # How to stake
