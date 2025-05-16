@@ -1,5 +1,5 @@
 # Description
-This is an example of how to download the GNTL Blockchain, which is updated live.  We will be using Debian/Ubuntu as our distribution, the commands may differ for other distributions.
+This is an example of how to download the GNTL Blockchain, which is updated live.  We will be using Debian/Ubuntu as our Linux distribution, the commands may differ for other distributions.  You can use the same download links for Windows, just download the file to C:\ProgramData\GNTL\lmdb\data.mdb.
 
 Where you see `USERNAME`, substitute this to your username being used to log into the system, e.g. `bkdilse`
 
