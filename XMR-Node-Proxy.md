@@ -38,7 +38,7 @@ If you do not have a user created, create one.
 Change <USERNAME> and <PASSWORD> to your desired username and password:
 ```
 sudo adduser <USERNAME>
-<[sudo] password>
+sudo passwd <USERNAME>
 <USER PASSWORD>
 ```
 
