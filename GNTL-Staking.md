@@ -54,6 +54,30 @@ transfer <STAKING_WALLET_ADDRESS> <AMOUNT_PLUS_1_GNTL>
 2. Wait for the funds to unlock (4 blocks to unlock).
 
 ## Stake Coins
-1. TBC
+1. In Stake Wallet, carry out the following:
+```
+refresh
+```
+2. Confirm `<AMOUNT_+_1_GNTL>` is unlocked, else wait for it.
+3. Run the following to stake:
+```
+locked_transfer <STAKE_WALLET_ADDRESS> <AMOUNT> <NUMBER_OF_BLOCKS_TO_LOCK_FOR>
+```
+e.g.
+```
+locked_transfer gnt1xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 210000 20160
+```
+This will lock 210000 plus any change for around 28 days.
+
+3. Make note of **txid** which will be shown in the Wallet CLI.
+4. Note down the Secret View Key, obtainable by:
+```
+viewkey
+```
+
+5. Submit the following to the GNTL Staking page:
+* STAKE_WALLET_ADDRESS
+* Secret View Key
+* txid
 
 # Monitoring
