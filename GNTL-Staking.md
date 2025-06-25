@@ -75,7 +75,7 @@ This will lock 210000 plus any change for around 28 days.
 viewkey
 ```
 
-5. Submit the following to the GNTL Staking page:
+5. Submit the following to the GNTL Staking page (TBC):
 * STAKE_WALLET_ADDRESS
 * Secret View Key
 * txid
