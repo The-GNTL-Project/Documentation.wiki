@@ -29,7 +29,7 @@ A separate Staking wallet will be used, to ensure that you don't lock up all fun
 ## Prerequisites
 * CLI Wallet (Main) - This is your normal wallet.
 * CLI Wallet (Staking) - This is a dedicated Staking wallet, for which you will share certain details, still retaining privacy.
-* 100,000 GNTL in your Main Wallet.
+* A Minimum of 100,001 GNTL in your Main Wallet.
 
 ## Create 1 large output in Main Wallet (Optional)
 You will likely have many outputs (smaller change) in your wallet.  These outputs can be combined into a larger output, making it easier to transact.  The way you do this is to send a larger transaction (being the total stake amount) back to yourself.
