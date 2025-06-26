@@ -78,6 +78,7 @@ viewkey
 
 5. Submit the following to the GNTL Staking page (TBC):
 * STAKE_WALLET_ADDRESS
+* Staked Amount
 * Secret View Key
 * txid
 
