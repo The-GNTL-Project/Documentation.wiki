@@ -24,7 +24,7 @@ Here you will find detailed instructions about how staking works for GNTL Coin.
 * Staking period: 60,480 Blocks (84 days, around 3 months).
 * Go Live Rewards: 100,000 GNTL p.a. / 25,000 GNTL per staking period.
 * Rewards split proportionally between stakers, the more you stake the larger your share. 
-* Staking window is 1 month in each quater, you need to stake within this window, else you will have to wait for next quater.
+* Staking window is 1 month in each quarter, you need to stake within this window, else you will have to wait for next quarter.
 * Go Live date: TBC
 
 # How to stake
