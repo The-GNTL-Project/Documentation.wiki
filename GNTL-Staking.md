@@ -21,10 +21,12 @@ Here you will find detailed instructions about how staking works for GNTL Coin.
 * Minimum stake: 100,000 GNTL.
 * Additional Denominations: 10,000 GNTL.
 * Maximum stake: No Limit.
-* Staking period: 60,480 Blocks (84 days, around 3 months).
-* Go Live Rewards: 100,000 GNTL p.a. / 25,000 GNTL per staking period.
 * Rewards split proportionally between stakers, the more you stake the larger your share. 
-* Staking window is 1 month in each quarter, you need to stake within this window, else you will have to wait for next quarter.
+* Go Live Rewards: 100,000 GNTL p.a. / 25,000 GNTL per staking period.
+* Staking Period: Quarterly / 60,480 Blocks / 84 days / ~3 months.
+* Staking Window: Month 1 (each quarter).  You need to stake within this window, else you will have to wait for next quarter.
+* Staking Validation: Month 2 (each quarter).  We will validate and calculate rewards within this window.
+* Staking Pay-out: Month 3 (each quarter).  You will receive your rewards within this window.
 * Go Live date: TBC
 
 # How to stake
@@ -68,9 +70,9 @@ locked_transfer <STAKE_WALLET_ADDRESS> <AMOUNT> <NUMBER_OF_BLOCKS_TO_LOCK_FOR>
 ```
 e.g.
 ```
-locked_transfer gnt1xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 210000 20160
+locked_transfer gnt1xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 100000 60480
 ```
-This will lock 210000 plus any change for around 28 days.
+This will lock 100000 plus any change for around 84 days.
 
 3. Make note of **txid** which will be shown in the Wallet CLI.
 4. Note down the Secret View Key, obtainable by:
@@ -78,10 +80,14 @@ This will lock 210000 plus any change for around 28 days.
 viewkey
 ```
 
-5. Submit the following to the GNTL Staking page (TBC):
+5. Submit the following to the GNTL Staking page/Dropbox (TBC):
+NOTE: The drop box will require an upload of a text file, with all the below information.  You can use a dump email address to remain anonymous
 * STAKE_WALLET_ADDRESS
 * Staked Amount
 * Secret View Key
 * txid
 
 # Monitoring
+* Block Explorer will be used to check txid > Decode outputs, use Wallet Address and Secret View Key to check amount.
+* Block Explorer will be used to check txid > More Details, scroll down to 'unlock_time', which shows the unlock block.
+* Spreadsheet of stakers to be maintained by team, whilst the amount of stakers is low.  Once this grows, and DB will be used.
