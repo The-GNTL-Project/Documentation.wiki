@@ -81,7 +81,7 @@ viewkey
 ```
 
 5. Submit the following to the GNTL Staking page/Dropbox (TBC):
-NOTE: The drop box will require an upload of a text file, with all the below information.  You can use a dump email address to remain anonymous
+NOTE: The drop box will require an upload of a text file, with all the below information.  You can use a dummy email address to remain anonymous
 * STAKE_WALLET_ADDRESS
 * Staked Amount
 * Secret View Key
