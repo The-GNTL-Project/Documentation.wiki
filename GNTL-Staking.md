@@ -15,7 +15,6 @@ Here you will find detailed instructions about how staking works for GNTL Coin.
 
 ## Staking Details:
 * Node setup is not required.
-* Supersedes previous Node rewards.
 * Reward Source: % of Governance Rewards (1% of block reward).
 * On chain staking, manually activated via the CLI Wallet.
 * Minimum stake: 100,000 GNTL.
