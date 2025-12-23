@@ -26,7 +26,7 @@ Here you will find detailed instructions about how staking works for GNTL Coin.
 * Staking Window: Month 1 (each quarter).  You need to stake within this window, else you will have to wait for next quarter.
 * Staking Validation: Month 2 (each quarter).  We will validate and calculate rewards within this window.
 * Staking Pay-out: Month 3 (each quarter).  You will receive your rewards within this window.
-* Go Live date: TBC
+* Go Live date: January 2026.
 
 # How to stake
 A separate Staking wallet will be used, to ensure that you don't lock up all funds.
@@ -79,8 +79,8 @@ This will lock 100000 plus any change for around 84 days.
 viewkey
 ```
 
-5. Submit the following to the GNTL Staking page/Dropbox (TBC):
-NOTE: The drop box will require an upload of a text file, with all the below information.  You can use a dummy email address to remain anonymous
+5. Submit the following to the GNTL Staking Dropbox [(TBC)](https://www.dropbox.com/request/SVCF4oV7hBT7REBE6ZDl):
+NOTE: The drop box will require an upload of a text file, with all the below information.  You can use a dummy Name and Email address to remain anonymous:
 * STAKE_WALLET_ADDRESS
 * Staked Amount
 * Secret View Key
