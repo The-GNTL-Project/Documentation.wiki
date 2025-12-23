@@ -73,13 +73,13 @@ locked_transfer gnt1xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 100000 60480
 ```
 This will lock 100000 plus any change for around 84 days.
 
-3. Make note of **txid** which will be shown in the Wallet CLI.
-4. Note down the Secret View Key, obtainable by:
+4. Make note of **txid** which will be shown in the Wallet CLI.
+5. Note down the Secret View Key, obtainable by:
 ```
 viewkey
 ```
 
-5. Submit the following to the GNTL Staking Dropbox [(TBC)](https://www.dropbox.com/request/SVCF4oV7hBT7REBE6ZDl):
+6. Submit the following to the GNTL Staking Dropbox [(TBC)](https://www.dropbox.com/request/SVCF4oV7hBT7REBE6ZDl):
 NOTE: The drop box will require an upload of a text file, with all the below information.  You can use a dummy Name and Email address to remain anonymous:
 * STAKE_WALLET_ADDRESS
 * Staked Amount
