@@ -80,7 +80,7 @@ viewkey
 ```
 
 # Submit Stake Details
-1. Submit the following to the [(GNTL Staking Dropbox)](https://www.dropbox.com/request/SVCF4oV7hBT7REBE6ZDl):
+1. Submit the following to the [GNTL Staking Dropbox](https://www.dropbox.com/request/SVCF4oV7hBT7REBE6ZDl):
 NOTE: The drop box will require an upload of a text file, with all the below information.  You can use a dummy Name and Email address to remain anonymous:
 * STAKE_WALLET_ADDRESS
 * Staked Amount
