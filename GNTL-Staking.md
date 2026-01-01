@@ -71,7 +71,7 @@ e.g.
 ```
 locked_transfer gnt1xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 100000 60480
 ```
-This will lock 100000 plus any change for around 84 days.
+This will lock 100000 plus any change for 84 days (around 3 Months).
 
 4. Make note of **txid** which will be shown in the Wallet CLI.
 5. Note down the Secret View Key, obtainable by:
