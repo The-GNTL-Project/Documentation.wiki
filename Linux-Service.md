@@ -25,7 +25,7 @@ RemainAfterExit=yes
 User=USERNAME
 WorkingDirectory=/home/USERNAME
 ExecStart=/usr/bin/screen -dmS TestScreen /home/USERNAME/ExampleBashScript 
-KillMode=none
+KillSignal=SIGINT
 
 [Install]
 WantedBy=multi-user.target
