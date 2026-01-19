@@ -62,7 +62,7 @@ RemainAfterExit=yes
 User=miner
 WorkingDirectory=/home/miner
 ExecStart=/home/miner/StartMining
-KillMode=none
+KillSignal=SIGINT
 
 [Install]
 WantedBy=multi-user.target
