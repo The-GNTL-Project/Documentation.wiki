@@ -59,7 +59,7 @@ RemainAfterExit=yes
 User=USERNAME
 WorkingDirectory=/home/USERNAME
 ExecStart=/home/USERNAME/GNTLNode
-KillMode=none
+KillSignal=SIGINT
 
 [Install]
 WantedBy=multi-user.target
