@@ -41,3 +41,13 @@ Username (wallet address or pool login): WALLET_ADDRESS
 Password (mostly empty or x): WORKDER_ID
 Does this pool port support TLS/SSL? Use no if unknown. (y/N): y
 ```
+
+**e.g. - Answers to Mine Ryo Currency**:
+```
+Use simple setup method? (Y/n): y
+Please enter the currency that you want to mine: ryo
+Pool address: e.g. pool.example.com:3333: ryo.gntl.uk:10007
+Username (wallet address or pool login): RYoLshPDwcAb6HaangcoexZYZd1PEpqDNSsw8EdqSNHCSjFkwXGQrXs4nRxNwH5SrxgLCp5MjyRnrZ4Zg6a5jRgn6E2fJiH9Gxf
+Password (mostly empty or x): GPU_RIG_01
+Does this pool port support TLS/SSL? Use no if unknown. (y/N): y
+```
