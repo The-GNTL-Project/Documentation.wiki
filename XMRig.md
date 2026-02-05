@@ -29,10 +29,14 @@ XMRig is our preferred miner due the support and release life cycle being excell
 XMRig is available with support for the majority of our Pools.
 We have donated in the past, and do so every now and then, so we have gone ahead and compiled a 0% Fee version for use by our miners.
 
-The paths used in these instructions are examples, so feel free to substitute them.
+The paths used in these instructions are examples, so you need to substitute them for your ones:
+
 Where you see **COIN**, substitute this to the coin's Ticker, e.g. **gntl**
+
 Where you see **URL**, substitute this to the pools's URL, e.g. **pool.gntl.uk**
+
 Where you see **PORT**, substitute this to the pool's port, e.g. **10007**
+
 Where you see **WALLET_ADDRESS**, substitute this to your wallet address for the coin you are mining.
 
 # Install and Run
