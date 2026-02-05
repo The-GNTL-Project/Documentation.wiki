@@ -37,7 +37,7 @@ Where you see **COIN**, substitute this to the coin's Ticker, e.g. **gntl**
 ### Pre-requisites
 These are all required before you proceed:
 1. 7-zip.
-1. Pool URL and Port, available on the PORT LIST page, on each COIN website, Pools Links are on https://pools.gntl./uk.
+1. Pool URL and Port, available on the PORT LIST page, on each COIN website, Pools Links are on https://pools.gntl.uk.
 1. Wallet Address for the **COIN**.
 1. A folder which has been excluded from your Anti-Virus software, because mining software will be flagged as malicious e.g. C:\Data\XMRig\.
 ### Download and Extract
