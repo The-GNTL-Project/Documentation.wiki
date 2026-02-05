@@ -1,3 +1,9 @@
+## Table of Contents
+
+  - [Description](#description)
+  - [Install and Run](#install-and-run)
+    - [Windows](#windows)
+
 # Description
 XMR-Stak is a universal open source stratum pool miner.  This miner supports CPUs, AMD and NVIDIA GPUs and can be used for mining various crypto currencies.
 
