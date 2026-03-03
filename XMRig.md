@@ -91,7 +91,7 @@ Let's configure XMRig using our customized **config.json** file:
 ```
 "url": "pool.gntl.uk:10007",
 "user": "gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL",
-"pass": "Desktop01:support@gntl.co.uk",
+"pass": "Desktop01:john.doe@gmail.com",
 ```
 
 **e.g. 3** - Single worker (device), using a single **config.json** file, assigning a static difficulty of 25000:
@@ -105,12 +105,12 @@ Let's configure XMRig using our customized **config.json** file:
 ```
 "url": "pool.gntl.uk:10007",
 "user": "gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL",
-"pass": "Desktop01:support@gntl.co.uk",
+"pass": "Desktop01:john.doe@gmail.com",
 ```
 ```
 "url": "pool.gntl.uk:10007",
 "user": "gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL",
-"pass": "Laptop01:support@gntl.co.uk",
+"pass": "Laptop01:john.doe@gmail.com",
 ```
 
 ### Launch the Miner
@@ -120,7 +120,7 @@ Let's now launch XMRig, and start mining:
 ### Launch the Miner using Command Line
 If you prefer the command method to launch XMRig, without a **config,json**, use this format:
 ```
-xmrig.exe -o pool.gntl.uk:10007 -u gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL -p Laptop01:support@gntl.co.uk --tls
+xmrig.exe -o pool.gntl.uk:10007 -u gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL -p Laptop01:john.doe@gmail.com --tls
 ```
 ## Ubuntu
 ### Build from Source
@@ -169,7 +169,7 @@ sudo ./xmrig
 ### Launch the Miner using Command Line
 If you prefer the command method to launch XMRig, without a **config,json**, use this format:
 ```
-./xmrig.exe -o pool.gntl.uk:10007 -u gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL -p Laptop01:support@gntl.co.uk --tls
+./xmrig.exe -o pool.gntl.uk:10007 -u gnt1Th1KKdTgRsnP6TQovTKhNZpShQJ694b4ZMBTb4ySP8xDRKHb4neaP4mdMJJKpsKvy5unkTFo28vzCssDDG3s8kcKiJhNCL -p Laptop01:john.doe@gmail.com --tls
 ```
 
 # Customization
