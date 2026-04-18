@@ -25,11 +25,17 @@ Downloads are available from these sources:
 ### Full Chain
 ```
 wget -O data.mdb https://de01-rn.gntl.cash/GNTLChain #Frankfurt 1
+```
+or
+```
 wget -O data.mdb https://de01-rn.gntl.uk/GNTLChain #Frankfurt 1
 ```
 ### Pruned Chain
 ```
 wget -O data.mdb https://de02-rn.gntl.cash/GNTLChain #Frankfurt 2
+```
+or
+```
 wget -O data.mdb https://de02-rn.gntl.uk/GNTLChain #Frankfurt 2
 ```
 
