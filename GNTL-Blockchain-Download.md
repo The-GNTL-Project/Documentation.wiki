@@ -23,6 +23,7 @@ We have the Live chain available in in the following formats:
 Downloads are available from these sources:
 
 ### Full Chain
+Full size chain suitable for Seed nodes, Pools and Public nodes.
 ```
 wget -O data.mdb https://de01-rn.gntl.cash/GNTLChain #Frankfurt 1
 ```
@@ -31,6 +32,7 @@ or
 wget -O data.mdb https://de01-rn.gntl.uk/GNTLChain #Frankfurt 1
 ```
 ### Pruned Chain
+Smaller sized chain, suitable for Pools and Public nodes
 ```
 wget -O data.mdb https://de02-rn.gntl.cash/GNTLChain #Frankfurt 2
 ```
